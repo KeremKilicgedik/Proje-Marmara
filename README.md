@@ -62,4 +62,6 @@ Sonuçlar bu örneklemle sınırlı. Kişilik veya başarı puanı üretmiyoruz.
 
 ## Şu anki durum
 
-Vize aşamasında hazır veri seti Google Colab üzerinde Python ile incelenmiş, yanıt sayıları ve yüzdeleri hesaplanmış, grafikler ve analiz sürecine ait UML diyagramları hazırlanmıştır. Çalışma defteri GitHub’a yüklenmiştir. Final aşamasında kullanıcının ihtiyaçlarına göre yapay zekâ araçları öneren bir Python programı geliştirilmesi planlanmaktadır. Web sitesi geliştirmek kapsam dışıdır.
+Vize aşamasında, hazır bir anket veri seti Google Colab ortamında Python kullanılarak incelenmiştir. Veri setindeki yanıtların frekans ve yüzde dağılımları hesaplanmış, elde edilen bulgular grafiklerle görselleştirilmiş ve analiz sürecini açıklayan UML diyagramları hazırlanmıştır. Gerçekleştirilen veri analizi çalışmaları Google Colab çalışma defteri aracılığıyla GitHub deposuna yüklenmiştir.
+
+Final aşamasında, kullanıcının belirttiği ihtiyaç ve kullanım amacına uygun yapay zekâ araçlarını belirleyerek öneren bir program geliştirilmesi hedeflenmektedir. Bu aşamada kullanıcı tercihleri, araç özellikleri ve belirlenen değerlendirme ölçütleri dikkate alınacaktır. Projenin temel hedefi web sitesi geliştirmek değil, kullanıcı ihtiyaçlarına göre öneri üreten bir yazılım oluşturmaktır.
