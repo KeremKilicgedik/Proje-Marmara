@@ -62,12 +62,4 @@ Sonuçlar bu örneklemle sınırlı. Kişilik veya başarı puanı üretmiyoruz.
 
 ## Şu anki durum
 
-Anket, karşılaştırma ve araştırma ekranları hazır. 22 JavaScript testi ve 3 istatistik fonksiyonu kontrolü geçti. JavaScript testlerini Node.js ile çalıştırabilirsiniz:
-
-```bash
-node --test tests/engine.test.js tests/privacy.test.js tests/reset.test.js
-```
-
-Kerem, Opera GX denemesinde ağ ve depolama alanlarının boş olduğunu bildirdi. Bu gözlem bütün tarayıcıları kapsamaz. Mobil/klavye kontrolü, ekibin kod incelemesi ve sunum bilgisayarındaki demo/Git provası hâlâ açık işler.
-
-2 Kasım Pazartesi sunumunda 12–15 dakika içinde yaptıklarımızı ve kalan işleri göstereceğiz. Dönem sonu geliştirmelerine devam edeceğiz.
+Vize aşamasında hazır veri seti Google Colab üzerinde Python ile incelenmiş, yanıt sayıları ve yüzdeleri hesaplanmış, grafikler ve analiz sürecine ait UML diyagramları hazırlanmıştır. Çalışma defteri GitHub’a yüklenmiştir. Final aşamasında kullanıcının ihtiyaçlarına göre yapay zekâ araçları öneren bir Python programı geliştirilmesi planlanmaktadır. Web sitesi geliştirmek kapsam dışıdır.
