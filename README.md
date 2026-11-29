@@ -65,3 +65,49 @@ Sonuçlar bu örneklemle sınırlı. Kişilik veya başarı puanı üretmiyoruz.
 Vize aşamasında, hazır bir anket veri seti Google Colab ortamında Python kullanılarak incelenmiştir. Veri setindeki yanıtların frekans ve yüzde dağılımları hesaplanmış, elde edilen bulgular grafiklerle görselleştirilmiş ve analiz sürecini açıklayan UML diyagramları hazırlanmıştır. Gerçekleştirilen veri analizi çalışmaları Google Colab çalışma defteri aracılığıyla GitHub deposuna yüklenmiştir.
 
 Final aşamasında, kullanıcının belirttiği ihtiyaç ve kullanım amacına uygun yapay zekâ araçlarını belirleyerek öneren bir program geliştirilmesi hedeflenmektedir. Bu aşamada kullanıcı tercihleri, araç özellikleri ve belirlenen değerlendirme ölçütleri dikkate alınacaktır. Projenin temel hedefi web sitesi geliştirmek değil, kullanıcı ihtiyaçlarına göre öneri üreten bir yazılım oluşturmaktır.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi
+
+Bu proje, Yazılım Mühendisliği Temelleri dersi kapsamında geliştirilen; hazır anket/kullanım veri seti analizine dayalı, kullanıcıdan hiçbir kişisel veri toplamadan çalışan etkileşimli bir yapay zekâ araç öneri ve karşılaştırma platformudur.
+
+## Temel Özellikler
+- **Veri Seti Tabanlı Katalog:** Logolu görünüm, kullanım amacı etiketleri ve yalnızca doğrulanmış veri seti içinde çalışan arama motoru.
+- **Maliyet ve Kota Şeffaflığı:** *Tamamen Ücretsiz*, *Belirli Kota/Token Sonrası Ücretli* ve *Ücretli* belirteçleri.
+- **Ücretsiz Alternatif Önerisi:** Ücretli araçlar için ücretsiz alternatifler ve kullanım dezavantajları.
+- **Çoklu Karşılaştırma Tablosu:** Seçilen 2 veya daha fazla aracı özellik, avantaj/dezavantaj ve maliyet açısından yan yana kıyaslama.
+- **Gizlilik Odaklı Etkileşim (`localStorage`):** Sunucuda kişisel veri depolamadan kullanıcının kendi tarayıcısında saklanan favori listesi ve çok kriterli puanlama.
+- **Erişilebilirlik:** Açılışta karanlık/aydınlık tema seçimi, Türkçe/İngilizce dil desteği ve mobil/masaüstü uyumlu arayüz.
+
+## Ekip Üyeleri ve Görev Dağılımı
+
+| Ekip Üyesi | Rol | Sorumluluk Alanları |
+| :--- | :--- | :--- |
+| **1. Seyfettin Ökmen** | Arayüz Tasarımı (UI/UX) ve Final Sunumu | `index.html` ve `style.css` iskeleti, karanlık/aydınlık mod ve TR/EN dil arayüzü, kart/modal/puanlama ekranları, canlı uygulama demosu ve final sunumu. |
+| **2. Suhayb Alalwohs** | Veri Analizi (Colab) ve Veri Tabanı (`data.json`) | Google Colab üzerinde veri temizleme ve istatistiksel grafikler, araçların kullanım kılavuzları, ücret/token bilgileri ve ücretsiz alternatiflerin TR/EN `data.json` yapısına aktarılması. |
+| **3. Umut Yaş** | Öneri, Arama ve Karşılaştırma Mantığı (`app.js`) | Veri seti içi arama algoritması, amaca/ücrete göre filtreleme kuralları, çoklu araç karşılaştırma tablosu ve `localStorage` tabanlı favori/kriter puanlama fonksiyonları. |
+| **4. Kerem Kılıçgedik** | Sistem Tasarımı (UML), GitHub ve Canlı Yayın | Use Case, Class ve Activity diyagramları, GitHub depo ve sürüm kontrolü yönetimi, GitHub Pages/Vercel canlı yayın (deploy) testleri ve final proje raporunun derlenmesi. |
+
+## Proje Dosya Yapısı
+- `index.html` — Sayfa iskeleti, tema seçim ekranı, filtreler, katalog ve detay/puanlama modalleri
+- `style.css` — Karanlık/aydınlık tema değişkenleri, maliyet rozetleri ve mobil/masaüstü (responsive) düzen
+- `data.json` — İki dilli (TR/EN) yapay zekâ araç veri seti, kullanım adımları ve alternatif eşleştirmeleri
+- `app.js` — Arama, filtreleme, karşılaştırma tablosu ve tarayıcı içi yerel depolama (`localStorage`) mantığı
