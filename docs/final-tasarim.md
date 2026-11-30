@@ -4,23 +4,9 @@
 
 ## Kullanım senaryosu diyagramı
 
-```mermaid
-flowchart LR
-    V["👤 Ziyaretçi"]
-    subgraph S["Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi"]
-        direction TB
-        F1([Amaç, mevcut araç ve ücret tercihini seç])
-        F2([Katalogda ara ve filtrele])
-        F3([Gerekçeli önerileri görüntüle])
-        F4([Ücretsiz alternatifleri görüntüle])
-        F5([2–4 aracı karşılaştır])
-        F6([Rehberi oku ve resmî bağlantıyı aç])
-        F7([Favorileri yönet])
-        F8([Kişisel kriter puanlarını yönet])
-        F9([Dili ve temayı değiştir])
-    end
-    V --- F1 & F2 & F3 & F4 & F5 & F6 & F7 & F8 & F9
-```
+![Final uygulamasında kullanıcının başlatabileceği dokuz işlem](final-use-case.svg)
+
+Şekildeki F1–F9 kodları, gereksinim belgesindeki işlemlerle aynı sırada.
 
 Kullanıcı aracın adını biliyorsa katalogda doğrudan arayabilir. Aklında belirli bir araç yoksa kullanım amacına ve ücret tercihine göre öneri alabilir ya da kullandığı aracın ücretsiz alternatiflerine bakabilir. Karar verirken 2–4 aracı karşılaştırabilir, rehberleri açabilir ve kendi tarayıcısında favori veya puan kaydedebilir.
 
@@ -28,23 +14,24 @@ Kullanıcı aracın adını biliyorsa katalogda doğrudan arayabilir. Aklında b
 
 ```mermaid
 flowchart TD
-    A((Başla)) --> B[Amaç ve ücret tercihini seç]
-    B --> C[İsteğe bağlı mevcut aracı seç]
-    C --> D[Katalogda amaç ve ücret ölçütlerini uygula]
-    D --> E{Eşleşme var mı?}
-    E -->|Hayır| F[Boş sonuç mesajını ve mevcut seçimleri göster]
-    F --> B
-    E -->|Evet| G[Önerileri ve eşleşme nedenlerini göster]
-    G --> H{Ziyaretçinin seçimi}
-    H -->|Araç ayrıntısı| I[Rehber ve resmî bağlantıyı göster]
-    H -->|Karşılaştır| J{Kaç farklı araç seçili?}
-    J -->|2–4| K[Karşılaştırma tablosunu göster]
-    J -->|0–1| L[En az iki araç seçilmesi gerektiğini göster]
-    J -->|Beşinci araç eklenmek istendiğinde| N[Üst sınırı göster ve dört seçimi koru]
-    N --> J
-    L --> G
-    I --> M((Bitir))
-    K --> M
+    A((Başlangıç)) --> B[Amacı ve ücret tercihini seç]
+    B --> C[Varsa kullandığın aracı belirt]
+    C --> D{Katalogda bu tercihlere uyan araç var mı?}
+    D -->|Hayır| E[Uygun araç bulunamadığını bildir ve seçimleri koru]
+    E --> B
+    D -->|Evet| F[Uygun araçları öneri nedenleriyle listele]
+    F --> G{Kullanıcı ne yapmak istiyor?}
+    G -->|Bir aracı incelemek| H[Rehberi ve resmî site bağlantısını göster]
+    G -->|Araçları karşılaştırmak| I[Karşılaştırılacak araçları seç]
+    I --> J{Beşinci araç eklenmek istendi mi?}
+    J -->|Evet| K[Dört araç sınırını bildir ve ilk dört seçimi koru]
+    K --> I
+    J -->|Hayır| L{En az iki farklı araç seçildi mi?}
+    L -->|Hayır| M[İkinci bir araç seçilmesini iste]
+    M --> I
+    L -->|Evet| N[Seçilen araçları aynı tabloda göster]
+    H --> O((Bitiş))
+    N --> O
 ```
 
 Kullanıcı tercihlerini seçtiğinde uygulama bu koşullara uyan araçları arar. Eşleşme varsa gerekçesini gösterir, yoksa seçimleri ekranda tutar ve kullanıcının yeniden denemesine izin verir. Karşılaştırma iki araçla açılır ve beşinci araç eklenmek istendiğinde ilk dört seçim korunur.
@@ -53,7 +40,7 @@ Kullanıcı tercihlerini seçtiğinde uygulama bu koşullara uyan araçları ara
 
 ```mermaid
 classDiagram
-    class Arac {
+    class Arac["Araç"] {
         +String kimlik
         +String ad
         +List amaclar
@@ -66,31 +53,31 @@ classDiagram
         +ara(ad)
         +filtrele(amac, ucret)
     }
-    class Tercihler {
+    class Tercihler["Kullanıcının tercihleri"] {
         +String amac
         +String ucret
         +String mevcutAracKimligi
     }
-    class OneriMotoru {
+    class OneriMotoru["Öneri motoru"] {
         +oner(tercihler)
         +ucretsizAlternatifleriBul(tercihler)
     }
-    class Karsilastirma {
+    class Karsilastirma["Araç karşılaştırması"] {
         +aracEkle(kimlik)
         +aracCikar(kimlik)
         +tabloOlustur()
     }
-    class YerelKayitlar {
+    class YerelKayitlar["Favoriler ve kişisel puanlar"] {
         +favoriEkle(kimlik)
         +favoriSil(kimlik)
         +puanKaydet(kimlik, kriter, deger)
         +puanSil(kimlik, kriter)
     }
     Katalog "1" o-- "0..*" Arac
-    OneriMotoru ..> Katalog
-    OneriMotoru ..> Tercihler
-    Karsilastirma ..> Katalog
-    YerelKayitlar ..> Arac : araç kimliği
+    OneriMotoru ..> Katalog : uygun araçları arar
+    OneriMotoru ..> Tercihler : seçimleri kullanır
+    Karsilastirma ..> Katalog : araç bilgilerini okur
+    YerelKayitlar ..> Arac : araç kimliğiyle kaydeder
 ```
 
-Bir aracın kullanım alanı, ücreti, kotası ve rehberi katalog kaydında bir araya gelir. Öneri motoru bu bilgileri kullanıcının tercihleriyle eşleştirir, karşılaştırma tablosu da seçili araçların aynı özelliklerini yan yana getirir. Araç kimliği sayesinde tarayıcıya kaydedilen bir favorinin veya puanın hangi araca ait olduğu bilinir.
+Sınıflar burada önerilen veri modelini gösterir. Bir aracın kullanım alanı, ücreti, kotası ve rehberi katalog kaydında bir araya gelir. Öneri motoru bu bilgileri kullanıcının tercihleriyle eşleştirir, karşılaştırma tablosu da seçili araçların aynı özelliklerini yan yana getirir. Araç kimliği sayesinde tarayıcıya kaydedilen bir favorinin veya puanın hangi araca ait olduğu bilinir.

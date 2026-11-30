@@ -1,8 +1,10 @@
-# Ekip, ara değerlendirme sunumu ve soru-cevap
+# Kullanım Atlası için ara değerlendirme sunumu
 
-## Hedef ve görevler
+Bu notlar 2 Kasım 2026’daki ara değerlendirme için hazırlandı. Aşağıdaki görevler, prova planı ve kontrol sonuçları o döneme ait. Finaldeki görevler için [güncel iş listesine](final-takip.md) bakabilirsiniz.
 
-Pazartesi oturumu dönem sonu teslimi değildir. Hedef, 12–15 dakikada yapılan işi ve yazılım mühendisliği sürecini somut göstermek, soruları açıklayabilmektir.
+## Sunumda kim neyi üstlendi?
+
+Sunumu 12–15 dakika için planladık. Anketin nasıl çalıştığını bir örnekle göstermek, hesaplamanın nereden geldiğini açıklamak ve işi GitHub’da nasıl takip ettiğimizi anlatmak istiyorduk.
 
 | Kişi | Sorumluluk |
 |---|---|
@@ -12,9 +14,9 @@ Pazartesi oturumu dönem sonu teslimi değildir. Hedef, 12–15 dakikada yapıla
 
 Başlangıç kodunu ve belgeleri Codex desteğiyle hazırladık. Sunumdan önce herkes kendi bölümünü inceleyip açıklayabilecek. Katkıları gerçek değişikliklerle kaydedeceğiz.
 
-## 14 dakikalık akış
+## 14 dakikalık sunum planı
 
-| Süre | Başlık | Somut kanıt |
+| Süre | Başlık | Ekranda ne göstereceğiz? |
 |---|---|---|
 | 0:00–1:15 | Problem, amaç, kapsam, kullanıcı | README ve üç ekran fikri |
 | 1:15–2:30 | Veri araştırması ve planlama | Mendeley kaynağı, araştırma notu, küçük artımlarla ilerleme kararı |
@@ -25,9 +27,9 @@ Başlangıç kodunu ve belgeleri Codex desteğiyle hazırladık. Sunumdan önce 
 | 11:30–12:45 | Problemler ve çözümler | Yanlış payda, 86/88 ayrımı, seyrek hücreler, klasör yükleme |
 | 12:45–14:00 | Test ve sonraki aşamalar | Gerçek test çıktısı, açık görevler, dönem sonu hedefi |
 
-Sunum PowerPoint üzerinden yapılacak. Suhayb ve Umut'un slaytlarının son durumu bekleniyor. Ayrıca konuşma notları olan bir PowerPoint prototipi hazırlandı; ekipçe gözden geçirilecek. Ekran kaydı zorunlu değil; canlı gösterim kullanılabilir. Slaytlar konuşma metniyle doldurulmaz. Kod/diyagram ekranda okunabilir büyüklükte gösterilir. Ekran kaydı kullanılacaksa her kayıt 20–40 saniye ve tek amaca odaklı olmalı; sunumdan önce açıldığı kontrol edilmelidir.
+Plan, PowerPoint’te kısa başlıklar kullanıp anketi canlı açmaktı. Bu notlar yazılırken konuşma notları olan bir PowerPoint taslağı hazırdı. Suhayb ve Umut’un slaytlarının son hâli bekleniyordu. Kod ve diyagramların arkadan okunabilmesi önemliydi. Canlı demo yerine kısa bir kayıt kullanılacaksa her kayıtta tek işlemi 20–40 saniyede göstermek ve sunum bilgisayarında önceden açmak yeterliydi.
 
-## Geliştirme yaklaşımı
+## Ekibin çalışma biçimi
 
 **Çevik (Agile) yaklaşımı esas alarak artımlı geliştirme yapıyoruz. Görevleri Kanban ile takip ediyoruz.** Önce veri ve kuralları, sonra anket ve sonuç ekranlarını hazırladık. Testlerde ve incelemelerde gördüğümüz hatalara göre düzenleme yaptık.
 
@@ -38,9 +40,9 @@ Sunum PowerPoint üzerinden yapılacak. Suhayb ve Umut'un slaytlarının son dur
 
 Scrum rolleri ve düzenli sprint uygulamadığımız için “Scrum kullandık” demiyoruz.
 
-## Kanban için görevler
+## Ara değerlendirmedeki görevler
 
-### Araştırma ve geliştirme planı slaydına yazılacaklar
+### Araştırma ve çalışma planı slaydı
 
 **Araştırma bulgusu**
 
@@ -55,7 +57,7 @@ Scrum rolleri ve düzenli sprint uygulamadığımız için “Scrum kullandık�
 
 **Aşamalar:** Veri ve gereksinim analizi, UML tasarımı, anket ve karşılaştırma prototipi, test ve düzeltmeler, sunum provası. Mobil/klavye kontrolü ve sunum provası henüz açık işler. Gerçekleşmeyen aşamalara tamamlandı yazmayın.
 
-To Do / In Progress / Done. Aşağıdaki durumlar yerel çalışma kanıtını belirtir; GitHub Issues/Projects'in güncellendiği anlamına gelmez.
+Panoda görevleri To Do, In Progress ve Done sütunlarında izliyorduk. Tablo, sunum notlarının yazıldığı tarihte ekibin elinde bulunan dosya ve kontrol kayıtlarını özetliyor.
 
 | İş | Sorumlu | Yerel durum | Tamamlanma kanıtı |
 |---|---|---|---|
@@ -70,14 +72,14 @@ To Do / In Progress / Done. Aşağıdaki durumlar yerel çalışma kanıtını b
 
 Done'a yalnız kanıtla geçilir. Eski görev/commit geçmişi silinmez. Geçersiz kapsam açık gerekçeyle kapatılır.
 
-## GitHub'da nereleri açacağız?
+## Sunumda açılacak dosyalar ve GitHub sayfaları
 
 Her dosyayı sırayla okumamız gerekmiyor. Aşağıdaki yerleri kısa örneklerle göstereceğiz.
 
 | Açılacak yer | Söyleyeceğimiz açıklama |
 |---|---|
 | README | “Amacımız, ekip görevleri ve uygulamayı açma bilgileri burada.” |
-| docs/gereksinim-analizi.md | “Uygulamanın ne yapması gerektiğini ve kontrolünü yazdık.” |
+| [Anketin gereksinimleri](anket-prototipi-gereksinimleri.md) | “Uygulamanın ne yapması gerektiğini ve kontrolünü yazdık.” |
 | docs/tasarim.md | “Kullanıcı işlemlerini, işlem sırasını ve veri yapılarını üç UML diyagramıyla gösterdik.” |
 | docs/veri-ve-yontem.md | “Veri kaynağını ve üç araştırma sorusunun sonucunu açıkladık.” |
 | src/app.js | “Anketi ve ekranları yönetiyor.” |
@@ -93,7 +95,7 @@ Ardından dosyalardan çıkıp süreç kanıtlarını açacağız:
 
 **Son olarak:** VS Code'da gerçek Git işlemlerini ve `demo.html` ile çalışan anketi gösterin. Dosya tanıtımı tek başına uygulamalı gösterimin yerini tutmaz.
 
-## Hipotezleri sözlü anlatma
+## Üç araştırma sorusunu nasıl anlatabiliriz?
 
 “Sık kullananlarla daha az kullananların amaçları farklı mı? Farklı amaçların araç tercihleri farklı mı? Sıklığa göre endişeler farklı mı? Hazır veri setinde bu üç soruyu araştırdık.”
 
@@ -122,9 +124,9 @@ Push için ekip üyesinin GitHub oturumu ve doğru branch/uzak depo bağlantıs�
 
 ## Olası sorular ve kısa cevaplar
 
-**Bu bir kişilik testi mi?** Hayır. Yanıt özeti ve aynı sıklık grubunun betimsel karşılaştırmasıdır.
+**Sonuç ekranındaki profil ne anlatıyor?** Ziyaretçinin verdiği yanıtları özetliyor. Yanındaki oranlar, aynı sıklıkta yapay zekâ kullanan anket katılımcılarına ait.
 
-**Buradaki yapay zekâ nerede?** Konu yapay zekâ kullanımıdır; uygulama AI modeli eğitmez. Kural ve istatistik kullanır.
+**Uygulama sonucu nasıl hesaplıyor?** Konumuz yapay zekâ araçlarının kullanımı. Prototip, sonucu hazır anket verisinden, karşılaştırma kurallarından ve grup sayımlarından hesaplıyor.
 
 **Kişi niye bu gruba girdi?** Önceden seçilmiş aynı kullanım sıklığı ölçütüyle. Amaç ve araç yüzdeleri bu grubun içinde hesaplanır.
 
@@ -138,7 +140,7 @@ Push için ekip üyesinin GitHub oturumu ve doğru branch/uzak depo bağlantıs�
 
 **86 ve 88 ne?** 86 kişi araç kullanmıyorum diyor. 88 kişinin sıklığı hiç/bıraktım. Sorular farklı, sayılar aynı kabul edilmez.
 
-**Class diyagramı varken kodda class yok mu?** Diyagram mantıksal nesne ilişkilerini gösteriyor. JavaScript uygulaması nesne ve fonksiyon modülleriyle kuruldu.
+**Sınıf diyagramını kodda nerede görebiliriz?** Diyagramdaki kutular, yanıt, referans verisi ve sonuç gibi JavaScript nesnelerini temsil ediyor. `src/engine.js` içindeki fonksiyonlar bu nesneleri kullanıyor.
 
 **Neden veritabanı yok?** Yeni yanıt saklamıyoruz; toplu referans verisi yeterli. Arka uç eklemek bu aşamada gereksiz.
 
@@ -146,11 +148,11 @@ Push için ekip üyesinin GitHub oturumu ve doğru branch/uzak depo bağlantıs�
 
 **Yaptıklarınızla planlarınız nasıl ayrılıyor?** Çalışan kod, testler ve kaynak notu gösterilir; mobil/klavye kontrolü, ekip kod incelemesi, slaytların son durumu ve prova açık görevdir.
 
-## Dönem sonuna doğru
+## Ara değerlendirmede sonraya bırakılan işler
 
 Kategori çevirilerini ekipçe gözden geçirme, erişilebilirlik/mobil/gizlilik testleri, grafik ve rapor açıklamalarını geliştirme, ilgili literatürü tamamlama ve arayüz kullanılabilirlik değerlendirmesi. Üyelik veya veri toplama eklemek zorunlu değildir.
 
-## Bu sürümün kontrol kaydı
+## Anket prototipinin kontrol kaydı
 
 - CSV ve XLSX normalize içerikleri birebir eşleşti.
 - 22 JavaScript hesaplama, kaynak kodu gizlilik ve temizleme testi geçti.
@@ -161,7 +163,7 @@ Kategori çevirilerini ekipçe gözden geçirme, erişilebilirlik/mobil/gizlilik
 - Sunumu yapacak kişinin VS Code üzerinden gerçek değişiklik, commit ve push gösterimi henüz doğrulanmadı.
 - GitHub canlı pano ve uzak depo bu yerel kontrollerle güncellenmiş sayılmaz.
 
-## Sunumdan önce uygulanacak kısa kontrol
+## Prova sırasında bakılacaklar
 
 1. Seyfettin `demo.html` dosyasını sunum bilgisayarında açar; anketi bitirip kaynak, grup büyüklüğü ve oranların anlamını açıklar.
 2. “Ankete dön” ile boş başlangıç; araştırma ekranına ve başka sekmeye geçişte temizleme kontrol edilir. Hiç kullanmayan kişi akışı da denenir.

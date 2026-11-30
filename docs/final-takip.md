@@ -1,6 +1,6 @@
 # Final teslimine kadar kalan işler
 
-İlk adım, ekipte hazır olan katalog ve uygulama dosyalarının güncel sürümlerini depoya almak. Aşağıdaki tabloda her işin sorumlusu ve işi kapatmadan önce bakacağımız noktalar yer alıyor. [Final gereksinimleri](gereksinim-analizi.md)
+İlk adım, ekipte hazır olan katalog ve uygulama dosyalarının güncel sürümlerini depoya almak. Tablonun son sütunu, işi kapatırken neyi kontrol edeceğimizi gösteriyor. [Final gereksinimleri](gereksinim-analizi.md)
 
 | Sorumlu | İş | Tamamlandığını nasıl anlayacağız? |
 |---|---|---|
@@ -16,7 +16,7 @@
 
 ## Final sürümünde deneyeceklerimiz
 
-Bunlar test sırasında beklediğimiz sonuçlar. Uygulamayı çalıştırdığımızda ekranda gördüğümüz sonucu ayrıca kaydedeceğiz.
+Son sütunda her denemenin beklenen sonucu var. Denemeyi yaptığımızda sürümü, tarihi, ortamı ve ekranda gerçekten gördüğümüz sonucu test kaydına yazacağız.
 
 | Gereksinim | Deneme | Beklenen sonuç |
 |---|---|---|

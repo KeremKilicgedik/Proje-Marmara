@@ -1,34 +1,26 @@
-# Gereksinim analizi
+# Kullanım Atlası için anket gereksinimleri
 
-Bu belge, uygulamanın ne yapması gerektiğini ve bunu nasıl kontrol edeceğimizi anlatıyor.
+Ara değerlendirme için hazırladığımız ilk prototipte ziyaretçi kısa bir anket doldurur. Sonuç ekranında kendi seçimlerini Mendeley anketinde aynı sıklıkta yapay zekâ kullanan kişilerin yanıtlarıyla karşılaştırır. Karşılaştırmanın kapsamı bu örneklemdir. [Final uygulamasının gereksinimleri](gereksinim-analizi.md) ayrı belgede yer alır.
 
-## Amaç ve kullanıcılar
+## Ankette ve sonuç ekranında beklenen davranışlar
 
-AI kullanımını merak eden öğrenciler ve ziyaretçiler kısa anketi doldurup hazır veri setindeki aynı sıklık grubuyla karşılaştırma yapabilsin. Sonuçlar bütün toplumu temsil etmez.
-
-## Fonksiyonel gereksinimler: uygulamanın yapacağı işler
-
-| Kod | Beklediğimiz davranış | Kontrolü |
+| Kod | İşlem | Kontrol |
 |---|---|---|
-| F1 | Anket sorularını gösterme ve yanıtları kontrol etme | Boş yanıtta uyarı verir. Anket sırasında önceki soruya dönülebilir. |
-| F2 | Kullanım özetini gösterme | Seçilen sıklık ve amaç açıklanır. Kişilik etiketi verilmez. |
-| F3 | Referans grubuyla karşılaştırma | Aynı sıklık grubundaki kişi sayısını, seçeneğin sayısını ve oranını gösterir. |
-| F4 | Küçük grupları açıklama | Geçerli kişi sayısı 30'dan azsa yüzde yerine açıklama gösterir. Bu bilimsel güvenilirlik sınırı değildir. |
-| F5 | Genel öneri gösterme | Öneri, araştırma sonucu gibi sunulmaz. |
-| F6 | Yeni anketi boş başlatma | Sonuçtan sonra ham seçimler silinir. Ankete dönüş, ekran/sekme değişimi ve hata durumlarında eski yanıt/sonuç temizlenir. |
-| F7 | Araştırma sonuçlarını gösterme | Üç hipotezin sorusu, sonucu ve sınırları görülebilir. |
+| F1 | Soruları yanıtlamak | Ziyaretçi boş yanıtla ilerlemeye çalıştığında uyarı görür. Önceki soruya dönüp seçimini değiştirebilir. |
+| F2 | Kullanım özetini okumak | Özet, ziyaretçinin seçtiği sıklığı ve amacı açıklar. Kişilik değerlendirmesi içermez. |
+| F3 | Referans grubuyla karşılaştırmak | Sonuçta aynı sıklık grubundaki kişi sayısı, seçeneği işaretleyenlerin sayısı ve oranı görünür. |
+| F4 | Küçük grupları göstermek | Bir soruda geçerli kişi sayısı 30’un altına düşerse yüzde yerine kısa bir açıklama görünür. Bu eşik, yüzdelerin ekranda nasıl sunulacağıyla ilgilidir. |
+| F5 | Genel öneriyi okumak | Elle yazılan genel öneri, ekranda araştırma bulgusundan ayırt edilebilir. |
+| F6 | Yeni ankete başlamak | Sonuç hesaplanınca ham seçimler silinir. Ankete dönüşte, ekran veya sekme değiştiğinde ve hata durumunda önceki yanıtlardan ve sonuçtan kalan bilgiler temizlenir. |
+| F7 | Araştırmayı incelemek | Üç hipotezin sorusu, sonucu ve yorum sınırları okunabilir. |
 
-## Fonksiyonel olmayan gereksinimler: nasıl çalışmalı?
+## Gizlilik, tekrarlanabilirlik ve erişim
 
-| Kod | Beklediğimiz özellik | Kontrolü |
+| Kod | Koşul | Kontrol |
 |---|---|---|
-| NF1 | Yeni yanıtları kaydetmeme ve göndermeme | Kod, ağ, depolama ve URL kontrolleri. |
-| NF2 | Aynı girdide aynı sonucu verme | Aynı yanıt, veri ve kural sürümüyle hesaplama testi. |
-| NF3 | Mobil ve klavyeyle kullanılabilme | Dar ekran ve klavye denemesi. Uygulamalı kontrol henüz açık. |
-| NF4 | Sayıların anlaşılır olması | Kaynak, kişi sayısı ve oran hesabını kontrol etme. |
+| NF1 | Yeni yanıtlar kaydedilmez veya gönderilmez. | Kod, ağ istekleri, tarayıcı depolaması ve URL incelenir. |
+| NF2 | Aynı koşullarda aynı sonuç elde edilir. | Aynı yanıtlarla, aynı veri ve kural sürümünde hesaplama tekrarlanır. |
+| NF3 | Anket dar ekranda ve klavyeyle kullanılabilir. | Telefon genişliğinde ve yalnızca klavyeyle anket denenir. Ara değerlendirme kaydında bu kontrol açıktı. |
+| NF4 | Sayılar yorumlanabilir. | Her sonuçta kaynak, kişi sayısı ve oran hesabı kontrol edilir. |
 
-## İlk kapsam
-
-Kullanıcı hesabı, yeni yanıt veritabanı veya dış AI servisi yok. Formu yeni araştırma verisi toplamak için kullanmıyoruz. Model eğitmiyoruz.
-
-Pazartesi için temel akışın çalışmasını, belgelerin kodla uyuşmasını ve ekibin yaptığı işi açıklayabilmesini hedefliyoruz. Kalan görevleri açıkça göstereceğiz.
+İlk prototip, hazır veriyi tarayıcıda karşılaştırmak için tasarlandı. Üyelik, yeni yanıt veritabanı, dış yapay zekâ servisi ve model eğitimi bu çalışmanın kapsamı dışındaydı. Ara değerlendirmede hedef, anketten sonuca kadar olan akışı göstermek ve ekibin bu akışı kod ve belgeler üzerinden açıklayabilmesiydi. [Anketin tasarımı](tasarim.md)

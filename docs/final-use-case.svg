@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="700" viewBox="0 0 930 700" role="img" aria-labelledby="title desc">
+  <title id="title">Final uygulaması için kullanım senaryosu diyagramı</title>
+  <desc id="desc">Kullanıcı, sistem sınırı içindeki dokuz işlemi başlatabilir. F1–F9 kodları final gereksinimlerine karşılık gelir.</desc>
+  <rect width="930" height="700" fill="white"/>
+  <rect x="215" y="15" width="700" height="668" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#16263a">
+    <text x="565" y="48" font-size="19" font-weight="bold">Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi</text>
+    <g fill="none" stroke="#28475d" stroke-width="3">
+      <circle cx="84" cy="322" r="15"/><path d="M84 337v47m-30-29h60m-30 29-24 35m24-35 24 35"/>
+    </g>
+    <text x="84" y="449" font-size="19">Kullanıcı</text>
+    <line x1="115" y1="355" x2="271" y2="92" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="92" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="97" font-size="16">F1 · Kullanım amacını, mevcut aracı ve ücret tercihini belirtmek</text>
+    <line x1="115" y1="355" x2="271" y2="161" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="161" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="166" font-size="16">F2 · Katalogda araç aramak ve sonuçları filtrelemek</text>
+    <line x1="115" y1="355" x2="271" y2="230" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="230" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="235" font-size="16">F3 · Önerilen araçları ve önerilme nedenlerini görmek</text>
+    <line x1="115" y1="355" x2="271" y2="299" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="299" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="304" font-size="16">F4 · Kullandığı araca ücretsiz alternatif bulmak</text>
+    <line x1="115" y1="355" x2="271" y2="368" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="368" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="373" font-size="16">F5 · İki ila dört aracı yan yana karşılaştırmak</text>
+    <line x1="115" y1="355" x2="271" y2="437" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="437" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="442" font-size="16">F6 · Kullanım rehberini okumak ve resmî siteye gitmek</text>
+    <line x1="115" y1="355" x2="271" y2="506" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="506" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="511" font-size="16">F7 · Bir aracı favorilere eklemek veya favorilerden çıkarmak</text>
+    <line x1="115" y1="355" x2="271" y2="575" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="575" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="580" font-size="16">F8 · Kişisel puan vermek, puanı değiştirmek veya silmek</text>
+    <line x1="115" y1="355" x2="271" y2="644" stroke="#617585" stroke-width="1.4"/>
+    <ellipse cx="576" cy="644" rx="305" ry="26" stroke="#42647c" fill="white"/>
+    <text x="576" y="649" font-size="16">F9 · Dili ve temayı seçmek</text>
+  </g>
+</svg>

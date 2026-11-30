@@ -1,18 +1,20 @@
-# Veri, yöntem ve gizlilik
+# Kullanım Atlası’nda kullandığımız veri ve yöntem
 
-## Kaynak ve doğrulama
+Bu çalışma, anket prototipindeki karşılaştırmaların dayanağıdır. Final uygulamasındaki araç önerilerinin tasarımı [ayrı belgede](final-tasarim.md) yer alıyor.
 
-Abhijeet Kumar, **AI Tools and Technology Trends**, Mendeley Data, v1. DOI: https://doi.org/10.17632/wphjf9t7bv.1. Kaynak: https://data.mendeley.com/datasets/wphjf9t7bv/1. Lisans: CC BY 4.0. Toplu paket, Türkçe etiketleme ve analizler bu proje kapsamında hazırlanmıştır.
+## Anket verisi nereden geliyor?
+
+Abhijeet Kumar’ın Mendeley Data’da yayımladığı veri setinin ilk sürümünü kullandık (DOI `10.17632/wphjf9t7bv.1`, CC BY 4.0). Türkçe etiketleri, toplu veri dosyasını ve analizleri proje için hazırladık. [AI Tools and Technology Trends](https://data.mendeley.com/datasets/wphjf9t7bv/1)
 
 Yüklenen CSV'de 1.481 kayıt, sekiz dolu soru alanı ve tamamen boş `.` sütunu vardır. Sekiz soru alanında boş yanıt yoktur. İncelenen araç, amaç, sıklık ve endişe alanlarında her kayıt bir tek seçimli kategori içerir; metin içindeki virgüller çoklu seçim ayıracı sayılmamıştır. Yaş/cinsiyet değişkeni yoktur.
 
-CSV analiz kaynağıdır. Birlikte gönderilen XLSX'in 1.482 satırı (başlık dahil) ve dokuz sütunu dış boşluklar normalize edildikten sonra CSV ile birebir eşleşmiştir; kaynak dosyalar depoya dağıtılmaz. Pakette CSV SHA-256 özeti bulunur.
+Analizi CSV üzerinde yaptık. XLSX dosyasındaki dokuz sütunu ve başlıkla birlikte 1.482 satırı da karşılaştırdık. Baş ve sondaki boşlukları temizleyince iki dosyanın içeriği eşleşti. Depoda ham yanıtlar yerine toplu sayımlar ve kaynak CSV’nin SHA-256 özeti yer alıyor.
 
-## Temizleme kararları
+## Anketi analize nasıl hazırladık?
 
 Başlık ve değerlerdeki dış boşluklar temizlendi. Tamamen boş sütun analize alınmadı. İngilizce kaynak kategorileri korunarak ayrı Türkçe etiketler eklendi. Kayıtlar yalnız aynı yanıt kombinasyonunu taşıdığı için silinmedi; katılımcı kimliği olmadığından birebir aynı yanıtlar gerçek tekrar kayıt olarak kanıtlanamaz.
 
-Önceki proje belgesindeki 86 sayısı **araç kullanmıyorum** yanıtının sayısıdır. Güncel CSV'de sıklığı **Never 51 + bıraktım 37 = 88** olan kişi vardır. İki tanım birbirine eşit değildir. Ana araştırmada tüm kayıtlar tutuldu. Güncel kullanım belirtmeyenleri çıkaran 1.393 kişilik ek analiz duyarlılık kontrolü olarak raporlandı; ana sonuçla karıştırılmadı.
+Araç sorusunda 86 kişi **araç kullanmadığını** belirtti. Sıklık sorusunda ise 51 kişi **hiç kullanmadığını**, 37 kişi **kullanmayı bıraktığını** söyledi. İkinci sorunun toplamı 88. Ana analizde 1.481 kaydın tamamını tuttuk. Sonucun güncel kullanıcılarda değişip değişmediğini görmek için ayrıca bu 88 kişiyi çıkarıp kalan 1.393 kayıtla hesaplamayı tekrarladık.
 
 ## Üç araştırma hipotezi
 
@@ -49,7 +51,7 @@ Bu bölümde hazır veri setindeki üç ilişkiyi araştırıyoruz. Yeni ziyaret
 
 **Sonuç:** Anlamlı ilişki gösterecek yeterli kanıt bulamadık. “Hiç ilişki yok” demiyoruz. Anket endişenin şiddetini değil, seçilen endişe kategorisini ölçüyor.
 
-### Tablodaki terimler ne demek?
+### Sonuç tablosu nasıl okunur?
 
 - **H₀:** Her testte değerlendirdiğimiz “ilişki yoktur” varsayımı.
 - **p değeri:** H₀ varsayımı altında, en az gözlediğimiz kadar uç bir sonucun ne ölçüde beklenebileceğini gösterir. Karar eşiğimiz 0,05. H₀'ın doğru olma olasılığı değildir.
@@ -78,7 +80,7 @@ H₀'ın reddedilememesi ilişkisizliğin kanıtı değildir. Test sonuçları b
 
 </details>
 
-## Uygulamadaki karşılaştırma
+## Ziyaretçiyi hangi grupla karşılaştırıyoruz?
 
 Referans grubu yalnız **aynı kullanım sıklığı** ile seçilir. Böylece amaçla grup seçip o amacın oranını şaşırtıcı bir bulgu gibi sunmayız. Bir sorunun paydası gruptaki geçerli kişi sayısı, payı ilgili seçeneği bildiren kişi sayısıdır. Bu dosyadaki alanlar tek seçimlidir. Her soru için n ve seçeneğin kişi sayısı gösterilir.
 
@@ -86,15 +88,15 @@ n<30 için yüzde gösterilmez. Bu pratik bir gösterim kuralıdır; n≥30 olma
 
 Profil, kişinin sıklık ve amaç yanıtının özetidir; gizli skor veya eğitilmiş model yoktur. Genel öneriler elle yazılmıştır ve bilimsel bulgudan ayrı etiketlenir. Veri setinde olmayan demografik özellikler veya örneklem dışı genellemeler üretilmez.
 
-## Gizlilik
+## Anket yanıtları nerede işleniyor?
 
 Yanıtlar yalnız JavaScript belleğinde tutulur. Yanıtları sunucuya gönderme, URL/konsola yazma, çerez/localStorage/sessionStorage/IndexedDB kullanma yoktur. Harici analitik veya AI servisi yoktur. Sonuç hesaplanıp çizildikten sonra ham seçimler ve form alanları temizlenir. Ankete dönüş, diğer uygulama ekranları, sekmenin gizlenmesi, bağlantı açma, hata, yenileme ve geri/ileri önbelleği dönüşünde sonuçlar da temizlenir. `connect-src 'none'` ve `form-action 'none'` ek koruma sağlar; modül dosyaları aynı kökenden yüklenir.
 
 Barındırma sağlayıcısı IP/erişim kayıtları tutabilir; “hiçbir veri işlenmez” denmez. Kerem, Opera GX üzerinde denediği anket–sonuç senaryosunda Network listesinin ve Local Storage, Session Storage, IndexedDB, Cookies alanlarının boş olduğunu bildirdi. Bu kullanıcı gözlemi, 22 otomatik testten ayrı kaydedilir; bütün tarayıcılar için eksiksiz doğrulama veya hukuki güvence sayılmaz.
 
-## Yeniden üretme
+## Toplu sayımları yeniden hesaplama
 
-Python 3 ve NumPy ile proje kökünden:
+Python 3 ve NumPy kurulu olduğunda proje klasöründe şu komutu çalıştırabilirsiniz.
 
 ```bash
 python scripts/prepare_data.py "kaynak-dosya.csv"
@@ -108,9 +110,9 @@ Bu komut `data/reference.js` dosyasını yeniden üretir. İçinde kaynak hash'i
 
 | Kaynak | İncelenen nokta | Projemizdeki karşılığı ve sınırı |
 |---|---|---|
-| [Kumar, AI Tools and Technology Trends, v1, 2026](https://data.mendeley.com/datasets/wphjf9t7bv/1) | Öğrencilerin AI kullanımı ve tercihleri için çevrim içi anket; açık veri ve CC BY 4.0 lisansı | Analizimizin asıl kaynağı. Kaynak sayfasının genel açıklamasına rağmen yüklenen dosyada yaş/cinsiyet bulunmadığı dosya üzerinden doğrulandı. Örneklem topluma genellenmez. |
+| [Kumar, AI Tools and Technology Trends, v1, 2026](https://data.mendeley.com/datasets/wphjf9t7bv/1) | Yayımlayan kişinin öğrenci kullanımına yönelik olarak tanıttığı çevrim içi anket. Veriler CC BY 4.0 lisanslı. | Analizin kaynağı bu dosya. Kayıtlarda yaş, cinsiyet veya öğrenci statüsünü doğrulayabileceğimiz bir alan yok. Sonuçlar anketi yanıtlayan kişilerle sınırlı. |
 | [Stack Overflow Developer Survey 2025 — AI](https://survey.stackoverflow.co/2025/ai) | AI kullanımının yanında çıktıya güven ve kullanım güçlüklerini ayrı sorularla inceliyor | Kullanım ve endişenin ayrı boyutlar olarak ele alınmasına örnek. Geliştirici kitlesi ve soruları farklı olduğundan sayımları Mendeley verisiyle birleştirmiyoruz. |
 
 Stack Overflow raporunda doğruluğa güvenmeyenlerin oranı %46, güvenenlerin oranı %33 olarak veriliyor. Bu sayı bizim örneklemimizin sonucu değildir; kullanım yaygınlığı ile güvenin aynı kavram olmadığını tartışmak için dış araştırma bağlamıdır. Kaynak: yukarıdaki AI sayfasının “Accuracy of AI tools” bölümü.
 
-Bizim yazılım katkımız, hazır anket sonuçlarını göstermekle birlikte ziyaretçinin seçimine göre aynı kullanım sıklığı grubunun dağılımını hesaplayan, kaynağı ve paydayı görünür kılan bir arayüzdür. Yeni bir psikometrik ölçüm veya makine öğrenmesi modeli geliştirdiğimizi iddia etmiyoruz.
+Prototip, ziyaretçinin seçtiği kullanım sıklığına göre referans grubunu bulur. Sonuç ekranında her oranla birlikte kaynağı ve o soruyu yanıtlayan kişi sayısını gösterir. Ziyaretçinin gördüğü profil, kendi verdiği yanıtların özetidir.

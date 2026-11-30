@@ -1,8 +1,10 @@
-# Tasarım, kullanım senaryoları ve UML
+# Kullanım Atlası anketinin tasarımı
 
-## Kullanım senaryosu (UC) ne demek?
+Bu belge ilk anket prototipinin nasıl çalıştığını anlatır. Araç kataloğunun diyagramları [final tasarımında](final-tasarim.md) yer alıyor.
 
-UC, Use Case kısaltmasıdır: bir aktörün sistemle ne yaptığını anlatır. Kullanıcıya gösterilen ekran adı veya kod değildir.
+## Kullanım senaryoları
+
+Her satır, ziyaretçinin ankette ne yapmak istediğini gösterir. Son sütundaki kodlar [anket gereksinimlerine](anket-prototipi-gereksinimleri.md) karşılık gelir.
 
 | UC | Aktör | Eylem | İlgili gereksinim |
 |---|---|---|---|
@@ -13,11 +15,11 @@ UC, Use Case kısaltmasıdır: bir aktörün sistemle ne yaptığını anlatır.
 | UC-05 | Ziyaretçi | Araştırma sonuçlarını inceler | F7 |
 
 
-![Use Case diyagramı](use-case.svg)
+![Kullanım Atlası için kullanım senaryosu diyagramı](use-case.svg)
 
 Diyagramda beş ziyaretçi işlemi var. Referans paketi hazırlamayı ayrı gösteriyoruz çünkü bunu uygulamayı geliştirirken ekip yapıyor. Ekip, canlı kullanıcı yanıtlarına erişmiyor.
 
-### Kısa kullanım senaryoları
+### Her senaryoda ne olur?
 
 | İşlem | Normal akış | Alternatif durum |
 |---|---|---|
@@ -27,11 +29,11 @@ Diyagramda beş ziyaretçi işlemi var. Referans paketi hazırlamayı ayrı gös
 | UC-04 Yeni anket | Ankete döner ve boş başlangıç görür. | Önceki sonuçtaki seçimler geri yüklenmez. |
 | UC-05 Araştırma | Üç araştırma sorusunu, sonucu ve sınırlılıkları okur. | Bu ekrana geçiş önceki yanıt/sonucu temizler. |
 
-**Veri hazırlama:** Ekip kaynak CSV'yi kontrol eder, `scripts/prepare_data.py` ile toplu referansı üretir ve sayımları inceler. Bu geliştirme işidir. Yeni ziyaretçilerin yanıtları bu dosyaya eklenmez.
+Ekip, veri hazırlarken kaynak CSV'yi kontrol eder, `scripts/prepare_data.py` ile toplu referansı üretir ve sayımları inceler. Bu geliştirme işidir. Yeni ziyaretçilerin yanıtları bu dosyaya eklenmez.
 
-**Temizleme bir kullanıcı işlemi değildir:** Kullanıcı yeni ankete başlamak ister. Belleği, formu ve sonuç ekranını kod temizler. Bu yüzden Use Case adını “Yeni ankete başla” olarak kullandık.
+UC-04’te ziyaretçinin amacı yeni bir ankete başlamaktır. Önceki yanıtları bellekten, formdan ve sonuç ekranından temizleme işini uygulama üstlenir.
 
-## Activity: işlemler hangi sırayla ilerliyor?
+## Aktivite diyagramı
 
 Bu diyagram anketin doldurulmasından sonuca kadar olan sırayı gösteriyor. Boş yanıt uyarısı ve yeni ankete dönüş de akışın parçası.
 
@@ -57,7 +59,7 @@ flowchart TD
     P --> N([Bitiş])
 ```
 
-## Class: kodda hangi veri yapıları var?
+## Sınıf diyagramı
 
 `Answers` seçimleri, `ReferenceData` toplu referansı, `ComparisonResult` hesaplanan sonucu, `Distribution` ise bir sorunun sayı ve oran dağılımını temsil ediyor.
 
@@ -93,10 +95,10 @@ classDiagram
     ComparisonResult "1" *-- "1..3" Distribution
 ```
 
-Bu, JavaScript nesnelerinin mantıksal modelidir; kodda bulunmayan `class` tanımları varmış gibi sunulmaz. `src/engine.js` içindeki `validate` ve `compare` fonksiyonları bu nesnelerle çalışır. `src/app.js` form ve ekran yönetimini yapar. Her nesnenin kod karşılığı sunumda gösterilebilir.
+Diyagram, JavaScript nesnelerinin hangi bilgileri taşıdığını ve birbirleriyle nasıl ilişkilendiğini gösterir. Hesaplamayı `src/engine.js` içindeki `validate` ve `compare` fonksiyonları yapar. Form ve ekran geçişleri `src/app.js` içindedir.
 
-## Mimari kararı
+## Prototip nasıl çalışıyor?
 
-HTML/CSS/JavaScript ve statik veri paketi seçildi. Kurulum ve sunucu kodu ihtiyacı azdır; Seyfettin modülleri ayrı ayrı geliştirebilir. Hesaplama tarayıcıda yapılır. Python yalnız kaynak CSV'den toplu referans ve araştırma analizi üretmek için kullanılır. Araştırma sonuçları kullanıcı formu doldurulduğunda tekrar test edilmez.
+Arayüzü HTML, CSS ve JavaScript ile hazırladık. Seyfettin’in ekranları ve hesaplamayı ayrı geliştirebilmesi için kodu modüllere ayırdık. Karşılaştırma ziyaretçinin tarayıcısında yapılır. Python, kaynak CSV’den toplu veriyi ve araştırma sonuçlarını üretir. Araştırma testleri veri hazırlığı sırasında çalışır.
 
-Veri depolayan arka uç, kullanıcı hesabı veya dış AI API'si yoktur. Yerel HTTP sunucusu statik dosya servis eder; uygulama yanıtı alan bir uç nokta içermez.
+Yerel HTTP sunucusu yalnızca sayfayı, kodu ve toplu veri dosyasını tarayıcıya iletir. Anketi kullanmak için hesap açmak gerekmez. Prototip yeni yanıtları saklayan bir arka uç ya da dış yapay zekâ servisi kullanmaz.

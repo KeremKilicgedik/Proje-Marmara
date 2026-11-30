@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="820" viewBox="0 0 1060 820" role="img" aria-labelledby="title desc">
-<title id="title">Yapay zekâ kullanım karşılaştırma uygulaması kullanım durumları</title>
+<title id="title">Kullanım Atlası anket prototipinin kullanım senaryoları</title>
 <desc id="desc">Ziyaretçi anket ve sonuç ekranlarını kullanır. Ekip referans veriyi geliştirme aşamasında hazırlar.</desc>
 <rect width="1060" height="820" fill="white"/>
 <g font-family="Arial, sans-serif" font-size="16" fill="#172033" stroke="#233c61">
 <rect x="250" y="35" width="560" height="560" rx="8" fill="#f5f7fb"/>
-<text x="530" y="65" text-anchor="middle" stroke="none" font-weight="bold">AI kullanım karşılaştırma uygulaması</text>
+<text x="530" y="65" text-anchor="middle" stroke="none" font-weight="bold">Kullanım Atlası · Anket prototipi</text>
 <circle cx="115" cy="220" r="16" fill="white"/>
 <path d="M115,236v48m-28,-30h56m-28,30l-24,34m24,-34l24,34" fill="none" stroke-width="2"/>
 <text x="115" y="345" text-anchor="middle" stroke="none">Ziyaretçi</text>
@@ -12,23 +12,23 @@
 <path d="M940,681v48m-28,-30h56m-28,30l-24,34m24,-34l24,34" fill="none" stroke-width="2"/>
 <text x="940" y="790" text-anchor="middle" stroke="none">Ekip üyesi</text>
 <ellipse cx="530" cy="115" rx="240" ry="28" fill="white"/>
-<text x="530" y="121" text-anchor="middle" stroke="none">UC-01 Kaynak ve gizliliği incele</text>
+<text x="530" y="121" text-anchor="middle" stroke="none">UC-01 Veri kaynağını ve gizlilik bilgisini okumak</text>
 <line x1="145" y1="255" x2="290" y2="115"/>
 <ellipse cx="530" cy="195" rx="240" ry="28" fill="white"/>
-<text x="530" y="201" text-anchor="middle" stroke="none">UC-02 Anketi doldur ve kontrol et</text>
+<text x="530" y="201" text-anchor="middle" stroke="none">UC-02 Anketi doldurmak ve yanıtları gözden geçirmek</text>
 <line x1="145" y1="255" x2="290" y2="195"/>
 <ellipse cx="530" cy="275" rx="240" ry="28" fill="white"/>
-<text x="530" y="281" text-anchor="middle" stroke="none">UC-03 Özet, karşılaştırma ve öneri</text>
+<text x="530" y="281" text-anchor="middle" stroke="none">UC-03 Özeti, grup karşılaştırmasını ve öneriyi görmek</text>
 <line x1="145" y1="255" x2="290" y2="275"/>
 <ellipse cx="530" cy="355" rx="240" ry="28" fill="white"/>
-<text x="530" y="361" text-anchor="middle" stroke="none">UC-04 Yeni ankete başla</text>
+<text x="530" y="361" text-anchor="middle" stroke="none">UC-04 Yeni bir ankete başlamak</text>
 <line x1="145" y1="255" x2="290" y2="355"/>
 <ellipse cx="530" cy="435" rx="240" ry="28" fill="white"/>
-<text x="530" y="441" text-anchor="middle" stroke="none">UC-05 Araştırmayı incele</text>
+<text x="530" y="441" text-anchor="middle" stroke="none">UC-05 Araştırma sonuçlarını incelemek</text>
 <line x1="145" y1="255" x2="290" y2="435"/>
 <rect x="250" y="630" width="560" height="145" rx="8" fill="#f5f7fb"/>
 <text x="530" y="660" text-anchor="middle" stroke="none">Veri hazırlama (geliştirme aşaması)</text>
 <ellipse cx="530" cy="715" rx="240" ry="28" fill="white"/>
-<text x="530" y="721" text-anchor="middle" stroke="none">Referans paketini hazırla</text>
+<text x="530" y="721" text-anchor="middle" stroke="none">Toplu veriyi kaynak dosyadan hazırlamak</text>
 <line x1="910" y1="700" x2="770" y2="715"/>
 </g></svg>
