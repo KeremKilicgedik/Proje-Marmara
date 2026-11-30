@@ -1,0 +1,57 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[turkish]{babel}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+\title{Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi}
+\author{\IEEEauthorblockN{Kerem Kılıçgedik, Seyfettin Ökmen, Suhayb Alalwohs, Umut Yaş}
+\IEEEauthorblockA{Marmara Üniversitesi\\Yazılım Mühendisliği Temelleri}}
+\maketitle
+
+\begin{abstract}
+\textit{Çalışan sürüm ve testler tamamlandığında problem, yöntem, doğrulanmış bulgular ve sonucu 150--250 kelimeyle özetleyin.}
+\end{abstract}
+
+\begin{IEEEkeywords}
+yapay zekâ araçları, araç kataloğu, kural tabanlı öneri, web uygulaması
+\end{IEEEkeywords}
+
+\section{Giriş}
+Yapay zekâ araçlarının kullanım alanları, ücret koşulları ve kotaları farklılık gösterir. Projenin amacı, ziyaretçilerin bir kullanım amacına göre araç bulmasını, seçenekleri karşılaştırmasını ve mevcut araçları için ücretsiz alternatifleri incelemesini kolaylaştıran bir web uygulaması geliştirmektir.
+
+\section{İlgili Çalışmalar}
+\textit{Doğrulanmış öneri sistemi kaynaklarını ve araç kataloglarını karşılaştırın. Kullanılan her kaynağa metin içinde atıf ekleyin.}
+
+\section{Yöntem}
+\subsection{Gereksinimler ve Mimari}
+Ziyaretçi amaç, mevcut araç ve ücret tercihi üzerinden araç arayabilir ve iki ila dört aracı aynı ölçütlerle karşılaştırabilir. Final tasarımında arayüz HTML, CSS ve JavaScript kullanır. Favoriler ve kriter puanlarının tarayıcıda tutulması öngörülür. Ekip kodu tamamlandığında bileşenleri ve kullanılan sürümleri bu bölümde belgeleyin.
+
+\subsection{Veri Kaynakları}
+Mendeley anketi, önceki prototipte yapay zekâ kullanım alışkanlıklarını incelemek için kullanılmıştır \cite{kumar}. Final araç kataloğu için kaynak adı, sürüm, URL, erişim tarihi ve lisans alanlarını kaynak doğrulamasından sonra doldurun.
+
+\subsection{UML Tasarımı}
+\textit{Kullanım senaryosu, aktivite ve sınıf diyagramlarının son sürümlerini ekleyin. Her şekle metinden atıf verin ve alt yazısında kaynağını belirtin.}
+Kullanım senaryosu diyagramı ziyaretçinin katalog, öneri, karşılaştırma ve kişisel kayıtlarla etkileşimini gösterir. Aktivite diyagramı, tercih seçiminden eşleşme ve boş sonuç yollarına kadar öneri akışını tanımlar. Sınıf diyagramı katalog, araç, tercihler, öneri, karşılaştırma ve yerel kayıtlar arasındaki ilişkileri gösterir.
+
+\subsection{Öneri Algoritması}
+Taslak akış, araçları amaç ve ücret tercihine göre süzer. Her öneri için eşleşme nedeni gösterilir. Eşleşme bulunamadığında seçili ölçütler korunur ve boş sonuç açıklanır. Uygulama tamamlandığında sıralama, mevcut araç ve eksik veri kurallarını kod üzerinden doğrulayın.
+
+\section{Bulgular}
+\textit{Yalnız çalıştırılan testler için sürüm, tarih, test ortamı, senaryo, beklenen sonuç ve gerçekleşen sonucu raporlayın. Şekil ve tablolara metin içinde atıf verin.}
+
+\section{Sonuç ve Sınırlılıklar}
+\textit{Değerlendirmede doğrulanan işlevleri, gözlenen sorunları ve katalog kapsamının etkisini yazın. Ücret ve kota bilgileri için doğrulama tarihini belirtin.}
+
+\section*{Ekip Katkıları ve Yapay Zekâ Kullanımı}
+\textit{Her üyenin tamamladığı işi sürüm geçmişi ve teslim dosyalarıyla doğrulayın.}
+Codex, UML taslakları ve rapor iskeletinin oluşturulmasına destek vermiştir. Teslimden önce dil düzenleme ve içerik üretimi kapsamındaki diğer kullanımları ekleyin.
+
+\begin{thebibliography}{1}
+\bibitem{kumar}
+A. Kumar, \emph{AI Tools and Technology Trends}, Mendeley Data, v1.
+DOI \href{https://doi.org/10.17632/wphjf9t7bv.1}{10.17632/wphjf9t7bv.1}.
+\end{thebibliography}
+\end{document}
