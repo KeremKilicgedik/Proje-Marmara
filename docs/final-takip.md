@@ -1,28 +1,28 @@
-# Final görev takibi
+# Final teslimine kadar kalan işler
 
-Bu liste, [final gereksinimlerine](gereksinim-analizi.md) göre teslim için kalan işleri ve tamamlanma ölçütlerini gösterir. Ekipte hazır dosyalar varsa önce onların güncel sürümleri depoya alınır.
+İlk adım, ekipte hazır olan katalog ve uygulama dosyalarının güncel sürümlerini depoya almak. Aşağıdaki tabloda her işin sorumlusu ve işi kapatmadan önce bakacağımız noktalar yer alıyor. [Final gereksinimleri](gereksinim-analizi.md)
 
-| Sorumlu | Görev | Tamamlanma ölçütü |
+| Sorumlu | İş | Tamamlandığını nasıl anlayacağız? |
 |---|---|---|
-| Suhayb Alalwohs | Araç kataloğunu ve veri kaynağı kaydını yükle | Araç kimliği, amaç, ücret, kota, rehber ve resmî bağlantı alanları görülebiliyor. Veri kaynağı, sürüm, erişim tarihi ve lisans belgelenmiş. |
-| Seyfettin Ökmen | Final arayüzünü ve sunum demosunu hazırla | Katalog ve araç ayrıntıları açılıyor. TR/EN ile açık ve koyu tema değiştirilebiliyor. Telefon ve klavyeyle temel akış tamamlanabiliyor. |
-| Umut Yaş | Arama, öneri, karşılaştırma ve kişisel kayıtları bağla | Amaç ve ücret birlikte filtreleniyor. Boş sonuç ve 2–4 araç sınırı doğru çalışıyor. Favori ve kişisel puan değişiklikleri sayfa yenilenince korunuyor. |
-| Kerem Kılıçgedik | UML’yi kodla eşleştir | Üç diyagramdaki işlemler ve veri yapıları final sürümle karşılaştırılmış. Her diyagramın altında açıklama yer alıyor. |
-| Kerem Kılıçgedik | GitHub belgelerini ve yayın bağlantısını güncelle | README gerçek çalıştırma adımlarını gösteriyor. Canlı bağlantı telefon ve bilgisayarda açılıyor. |
-| Ekip | Final sürümünü test et | Her senaryo için tarih, sürüm, ortam, beklenen sonuç, gerçekleşen sonuç ve durum kayıtlı. |
-| Kerem Kılıçgedik | Final raporunu tamamla | IEEE Conference A4 PDF, LaTeX kaynakları, görseller ve Overleaf görüntüleme bağlantısı teslim paketinde. Kaynak, lisans, katkı ve yapay zekâ kullanım kayıtları doğrulanmış. |
+| Suhayb Alalwohs | Araç kataloğunu depoya eklemek | Bir kayıttan aracın kimliğine, kullanım amacına, ücretine, kotasına, rehberine ve resmî sitesine ulaşabiliyoruz. Kataloğun kaynağı, sürümü, erişim tarihi ve lisansı belgede yazıyor. |
+| Seyfettin Ökmen | Arayüzü ve sunum demosunu hazırlamak | Katalogdan bir araç kartını açabiliyoruz. Türkçe ve İngilizce arasında geçiş yapabiliyor, açık veya koyu temayı seçebiliyoruz. Arama ve karşılaştırmayı telefonda ve yalnızca klavye kullanarak tamamlayabiliyoruz. |
+| Umut Yaş | Katalogdaki araçlarla arama, öneri ve karşılaştırmayı çalıştırmak | Öneriler amaç ve ücret tercihlerine uyuyor. Eşleşme yoksa ekranda uygun araç bulunamadığı yazıyor. Karşılaştırma 2–4 araçla çalışıyor. Favoriler ve kişisel puanlar sayfayı yenileyince son hâliyle geliyor. |
+| Kerem Kılıçgedik | Üç UML diyagramını uygulamayla karşılaştırmak | Diyagramlardaki işlemler, veri yapıları ve her şeklin altındaki açıklama final sürümüyle uyuşuyor. |
+| Kerem Kılıçgedik | README’yi ve yayın bağlantısını kontrol etmek | README’deki adımları izleyerek uygulamayı açabiliyoruz. Yayın bağlantısı hem telefonda hem bilgisayarda çalışıyor. |
+| Ekip | Final sürümünü denemek | Test kaydında tarih, sürüm, ortam, beklenen sonuç ve ekranda görülen sonuç yer alıyor. Hangi testlerin geçtiği ve hangilerinde sorun çıktığı kayıttan anlaşılabiliyor. |
+| Kerem Kılıçgedik | Raporu ve teslim dosyalarını hazırlamak | IEEE Conference A4 PDF, LaTeX kaynakları, görseller ve Overleaf görüntüleme bağlantısı hazır. Kaynak ve lisans bilgileri kullanılan dosyalarla, katkı ve yapay zekâ beyanları yapılan işle örtüşüyor. |
 
-[Tasarım ve UML](final-tasarim.md) · [IEEE LaTeX rapor taslağı](final-rapor-taslagi.tex)
+[Tasarım ve UML](final-tasarim.md) · [LaTeX rapor taslağı](final-rapor-taslagi.tex)
 
-## İlk test senaryoları
+## Final sürümünde deneyeceklerimiz
 
-Bu senaryolar final uygulaması yayımlandığında çalıştırılmak üzere hazırlandı.
+Bunlar test sırasında beklediğimiz sonuçlar. Uygulamayı çalıştırdığımızda ekranda gördüğümüz sonucu ayrıca kaydedeceğiz.
 
-| Gereksinim | Senaryo | Beklenen sonuç |
+| Gereksinim | Deneme | Beklenen sonuç |
 |---|---|---|
-| F2–F3 | Uyuşmayan amaç ve ücret filtreleri seç | Boş sonuç mesajı görünür, seçimler korunur. |
-| F4 | Ücretli bir araç için ücretsiz alternatifleri aç | Amaçla uyumlu diğer araçlar listelenir. Ücretsiz plan ve deneme bilgisi ayrı görünür. |
-| F5 | Sırasıyla 1, 2, 3, 4 ve 5 farklı araçla karşılaştırmayı dene | 2, 3 ve 4 seçimle tablo açılır. 1 seçimde alt sınır gösterilir, beşinci seçim engellenir. |
-| F7–F8 | Favori ve kriter puanı ekle, yenile, sil ve yeniden yenile | Kayıt ve silme işlemleri tarayıcıda korunur. |
-| F9 ve NF1 | Telefonda ve klavyeyle dili ve temayı değiştir | Temel kontroller kullanılabilir, odak görünür ve arayüz seçilen dilde açılır. |
-| NF2–NF3 | Aynı girdilerle iki kez öneri al ve kişisel kayıt işlemlerini izle | Öneri sırası tutarlıdır. Favori ve puan işlemleri sırasında bu değerler ağ üzerinden gönderilmez. |
+| F2–F3 | Birlikte seçildiğinde hiçbir araçla eşleşmeyen bir amaç ve ücret tercihi kullan. | Ekranda uygun araç bulunamadığı yazıyor. İki tercih de seçili kalıyor. |
+| F4 | Ücretli bir aracın ücretsiz alternatiflerini aç. | Listede aynı işe uygun başka araçlar var. Hangisinin ücretsiz plan, hangisinin süreli deneme sunduğu anlaşılıyor. |
+| F5 | Bir araçla başla. Araçları tek tek ekleyip beşinciyi de eklemeyi dene. | Bir seçimde ikinci araç isteniyor. İki, üç ve dört seçimde tablo açılıyor. Beşinci araç eklenmiyor. |
+| F7–F8 | Bir aracı favorilere ekle ve puan ver. Sayfayı yenile, ardından favoriyi ve puanı silip tekrar yenile. | İlk yenilemede ikisi de görünüyor. İkinci yenilemede silinen kayıtlar geri gelmiyor. |
+| F9 ve NF1 | Telefonda dili ve temayı değiştir. Ardından aynı kontrolleri klavyeyle kullan. | Kontroller dar ekranda kullanılabiliyor. Klavye odağı görünür kalıyor ve arayüz seçilen dilde açılıyor. |
+| NF2–NF3 | Aynı tercihlerle iki kez öneri al. Bir favori veya puanı kaydederken, değiştirirken ve silerken ağ isteklerini incele. | Öneriler aynı sırada geliyor. Kişisel kayıtların değerleri ağ üzerinden gönderilmiyor. |

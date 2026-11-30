@@ -1,8 +1,8 @@
-# Final uygulamasının tasarımı
+# Araç kataloğu ve öneri sisteminin tasarımı
 
-Tasarım, [final gereksinimlerine](gereksinim-analizi.md) dayanır. Aktivite akışı ve sınıflar, ekip kodu depoya geldiğinde uygulamayla karşılaştırılacak tasarım taslaklarıdır.
+Üç diyagramda, kullanıcının yapabileceği işlemleri, bir önerinin ekrana nasıl geleceğini ve araç bilgilerinin birbiriyle ilişkisini gösteriyoruz. Aktivite ve sınıf diyagramlarını final kodu depoya geldiğinde yeniden gözden geçireceğiz. [Final gereksinimleri](gereksinim-analizi.md)
 
-## 1. Kullanım senaryosu diyagramı
+## Kullanım senaryosu diyagramı
 
 ```mermaid
 flowchart LR
@@ -22,9 +22,9 @@ flowchart LR
     V --- F1 & F2 & F3 & F4 & F5 & F6 & F7 & F8 & F9
 ```
 
-Ziyaretçi, araçları katalogdan arayabilir veya kullanım amacı ve ücret tercihine göre gerekçeli öneriler alabilir. Mevcut bir araç seçtiğinde ücretsiz alternatifleri inceleyebilir, seçtiği 2–4 aracı karşılaştırabilir ve her aracın rehberine ulaşabilir. Favoriler ve kişisel kriter puanları tarayıcıda saklanır.
+Kullanıcı aracın adını biliyorsa katalogda doğrudan arayabilir. Aklında belirli bir araç yoksa kullanım amacına ve ücret tercihine göre öneri alabilir ya da kullandığı aracın ücretsiz alternatiflerine bakabilir. Karar verirken 2–4 aracı karşılaştırabilir, rehberleri açabilir ve kendi tarayıcısında favori veya puan kaydedebilir.
 
-## 2. Aktivite diyagramı
+## Aktivite diyagramı
 
 ```mermaid
 flowchart TD
@@ -47,9 +47,9 @@ flowchart TD
     K --> M
 ```
 
-Öneri akışında katalog amaç ve ücret tercihine göre süzülür. Uygun araç bulunursa eşleşme nedenleri gösterilir, bulunamazsa ziyaretçi seçimlerini değiştirerek yeniden deneyebilir. Karşılaştırma için iki araç gerekir ve seçim sırasında beşinci araç engellenir.
+Kullanıcı tercihlerini seçtiğinde uygulama bu koşullara uyan araçları arar. Eşleşme varsa gerekçesini gösterir, yoksa seçimleri ekranda tutar ve kullanıcının yeniden denemesine izin verir. Karşılaştırma iki araçla açılır ve beşinci araç eklenmek istendiğinde ilk dört seçim korunur.
 
-## 3. Sınıf diyagramı
+## Sınıf diyagramı
 
 ```mermaid
 classDiagram
@@ -93,4 +93,4 @@ classDiagram
     YerelKayitlar ..> Arac : araç kimliği
 ```
 
-Katalog, araç bilgilerini ve arama ile filtreleme işlemlerini temsil eder. Öneri motoru ziyaretçinin tercihlerini katalogla eşleştirir, karşılaştırma ise seçili araçların ortak ölçütlerini gösterir. Yerel kayıtlar, favorileri ve kişisel puanları araç kimliğiyle ilişkilendirir.
+Bir aracın kullanım alanı, ücreti, kotası ve rehberi katalog kaydında bir araya gelir. Öneri motoru bu bilgileri kullanıcının tercihleriyle eşleştirir, karşılaştırma tablosu da seçili araçların aynı özelliklerini yan yana getirir. Araç kimliği sayesinde tarayıcıya kaydedilen bir favorinin veya puanın hangi araca ait olduğu bilinir.

@@ -1,27 +1,27 @@
-# Final uygulaması için gereksinim analizi
+# Final uygulamasının gereksinimleri
 
-Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi, bir kullanım amacı olan veya mevcut aracına alternatif arayan ziyaretçilerin katalogdaki seçenekleri bulup karşılaştırmasını sağlar. Aşağıdaki kabul ölçütleri, final web uygulaması hazırlandığında uygulanacak kontrolleri tanımlar.
+Final sürümünde kullanıcı, yapmak istediği işi ve ücret tercihini seçerek katalogdaki araçları inceleyebilecek. Aşağıdaki ölçütleri, bir özelliği tamamlandı saymadan önce kontrol etmek için kullanacağız.
 
-## İşlevsel gereksinimler
+## Kullanıcı hangi işlemleri yapabilecek?
 
-| Kod | Gereksinim | Kabul ölçütü |
+| Kod | İşlem | Nasıl kontrol edeceğiz? |
 |---|---|---|
-| F1 | Kullanım amacı, mevcut araç ve ücret tercihi seçme | Ziyaretçi amacını ve ücret tercihini seçebilir. Mevcut bir araç seçebilir veya bu alanı boş bırakabilir. |
-| F2 | Katalogda arama ve filtreleme | Katalogda bulunan bir araç adıyla arama eşleşen aracı gösterir. Amaç ve ücret filtreleri birlikte uygulandığında görünen her araç iki ölçütü de karşılar. |
-| F3 | Ölçütlere göre araç önerme | Öneriler seçilen amaç ve ücret tercihiyle uyumludur. Her öneride eşleşme nedeni gösterilir. Eşleşme yoksa boş sonuç mesajı görüntülenir ve seçili ölçütler korunur. |
-| F4 | Ücretsiz alternatifleri bulma | Mevcut araç seçiliyken ücretsiz alternatifler listesi, katalogda ücretsiz erişimi doğrulanmış ve seçilen amaca uyan diğer araçları gösterir. Ücretsiz plan, kota sonrası ücret ve deneme sürümü ayrı belirtilir. Katalogda doğrulanmış avantajlar, dezavantajlar ve kota bilgileri karşılaştırmada görünür. |
-| F5 | Araçları yan yana karşılaştırma | Karşılaştırma ekranı 2, 3 ve 4 farklı araçla açılır. Bir araç seçildiğinde alt sınır açıklanır. Dört araç seçiliyken beşinci araç eklenemez ve üst sınır gösterilir. Aynı ölçütler her araç için aynı satırda gösterilir. |
-| F6 | Kullanım rehberi ve resmî bağlantı gösterme | Araç ayrıntısında rehber ve resmî bağlantı bulunur. Bağlantı kontrolünde aracın resmî sayfasına ulaşıldığı doğrulanır. Katalogda eksik bilgi “Bilinmiyor” olarak görünür. |
-| F7 | Favorileri yönetme | Araç favorilere eklenir ve sayfa yenilendiğinde listede kalır. Favoriden çıkarılan araç yenilemeden sonra da listeden kaldırılmış olur. |
-| F8 | Kişisel kriter puanlarını yönetme | Ziyaretçi bir araç için kriter puanını kaydedebilir, düzenleyebilir ve silebilir. Sayfa yenilendiğinde son işlem korunur. Kriterler arayüzün anlaşılabilirliği, çıktı kalitesi, hız ve verimlilik, ücretsiz kullanım ve kota dengesidir. Puan “Kişisel puan” olarak etiketlenir. |
-| F9 | Arayüz dilini ve temayı değiştirme | TR ve EN seçildiğinde arayüz etiketleri, düğmeler ve geri bildirim mesajları seçilen dilde görüntülenir. Açık ve koyu temalar arasında geçiş yapılabilir. |
+| F1 | Tercihleri seçme | Kullanıcı amacını ve ücret tercihini seçebilir. Kullandığı bir araç varsa onu da seçebilir veya bu alanı boş bırakabilir. |
+| F2 | Arama ve filtreleme | Katalogdaki bir aracın adını yazdığımızda o aracı bulabilmeliyiz. Amaç ve ücret filtrelerini birlikte seçtiğimizde listedeki her araç iki koşula da uymalı. |
+| F3 | Önerileri inceleme | Her önerinin yanında, aracın seçilen amaca ve ücret tercihine neden uyduğu yazmalı. Uygun araç yoksa ekranda bunu belirten bir mesaj görünmeli ve seçimler korunmalı. |
+| F4 | Ücretsiz alternatif bulma | Kullanıcının seçtiği araç için aynı amaca uygun, ücretsiz erişimi doğrulanmış başka araçlar listelenmeli. Ücretsiz plan, kota aşımından sonra ücretlendirme ve süreli deneme ayrı gösterilmeli. Karşılaştırmada doğrulanmış artılar, eksiler ve kotalar yer almalı. |
+| F5 | Araçları karşılaştırma | Tablo 2, 3 ve 4 farklı araçla açılmalı. Tek araç seçilirse ikinci bir araç gerektiği açıklanmalı. Beşinci araç eklenmek istendiğinde ilk dört seçim korunmalı ve sınır belirtilmeli. Tabloda aynı satır, her araç için aynı özelliği göstermeli. |
+| F6 | Rehberi ve resmî siteyi açma | Araç kartından kullanım adımlarına ulaşılabilmeli. Bağlantı aracın resmî sitesini açmalı. Katalogda karşılığı bulunmayan bilgiler “Bilinmiyor” olarak gösterilmeli. |
+| F7 | Favori ekleme ve çıkarma | Bir aracı favorilere ekleyip sayfayı yenilediğimizde araç listede kalmalı. Favorilerden çıkardığımız araç, sayfayı tekrar açtığımızda listede görünmemeli. |
+| F8 | Kişisel puan verme | Her araç için arayüzün anlaşılırlığı, çıktının doğruluğu ve kalitesi, hız ve verimlilik, ücretsiz kullanım ve kota dengesi puanlanabilmeli. Kullanıcı kendi puanını değiştirebilmeli ve silebilmeli. Son işlem sayfa yenilendiğinde korunmalı ve kaydedilen puan “Kişisel puan” olarak görünmeli. |
+| F9 | Dili ve temayı değiştirme | TR ve EN arasında geçiş yaptığımızda etiketler, düğmeler ve mesajlar seçilen dilde görünmeli. Hem açık hem koyu tema seçilebilmeli. |
 
-## Kalite gereksinimleri
+## Kullanım ve gizlilik
 
-| Kod | Gereksinim | Kabul ölçütü |
+| Kod | Konu | Nasıl kontrol edeceğiz? |
 |---|---|---|
-| NF1 | Mobilde ve klavyeyle kullanım | Telefon genişliğinde arama, filtre ve karşılaştırma kontrolleri kullanılabilir. Tab ile odak görünür ve temel akış fare olmadan tamamlanabilir. |
-| NF2 | Tekrarlanabilir öneriler | Aynı katalog, kurallar ve seçimlerle öneriler aynı araçları aynı sırada gösterir. |
-| NF3 | Kişisel verileri tarayıcıda saklama | Favoriler ve kişisel kriter puanları `localStorage` içinde saklanır. Ekleme, düzenleme ve silme sırasında bu değerlerin ağ üzerinden gönderilmediği tarayıcıda kontrol edilir. |
+| NF1 | Telefon ve klavye | Dar ekranda arama, filtreleme ve karşılaştırma kullanılabilmeli. Klavyede Tab ile ilerlerken hangi öğenin seçili olduğu görülmeli ve bu işlemler fare kullanmadan tamamlanabilmeli. |
+| NF2 | Önerilerin sırası | Aynı katalog ve kurallarla aynı tercihleri iki kez denediğimizde aynı araçlar aynı sırada görünmeli. |
+| NF3 | Yerel kayıtlar | Favoriler ve kişisel puanlar tarayıcının `localStorage` alanında tutulmalı. Bir kayıt eklerken, değiştirirken veya silerken ağ isteklerini inceleyip bu değerlerin sunucuya gönderilmediğini kontrol edeceğiz. |
 
-Anket prototipinin önceki kapsamı arşivde yer alır. [Prototip gereksinimleri](anket-prototipi-gereksinimleri.md)
+İlk anket çalışmasının kapsamı kendi belgesinde duruyor. [Anket prototipinin gereksinimleri](anket-prototipi-gereksinimleri.md)
