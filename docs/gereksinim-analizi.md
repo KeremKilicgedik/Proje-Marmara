@@ -1,34 +1,27 @@
-# Gereksinim analizi
+# Final uygulaması için gereksinim analizi
 
-Bu belge, uygulamanın ne yapması gerektiğini ve bunu nasıl kontrol edeceğimizi anlatıyor.
+Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi, bir kullanım amacı olan veya mevcut aracına alternatif arayan ziyaretçilerin katalogdaki seçenekleri bulup karşılaştırmasını sağlar. Aşağıdaki kabul ölçütleri, final web uygulaması hazırlandığında uygulanacak kontrolleri tanımlar.
 
-## Amaç ve kullanıcılar
+## İşlevsel gereksinimler
 
-AI kullanımını merak eden öğrenciler ve ziyaretçiler kısa anketi doldurup hazır veri setindeki aynı sıklık grubuyla karşılaştırma yapabilsin. Sonuçlar bütün toplumu temsil etmez.
-
-## Fonksiyonel gereksinimler: uygulamanın yapacağı işler
-
-| Kod | Beklediğimiz davranış | Kontrolü |
+| Kod | Gereksinim | Kabul ölçütü |
 |---|---|---|
-| F1 | Anket sorularını gösterme ve yanıtları kontrol etme | Boş yanıtta uyarı verir. Anket sırasında önceki soruya dönülebilir. |
-| F2 | Kullanım özetini gösterme | Seçilen sıklık ve amaç açıklanır. Kişilik etiketi verilmez. |
-| F3 | Referans grubuyla karşılaştırma | Aynı sıklık grubundaki kişi sayısını, seçeneğin sayısını ve oranını gösterir. |
-| F4 | Küçük grupları açıklama | Geçerli kişi sayısı 30'dan azsa yüzde yerine açıklama gösterir. Bu bilimsel güvenilirlik sınırı değildir. |
-| F5 | Genel öneri gösterme | Öneri, araştırma sonucu gibi sunulmaz. |
-| F6 | Yeni anketi boş başlatma | Sonuçtan sonra ham seçimler silinir. Ankete dönüş, ekran/sekme değişimi ve hata durumlarında eski yanıt/sonuç temizlenir. |
-| F7 | Araştırma sonuçlarını gösterme | Üç hipotezin sorusu, sonucu ve sınırları görülebilir. |
+| F1 | Kullanım amacı, mevcut araç ve ücret tercihi seçme | Ziyaretçi amacını ve ücret tercihini seçebilir. Mevcut bir araç seçebilir veya bu alanı boş bırakabilir. |
+| F2 | Katalogda arama ve filtreleme | Katalogda bulunan bir araç adıyla arama eşleşen aracı gösterir. Amaç ve ücret filtreleri birlikte uygulandığında görünen her araç iki ölçütü de karşılar. |
+| F3 | Ölçütlere göre araç önerme | Öneriler seçilen amaç ve ücret tercihiyle uyumludur. Her öneride eşleşme nedeni gösterilir. Eşleşme yoksa boş sonuç mesajı görüntülenir ve seçili ölçütler korunur. |
+| F4 | Ücretsiz alternatifleri bulma | Mevcut araç seçiliyken ücretsiz alternatifler listesi, katalogda ücretsiz erişimi doğrulanmış ve seçilen amaca uyan diğer araçları gösterir. Ücretsiz plan, kota sonrası ücret ve deneme sürümü ayrı belirtilir. Katalogda doğrulanmış avantajlar, dezavantajlar ve kota bilgileri karşılaştırmada görünür. |
+| F5 | Araçları yan yana karşılaştırma | Karşılaştırma ekranı 2, 3 ve 4 farklı araçla açılır. Bir araç seçildiğinde alt sınır açıklanır. Dört araç seçiliyken beşinci araç eklenemez ve üst sınır gösterilir. Aynı ölçütler her araç için aynı satırda gösterilir. |
+| F6 | Kullanım rehberi ve resmî bağlantı gösterme | Araç ayrıntısında rehber ve resmî bağlantı bulunur. Bağlantı kontrolünde aracın resmî sayfasına ulaşıldığı doğrulanır. Katalogda eksik bilgi “Bilinmiyor” olarak görünür. |
+| F7 | Favorileri yönetme | Araç favorilere eklenir ve sayfa yenilendiğinde listede kalır. Favoriden çıkarılan araç yenilemeden sonra da listeden kaldırılmış olur. |
+| F8 | Kişisel kriter puanlarını yönetme | Ziyaretçi bir araç için kriter puanını kaydedebilir, düzenleyebilir ve silebilir. Sayfa yenilendiğinde son işlem korunur. Kriterler arayüzün anlaşılabilirliği, çıktı kalitesi, hız ve verimlilik, ücretsiz kullanım ve kota dengesidir. Puan “Kişisel puan” olarak etiketlenir. |
+| F9 | Arayüz dilini ve temayı değiştirme | TR ve EN seçildiğinde arayüz etiketleri, düğmeler ve geri bildirim mesajları seçilen dilde görüntülenir. Açık ve koyu temalar arasında geçiş yapılabilir. |
 
-## Fonksiyonel olmayan gereksinimler: nasıl çalışmalı?
+## Kalite gereksinimleri
 
-| Kod | Beklediğimiz özellik | Kontrolü |
+| Kod | Gereksinim | Kabul ölçütü |
 |---|---|---|
-| NF1 | Yeni yanıtları kaydetmeme ve göndermeme | Kod, ağ, depolama ve URL kontrolleri. |
-| NF2 | Aynı girdide aynı sonucu verme | Aynı yanıt, veri ve kural sürümüyle hesaplama testi. |
-| NF3 | Mobil ve klavyeyle kullanılabilme | Dar ekran ve klavye denemesi. Uygulamalı kontrol henüz açık. |
-| NF4 | Sayıların anlaşılır olması | Kaynak, kişi sayısı ve oran hesabını kontrol etme. |
+| NF1 | Mobilde ve klavyeyle kullanım | Telefon genişliğinde arama, filtre ve karşılaştırma kontrolleri kullanılabilir. Tab ile odak görünür ve temel akış fare olmadan tamamlanabilir. |
+| NF2 | Tekrarlanabilir öneriler | Aynı katalog, kurallar ve seçimlerle öneriler aynı araçları aynı sırada gösterir. |
+| NF3 | Kişisel verileri tarayıcıda saklama | Favoriler ve kişisel kriter puanları `localStorage` içinde saklanır. Ekleme, düzenleme ve silme sırasında bu değerlerin ağ üzerinden gönderilmediği tarayıcıda kontrol edilir. |
 
-## İlk kapsam
-
-Kullanıcı hesabı, yeni yanıt veritabanı veya dış AI servisi yok. Formu yeni araştırma verisi toplamak için kullanmıyoruz. Model eğitmiyoruz.
-
-Pazartesi için temel akışın çalışmasını, belgelerin kodla uyuşmasını ve ekibin yaptığı işi açıklayabilmesini hedefliyoruz. Kalan görevleri açıkça göstereceğiz.
+Anket prototipinin önceki kapsamı arşivde yer alır. [Prototip gereksinimleri](anket-prototipi-gereksinimleri.md)
