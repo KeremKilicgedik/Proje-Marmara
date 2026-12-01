@@ -11,6 +11,12 @@ Final projesi, kullanıcıların yapay zekâ araçlarını arayıp karşılaşt�
 | [Görevler ve test senaryoları](final-takip.md) | Kimin hangi işi üstlendiği, işi nasıl kontrol edeceğimiz ve final sürümünde deneyeceğimiz örnekler |
 | [Rapor taslağı](final-rapor-taslagi.tex) | IEEE Conference biçimindeki LaTeX kaynağı. Bulgular bölümü, final sürümünün testlerini bekliyor. |
 
+## Final kataloğunun veri kaynağı
+
+Final kataloğu için **TiorAI AI Tools Dataset** seçildi (erişim 1 Aralık 2026). Araç adı, kategori, ücret modeli, platform ve resmî bağlantı alanlarını arama ve karşılaştırmada kullanmayı planlıyoruz. Veri dosyası uygulamaya alınırken kullanılan sürüm kaydedilecek. Yayımlanan katalogda kaynak ve lisans bağlantılarıyla birlikte yapılan çeviri ve düzenlemeler belirtilecek. Ücret, kota ve plana özel özellikler için sağlayıcının güncel sayfası esas alınacak.
+
+[TiorAI veri seti](https://github.com/tioraicom/ai-tools-dataset) · [CC BY 4.0 lisansı](https://creativecommons.org/licenses/by/4.0/) · [JSON dosyası](https://raw.githubusercontent.com/tioraicom/ai-tools-dataset/main/data/ai-tools.json)
+
 ## İlk prototip ve ara değerlendirme
 
 - [Anketin gereksinimleri](anket-prototipi-gereksinimleri.md) — sorular, sonuç ekranı ve yanıtların temizlenmesi
