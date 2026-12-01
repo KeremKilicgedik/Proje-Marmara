@@ -1,0 +1,5244 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-01",
+  "sources": {
+    "tiorai": {
+      "name": "TiorAI AI Tools Dataset",
+      "url": "https://github.com/tioraicom/ai-tools-dataset",
+      "license": "CC BY 4.0"
+    },
+    "agipicks": {
+      "name": "AGIPicks",
+      "url": "https://agipicks.com/data/",
+      "license": "CC BY 4.0"
+    },
+    "mendeley": {
+      "name": "Abhijeet Kumar, AI Tools and Technology Trends, V1 (2026)",
+      "url": "https://data.mendeley.com/datasets/wphjf9t7bv/1",
+      "doi": "10.17632/wphjf9t7bv.1",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "stackoverflow_2026": {
+      "name": "Stack Overflow Developer Survey 2026",
+      "url": "https://github.com/StackExchange/Survey/tree/main/packages/archive/2026",
+      "license": "ODbL 1.0 / DbCL 1.0",
+      "license_url": "https://github.com/StackExchange/Survey",
+      "license_text_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    "project_catalog": {
+      "name": "Project curated catalogue",
+      "license": "Underlying data licenses apply; not an external survey",
+      "url": null
+    }
+  },
+  "methodology": {
+    "denominator_tr": "Her sorudaki boş olmayan yanıt/kayıt sayısı; çoklu seçimlerde kişi başına seçenek tek sayılır. Yüzdeler iki ondalık basamağa yuvarlanır.",
+    "denominator_en": "Nonempty responses/records per question; each option counted at most once per respondent in multi-select items. Percentages rounded to two decimals.",
+    "mendeley_duplicate_rows_retained": 1,
+    "agipicks_unique_slugs": 1160,
+    "agipicks_metadata_conflicts": {
+      "category": 0,
+      "pricing_model": 0,
+      "free_plan": 0
+    },
+    "ai_select_correction": "AISelect semicolon-separated responses counted as multi-select despite MC schema label.",
+    "survey_records_validated": 44,
+    "source_sizes": {
+      "tiorai": 748,
+      "agipicks_plans": 3917,
+      "agipicks_tools": 1160,
+      "mendeley": 1481,
+      "stackoverflow_2026": 30903
+    },
+    "limitations_tr": "Anketler farklı örneklemlerdir; oranlar birleştirilmez. 159 destek kaydına araç bazlı anket yüzdesi atanmadı. Grup verileri iki kartta görünse de toplamada group_id ile tekilleştirilmelidir. Özgün İngilizce etiketler çevirisi tamamlanmayan grafiklerde korunur.",
+    "limitations_en": "Surveys are distinct populations; do not combine percentages. No tool-level survey percentages assigned to the 159 supporting records. Group observations shown on two cards must be deduplicated by group_id for aggregation. Untranslated chart labels retain original English."
+  },
+  "summary": {
+    "catalog_tools": 200,
+    "detailed_tools": 41,
+    "support_tools": 159,
+    "general_charts": 26,
+    "catalog_charts": 4,
+    "tool_survey_records": 44
+  },
+  "general": {
+    "tiorai_categories": {
+      "title": "TiorAI araç kategorileri",
+      "title_tr": "TiorAI araç kategorileri",
+      "title_en": "TiorAI tool categories",
+      "source": "tiorai",
+      "question": null,
+      "total_responses": 748,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "748 raw catalogue rows; valid values per field",
+      "results": [
+        {
+          "label": "Education and learning",
+          "label_en": "Education and learning",
+          "label_tr": "Education and learning",
+          "translation_status": "original_label",
+          "count": 66,
+          "percentage": 8.82
+        },
+        {
+          "label": "Automation and agents",
+          "label_en": "Automation and agents",
+          "label_tr": "Automation and agents",
+          "translation_status": "original_label",
+          "count": 61,
+          "percentage": 8.16
+        },
+        {
+          "label": "Customer support",
+          "label_en": "Customer support",
+          "label_tr": "Customer support",
+          "translation_status": "original_label",
+          "count": 59,
+          "percentage": 7.89
+        },
+        {
+          "label": "Business and finance",
+          "label_en": "Business and finance",
+          "label_tr": "Business and finance",
+          "translation_status": "original_label",
+          "count": 55,
+          "percentage": 7.35
+        },
+        {
+          "label": "Research and knowledge",
+          "label_en": "Research and knowledge",
+          "label_tr": "Research and knowledge",
+          "translation_status": "original_label",
+          "count": 55,
+          "percentage": 7.35
+        },
+        {
+          "label": "Health and lifestyle",
+          "label_en": "Health and lifestyle",
+          "label_tr": "Health and lifestyle",
+          "translation_status": "original_label",
+          "count": 50,
+          "percentage": 6.68
+        },
+        {
+          "label": "SEO and search",
+          "label_en": "SEO and search",
+          "label_tr": "SEO and search",
+          "translation_status": "original_label",
+          "count": 44,
+          "percentage": 5.88
+        },
+        {
+          "label": "Productivity and workflow",
+          "label_en": "Productivity and workflow",
+          "label_tr": "Productivity and workflow",
+          "translation_status": "original_label",
+          "count": 41,
+          "percentage": 5.48
+        },
+        {
+          "label": "Marketing and advertising",
+          "label_en": "Marketing and advertising",
+          "label_tr": "Marketing and advertising",
+          "translation_status": "original_label",
+          "count": 37,
+          "percentage": 4.95
+        },
+        {
+          "label": "Coding and development",
+          "label_en": "Coding and development",
+          "label_tr": "Coding and development",
+          "translation_status": "original_label",
+          "count": 35,
+          "percentage": 4.68
+        },
+        {
+          "label": "Data and analytics",
+          "label_en": "Data and analytics",
+          "label_tr": "Data and analytics",
+          "translation_status": "original_label",
+          "count": 35,
+          "percentage": 4.68
+        },
+        {
+          "label": "Audio, music, and voice",
+          "label_en": "Audio, music, and voice",
+          "label_tr": "Audio, music, and voice",
+          "translation_status": "original_label",
+          "count": 34,
+          "percentage": 4.55
+        },
+        {
+          "label": "Sales and CRM",
+          "label_en": "Sales and CRM",
+          "label_tr": "Sales and CRM",
+          "translation_status": "original_label",
+          "count": 30,
+          "percentage": 4.01
+        },
+        {
+          "label": "Design and creative",
+          "label_en": "Design and creative",
+          "label_tr": "Design and creative",
+          "translation_status": "original_label",
+          "count": 28,
+          "percentage": 3.74
+        },
+        {
+          "label": "Presentations and documents",
+          "label_en": "Presentations and documents",
+          "label_tr": "Presentations and documents",
+          "translation_status": "original_label",
+          "count": 28,
+          "percentage": 3.74
+        },
+        {
+          "label": "Image generation and editing",
+          "label_en": "Image generation and editing",
+          "label_tr": "Image generation and editing",
+          "translation_status": "original_label",
+          "count": 27,
+          "percentage": 3.61
+        },
+        {
+          "label": "Writing and content",
+          "label_en": "Writing and content",
+          "label_tr": "Writing and content",
+          "translation_status": "original_label",
+          "count": 18,
+          "percentage": 2.41
+        },
+        {
+          "label": "Video",
+          "label_en": "Video",
+          "label_tr": "Video",
+          "translation_status": "original_label",
+          "count": 17,
+          "percentage": 2.27
+        },
+        {
+          "label": "Developer infrastructure and models",
+          "label_en": "Developer infrastructure and models",
+          "label_tr": "Developer infrastructure and models",
+          "translation_status": "original_label",
+          "count": 15,
+          "percentage": 2.01
+        },
+        {
+          "label": "Chatbots and assistants",
+          "label_en": "Chatbots and assistants",
+          "label_tr": "Chatbots and assistants",
+          "translation_status": "original_label",
+          "count": 13,
+          "percentage": 1.74
+        }
+      ]
+    },
+    "tiorai_pricing": {
+      "title": "TiorAI fiyat modelleri",
+      "title_tr": "TiorAI fiyat modelleri",
+      "title_en": "TiorAI pricing models",
+      "source": "tiorai",
+      "question": null,
+      "total_responses": 748,
+      "multiple_choice": true,
+      "unit": "catalog_records",
+      "population": "748 raw catalogue rows; valid values per field",
+      "results": [
+        {
+          "label": "Freemium",
+          "label_en": "Freemium",
+          "label_tr": "Ücretsiz + ücretli",
+          "translation_status": "translated",
+          "count": 410,
+          "percentage": 54.81
+        },
+        {
+          "label": "Paid",
+          "label_en": "Paid",
+          "label_tr": "Ücretli",
+          "translation_status": "translated",
+          "count": 231,
+          "percentage": 30.88
+        },
+        {
+          "label": "Free Trial",
+          "label_en": "Free Trial",
+          "label_tr": "Ücretsiz deneme",
+          "translation_status": "translated",
+          "count": 131,
+          "percentage": 17.51
+        },
+        {
+          "label": "Free",
+          "label_en": "Free",
+          "label_tr": "Ücretsiz",
+          "translation_status": "translated",
+          "count": 107,
+          "percentage": 14.3
+        },
+        {
+          "label": "Open Source",
+          "label_en": "Open Source",
+          "label_tr": "Open Source",
+          "translation_status": "original_label",
+          "count": 7,
+          "percentage": 0.94
+        }
+      ]
+    },
+    "tiorai_platforms": {
+      "title": "TiorAI platformları",
+      "title_tr": "TiorAI platformları",
+      "title_en": "TiorAI platforms",
+      "source": "tiorai",
+      "question": null,
+      "total_responses": 748,
+      "multiple_choice": true,
+      "unit": "catalog_records",
+      "population": "748 raw catalogue rows; valid values per field",
+      "results": [
+        {
+          "label": "Web",
+          "label_en": "Web",
+          "label_tr": "Web",
+          "translation_status": "translated",
+          "count": 736,
+          "percentage": 98.4
+        },
+        {
+          "label": "API",
+          "label_en": "API",
+          "label_tr": "API",
+          "translation_status": "translated",
+          "count": 119,
+          "percentage": 15.91
+        },
+        {
+          "label": "iOS",
+          "label_en": "iOS",
+          "label_tr": "iOS",
+          "translation_status": "original_label",
+          "count": 45,
+          "percentage": 6.02
+        },
+        {
+          "label": "Android",
+          "label_en": "Android",
+          "label_tr": "Android",
+          "translation_status": "original_label",
+          "count": 43,
+          "percentage": 5.75
+        },
+        {
+          "label": "macOS",
+          "label_en": "macOS",
+          "label_tr": "macOS",
+          "translation_status": "original_label",
+          "count": 15,
+          "percentage": 2.01
+        },
+        {
+          "label": "Windows",
+          "label_en": "Windows",
+          "label_tr": "Windows",
+          "translation_status": "original_label",
+          "count": 13,
+          "percentage": 1.74
+        },
+        {
+          "label": "Browser Extension",
+          "label_en": "Browser Extension",
+          "label_tr": "Browser Extension",
+          "translation_status": "original_label",
+          "count": 11,
+          "percentage": 1.47
+        },
+        {
+          "label": "Linux",
+          "label_en": "Linux",
+          "label_tr": "Linux",
+          "translation_status": "original_label",
+          "count": 6,
+          "percentage": 0.8
+        },
+        {
+          "label": "CLI",
+          "label_en": "CLI",
+          "label_tr": "CLI",
+          "translation_status": "original_label",
+          "count": 2,
+          "percentage": 0.27
+        },
+        {
+          "label": "VS Code",
+          "label_en": "VS Code",
+          "label_tr": "VS Code",
+          "translation_status": "original_label",
+          "count": 1,
+          "percentage": 0.13
+        }
+      ]
+    },
+    "tiorai_open_source": {
+      "title": "TiorAI açık kaynak durumu",
+      "title_tr": "TiorAI açık kaynak durumu",
+      "title_en": "TiorAI open-source status",
+      "source": "tiorai",
+      "question": null,
+      "total_responses": 748,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "748 raw catalogue rows; valid values per field",
+      "results": [
+        {
+          "label": "False",
+          "label_en": "False",
+          "label_tr": "Hayır",
+          "translation_status": "translated",
+          "count": 732,
+          "percentage": 97.86
+        },
+        {
+          "label": "True",
+          "label_en": "True",
+          "label_tr": "Evet",
+          "translation_status": "translated",
+          "count": 16,
+          "percentage": 2.14
+        }
+      ]
+    },
+    "tiorai_api": {
+      "title": "TiorAI API durumu",
+      "title_tr": "TiorAI API durumu",
+      "title_en": "TiorAI API availability",
+      "source": "tiorai",
+      "question": null,
+      "total_responses": 748,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "748 raw catalogue rows; valid values per field",
+      "results": [
+        {
+          "label": "False",
+          "label_en": "False",
+          "label_tr": "Hayır",
+          "translation_status": "translated",
+          "count": 629,
+          "percentage": 84.09
+        },
+        {
+          "label": "True",
+          "label_en": "True",
+          "label_tr": "Evet",
+          "translation_status": "translated",
+          "count": 119,
+          "percentage": 15.91
+        }
+      ]
+    },
+    "agipicks_categories": {
+      "title": "AGIpicks araç kategorileri",
+      "title_tr": "AGIpicks araç kategorileri",
+      "title_en": "AGIpicks tool categories",
+      "source": "agipicks",
+      "question": null,
+      "total_responses": 1160,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "Unique slugs, first row after name/plan sort; catalogue only",
+      "results": [
+        {
+          "label": "automation-agents",
+          "label_en": "automation-agents",
+          "label_tr": "automation-agents",
+          "translation_status": "original_label",
+          "count": 113,
+          "percentage": 9.74
+        },
+        {
+          "label": "marketing",
+          "label_en": "marketing",
+          "label_tr": "marketing",
+          "translation_status": "original_label",
+          "count": 99,
+          "percentage": 8.53
+        },
+        {
+          "label": "video",
+          "label_en": "video",
+          "label_tr": "video",
+          "translation_status": "original_label",
+          "count": 84,
+          "percentage": 7.24
+        },
+        {
+          "label": "productivity",
+          "label_en": "productivity",
+          "label_tr": "productivity",
+          "translation_status": "original_label",
+          "count": 76,
+          "percentage": 6.55
+        },
+        {
+          "label": "sales-lead-generation",
+          "label_en": "sales-lead-generation",
+          "label_tr": "sales-lead-generation",
+          "translation_status": "original_label",
+          "count": 71,
+          "percentage": 6.12
+        },
+        {
+          "label": "seo",
+          "label_en": "seo",
+          "label_tr": "seo",
+          "translation_status": "original_label",
+          "count": 57,
+          "percentage": 4.91
+        },
+        {
+          "label": "chatbots-assistants",
+          "label_en": "chatbots-assistants",
+          "label_tr": "chatbots-assistants",
+          "translation_status": "original_label",
+          "count": 53,
+          "percentage": 4.57
+        },
+        {
+          "label": "developer-api",
+          "label_en": "developer-api",
+          "label_tr": "developer-api",
+          "translation_status": "original_label",
+          "count": 53,
+          "percentage": 4.57
+        },
+        {
+          "label": "social-media",
+          "label_en": "social-media",
+          "label_tr": "social-media",
+          "translation_status": "original_label",
+          "count": 44,
+          "percentage": 3.79
+        },
+        {
+          "label": "business",
+          "label_en": "business",
+          "label_tr": "business",
+          "translation_status": "original_label",
+          "count": 39,
+          "percentage": 3.36
+        },
+        {
+          "label": "writing",
+          "label_en": "writing",
+          "label_tr": "writing",
+          "translation_status": "original_label",
+          "count": 36,
+          "percentage": 3.1
+        },
+        {
+          "label": "image-generation",
+          "label_en": "image-generation",
+          "label_tr": "image-generation",
+          "translation_status": "original_label",
+          "count": 35,
+          "percentage": 3.02
+        },
+        {
+          "label": "audio-voice",
+          "label_en": "audio-voice",
+          "label_tr": "audio-voice",
+          "translation_status": "original_label",
+          "count": 33,
+          "percentage": 2.84
+        },
+        {
+          "label": "customer-support",
+          "label_en": "customer-support",
+          "label_tr": "customer-support",
+          "translation_status": "original_label",
+          "count": 30,
+          "percentage": 2.59
+        },
+        {
+          "label": "hr-recruiting",
+          "label_en": "hr-recruiting",
+          "label_tr": "hr-recruiting",
+          "translation_status": "original_label",
+          "count": 27,
+          "percentage": 2.33
+        },
+        {
+          "label": "ecommerce",
+          "label_en": "ecommerce",
+          "label_tr": "ecommerce",
+          "translation_status": "original_label",
+          "count": 25,
+          "percentage": 2.16
+        },
+        {
+          "label": "transcription-meetings",
+          "label_en": "transcription-meetings",
+          "label_tr": "transcription-meetings",
+          "translation_status": "original_label",
+          "count": 23,
+          "percentage": 1.98
+        },
+        {
+          "label": "design",
+          "label_en": "design",
+          "label_tr": "design",
+          "translation_status": "original_label",
+          "count": 22,
+          "percentage": 1.9
+        },
+        {
+          "label": "web-scraping",
+          "label_en": "web-scraping",
+          "label_tr": "web-scraping",
+          "translation_status": "original_label",
+          "count": 22,
+          "percentage": 1.9
+        },
+        {
+          "label": "coding",
+          "label_en": "coding",
+          "label_tr": "coding",
+          "translation_status": "original_label",
+          "count": 21,
+          "percentage": 1.81
+        },
+        {
+          "label": "analytics",
+          "label_en": "analytics",
+          "label_tr": "analytics",
+          "translation_status": "original_label",
+          "count": 20,
+          "percentage": 1.72
+        },
+        {
+          "label": "dev-infrastructure",
+          "label_en": "dev-infrastructure",
+          "label_tr": "dev-infrastructure",
+          "translation_status": "original_label",
+          "count": 19,
+          "percentage": 1.64
+        },
+        {
+          "label": "education",
+          "label_en": "education",
+          "label_tr": "education",
+          "translation_status": "original_label",
+          "count": 14,
+          "percentage": 1.21
+        },
+        {
+          "label": "email-marketing",
+          "label_en": "email-marketing",
+          "label_tr": "email-marketing",
+          "translation_status": "original_label",
+          "count": 14,
+          "percentage": 1.21
+        },
+        {
+          "label": "website-builders",
+          "label_en": "website-builders",
+          "label_tr": "website-builders",
+          "translation_status": "original_label",
+          "count": 13,
+          "percentage": 1.12
+        },
+        {
+          "label": "course-platforms",
+          "label_en": "course-platforms",
+          "label_tr": "course-platforms",
+          "translation_status": "original_label",
+          "count": 11,
+          "percentage": 0.95
+        },
+        {
+          "label": "photo-editing",
+          "label_en": "photo-editing",
+          "label_tr": "photo-editing",
+          "translation_status": "original_label",
+          "count": 11,
+          "percentage": 0.95
+        },
+        {
+          "label": "vertical-saas",
+          "label_en": "vertical-saas",
+          "label_tr": "vertical-saas",
+          "translation_status": "original_label",
+          "count": 11,
+          "percentage": 0.95
+        },
+        {
+          "label": "presentations",
+          "label_en": "presentations",
+          "label_tr": "presentations",
+          "translation_status": "original_label",
+          "count": 10,
+          "percentage": 0.86
+        },
+        {
+          "label": "research",
+          "label_en": "research",
+          "label_tr": "research",
+          "translation_status": "original_label",
+          "count": 10,
+          "percentage": 0.86
+        },
+        {
+          "label": "linkedin-automation",
+          "label_en": "linkedin-automation",
+          "label_tr": "linkedin-automation",
+          "translation_status": "original_label",
+          "count": 9,
+          "percentage": 0.78
+        },
+        {
+          "label": "ai-security",
+          "label_en": "ai-security",
+          "label_tr": "ai-security",
+          "translation_status": "original_label",
+          "count": 8,
+          "percentage": 0.69
+        },
+        {
+          "label": "cold-email",
+          "label_en": "cold-email",
+          "label_tr": "cold-email",
+          "translation_status": "original_label",
+          "count": 8,
+          "percentage": 0.69
+        },
+        {
+          "label": "ai-detection",
+          "label_en": "ai-detection",
+          "label_tr": "ai-detection",
+          "translation_status": "original_label",
+          "count": 7,
+          "percentage": 0.6
+        },
+        {
+          "label": "music",
+          "label_en": "music",
+          "label_tr": "music",
+          "translation_status": "original_label",
+          "count": 7,
+          "percentage": 0.6
+        },
+        {
+          "label": "ai-app-builders",
+          "label_en": "ai-app-builders",
+          "label_tr": "ai-app-builders",
+          "translation_status": "original_label",
+          "count": 6,
+          "percentage": 0.52
+        },
+        {
+          "label": "ai-healthcare",
+          "label_en": "ai-healthcare",
+          "label_tr": "ai-healthcare",
+          "translation_status": "original_label",
+          "count": 5,
+          "percentage": 0.43
+        },
+        {
+          "label": "geo-ai-visibility",
+          "label_en": "geo-ai-visibility",
+          "label_tr": "geo-ai-visibility",
+          "translation_status": "original_label",
+          "count": 5,
+          "percentage": 0.43
+        },
+        {
+          "label": "docs-knowledge",
+          "label_en": "docs-knowledge",
+          "label_tr": "docs-knowledge",
+          "translation_status": "original_label",
+          "count": 4,
+          "percentage": 0.34
+        },
+        {
+          "label": "game-dev-3d",
+          "label_en": "game-dev-3d",
+          "label_tr": "game-dev-3d",
+          "translation_status": "original_label",
+          "count": 3,
+          "percentage": 0.26
+        },
+        {
+          "label": "ad-attribution",
+          "label_en": "ad-attribution",
+          "label_tr": "ad-attribution",
+          "translation_status": "original_label",
+          "count": 1,
+          "percentage": 0.09
+        },
+        {
+          "label": "linkedin-content",
+          "label_en": "linkedin-content",
+          "label_tr": "linkedin-content",
+          "translation_status": "original_label",
+          "count": 1,
+          "percentage": 0.09
+        }
+      ]
+    },
+    "agipicks_pricing": {
+      "title": "AGIpicks fiyat modelleri",
+      "title_tr": "AGIpicks fiyat modelleri",
+      "title_en": "AGIpicks pricing models",
+      "source": "agipicks",
+      "question": null,
+      "total_responses": 1156,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "Unique slugs, first row after name/plan sort; catalogue only",
+      "results": [
+        {
+          "label": "freemium",
+          "label_en": "freemium",
+          "label_tr": "Ücretsiz + ücretli",
+          "translation_status": "translated",
+          "count": 582,
+          "percentage": 50.35
+        },
+        {
+          "label": "paid",
+          "label_en": "paid",
+          "label_tr": "Ücretli",
+          "translation_status": "translated",
+          "count": 466,
+          "percentage": 40.31
+        },
+        {
+          "label": "contact-sales",
+          "label_en": "contact-sales",
+          "label_tr": "contact-sales",
+          "translation_status": "original_label",
+          "count": 98,
+          "percentage": 8.48
+        },
+        {
+          "label": "open-source",
+          "label_en": "open-source",
+          "label_tr": "open-source",
+          "translation_status": "original_label",
+          "count": 8,
+          "percentage": 0.69
+        },
+        {
+          "label": "free",
+          "label_en": "free",
+          "label_tr": "Ücretsiz",
+          "translation_status": "translated",
+          "count": 2,
+          "percentage": 0.17
+        }
+      ]
+    },
+    "agipicks_free_plans": {
+      "title": "AGIpicks ücretsiz plan durumu",
+      "title_tr": "AGIpicks ücretsiz plan durumu",
+      "title_en": "AGIpicks free plan availability",
+      "source": "agipicks",
+      "question": null,
+      "total_responses": 1160,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "Unique slugs, first row after name/plan sort; catalogue only",
+      "results": [
+        {
+          "label": "True",
+          "label_en": "True",
+          "label_tr": "Evet",
+          "translation_status": "translated",
+          "count": 596,
+          "percentage": 51.38
+        },
+        {
+          "label": "False",
+          "label_en": "False",
+          "label_tr": "Hayır",
+          "translation_status": "translated",
+          "count": 564,
+          "percentage": 48.62
+        }
+      ]
+    },
+    "mendeley_question_1": {
+      "title": "En sık kullanılan AI araçları",
+      "title_tr": "En sık kullanılan AI araçları",
+      "title_en": "Most-used AI tools",
+      "source": "mendeley",
+      "question": "Which Ai tools do you use most often?",
+      "total_responses": 1481,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers from uploaded Mendeley survey (1,481 records)",
+      "results": [
+        {
+          "label": "Chatgpt",
+          "label_en": "Chatgpt",
+          "label_tr": "ChatGPT",
+          "translation_status": "translated",
+          "count": 573,
+          "percentage": 38.69
+        },
+        {
+          "label": "Perplexity",
+          "label_en": "Perplexity",
+          "label_tr": "Perplexity",
+          "translation_status": "original_label",
+          "count": 227,
+          "percentage": 15.33
+        },
+        {
+          "label": "Google Gemini",
+          "label_en": "Google Gemini",
+          "label_tr": "Google Gemini",
+          "translation_status": "translated",
+          "count": 187,
+          "percentage": 12.63
+        },
+        {
+          "label": "Claude",
+          "label_en": "Claude",
+          "label_tr": "Claude",
+          "translation_status": "original_label",
+          "count": 130,
+          "percentage": 8.78
+        },
+        {
+          "label": "Notion AI/Grammerly( writing and Productivity)",
+          "label_en": "Notion AI/Grammerly( writing and Productivity)",
+          "label_tr": "Notion AI / Grammarly (yazı ve üretkenlik)",
+          "translation_status": "translated",
+          "count": 110,
+          "percentage": 7.43
+        },
+        {
+          "label": "Cursor/GitHub copilot (coding assistants)",
+          "label_en": "Cursor/GitHub copilot (coding assistants)",
+          "label_tr": "Cursor / GitHub Copilot (kodlama)",
+          "translation_status": "translated",
+          "count": 107,
+          "percentage": 7.22
+        },
+        {
+          "label": "I don't use any AI tools",
+          "label_en": "I don't use any AI tools",
+          "label_tr": "Hiç yapay zekâ aracı kullanmıyorum",
+          "translation_status": "translated",
+          "count": 86,
+          "percentage": 5.81
+        },
+        {
+          "label": "Midjourney/DALL-E(image generation)",
+          "label_en": "Midjourney/DALL-E(image generation)",
+          "label_tr": "Midjourney / DALL·E (görsel üretimi)",
+          "translation_status": "translated",
+          "count": 61,
+          "percentage": 4.12
+        }
+      ]
+    },
+    "mendeley_question_2": {
+      "title": "Genel AI kullanım amaçları",
+      "title_tr": "Genel AI kullanım amaçları",
+      "title_en": "Main AI use purposes",
+      "source": "mendeley",
+      "question": "What do you mainly used Ai tools for?",
+      "total_responses": 1481,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers from uploaded Mendeley survey (1,481 records)",
+      "results": [
+        {
+          "label": "Research and Answering questions",
+          "label_en": "Research and Answering questions",
+          "label_tr": "Araştırma ve soru yanıtlama",
+          "translation_status": "translated",
+          "count": 358,
+          "percentage": 24.17
+        },
+        {
+          "label": "Studying and homework help",
+          "label_en": "Studying and homework help",
+          "label_tr": "Ders çalışma ve ödev desteği",
+          "translation_status": "translated",
+          "count": 264,
+          "percentage": 17.83
+        },
+        {
+          "label": "Writing and editing content",
+          "label_en": "Writing and editing content",
+          "label_tr": "İçerik yazma ve düzenleme",
+          "translation_status": "translated",
+          "count": 231,
+          "percentage": 15.6
+        },
+        {
+          "label": "Coding and debugging",
+          "label_en": "Coding and debugging",
+          "label_tr": "Kodlama ve hata ayıklama",
+          "translation_status": "translated",
+          "count": 208,
+          "percentage": 14.04
+        },
+        {
+          "label": "Summarising documents or meetings",
+          "label_en": "Summarising documents or meetings",
+          "label_tr": "Belge veya toplantı özetleme",
+          "translation_status": "translated",
+          "count": 145,
+          "percentage": 9.79
+        },
+        {
+          "label": "Data Analysis",
+          "label_en": "Data Analysis",
+          "label_tr": "Veri analizi",
+          "translation_status": "translated",
+          "count": 109,
+          "percentage": 7.36
+        },
+        {
+          "label": "Image or video creation",
+          "label_en": "Image or video creation",
+          "label_tr": "Görsel veya video üretimi",
+          "translation_status": "translated",
+          "count": 72,
+          "percentage": 4.86
+        },
+        {
+          "label": "Translation and language learning",
+          "label_en": "Translation and language learning",
+          "label_tr": "Çeviri ve dil öğrenme",
+          "translation_status": "translated",
+          "count": 59,
+          "percentage": 3.98
+        },
+        {
+          "label": "Customer support or buisness automation",
+          "label_en": "Customer support or buisness automation",
+          "label_tr": "Müşteri desteği veya iş otomasyonu",
+          "translation_status": "translated",
+          "count": 35,
+          "percentage": 2.36
+        }
+      ]
+    },
+    "mendeley_question_3": {
+      "title": "Araç seçiminde önemli ölçüt",
+      "title_tr": "Araç seçiminde önemli ölçüt",
+      "title_en": "Most important selection criterion",
+      "source": "mendeley",
+      "question": "What matters most when choosing AI tool",
+      "total_responses": 1481,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers from uploaded Mendeley survey (1,481 records)",
+      "results": [
+        {
+          "label": "Accuracy of answers",
+          "label_en": "Accuracy of answers",
+          "label_tr": "Accuracy of answers",
+          "translation_status": "original_label",
+          "count": 422,
+          "percentage": 28.49
+        },
+        {
+          "label": "Price/ free availability",
+          "label_en": "Price/ free availability",
+          "label_tr": "Price/ free availability",
+          "translation_status": "original_label",
+          "count": 268,
+          "percentage": 18.1
+        },
+        {
+          "label": "Ease of use",
+          "label_en": "Ease of use",
+          "label_tr": "Ease of use",
+          "translation_status": "original_label",
+          "count": 267,
+          "percentage": 18.03
+        },
+        {
+          "label": "Speed",
+          "label_en": "Speed",
+          "label_tr": "Speed",
+          "translation_status": "original_label",
+          "count": 138,
+          "percentage": 9.32
+        },
+        {
+          "label": "Data privacy and security",
+          "label_en": "Data privacy and security",
+          "label_tr": "Data privacy and security",
+          "translation_status": "original_label",
+          "count": 118,
+          "percentage": 7.97
+        },
+        {
+          "label": "Creativity of output",
+          "label_en": "Creativity of output",
+          "label_tr": "Creativity of output",
+          "translation_status": "original_label",
+          "count": 91,
+          "percentage": 6.14
+        },
+        {
+          "label": "Integration with other apps",
+          "label_en": "Integration with other apps",
+          "label_tr": "Integration with other apps",
+          "translation_status": "original_label",
+          "count": 71,
+          "percentage": 4.79
+        },
+        {
+          "label": "Brand reputation",
+          "label_en": "Brand reputation",
+          "label_tr": "Brand reputation",
+          "translation_status": "original_label",
+          "count": 61,
+          "percentage": 4.12
+        },
+        {
+          "label": "Quality of customer support",
+          "label_en": "Quality of customer support",
+          "label_tr": "Quality of customer support",
+          "translation_status": "original_label",
+          "count": 45,
+          "percentage": 3.04
+        }
+      ]
+    },
+    "mendeley_question_4": {
+      "title": "Gelecek 5 yılda beklenen teknoloji etkisi",
+      "title_tr": "Gelecek 5 yılda beklenen teknoloji etkisi",
+      "title_en": "Expected technology impact over five years",
+      "source": "mendeley",
+      "question": "Which Technology trend do you think will have the biggest impact over the next 5 years",
+      "total_responses": 1481,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers from uploaded Mendeley survey (1,481 records)",
+      "results": [
+        {
+          "label": "Generative AI",
+          "label_en": "Generative AI",
+          "label_tr": "Generative AI",
+          "translation_status": "original_label",
+          "count": 466,
+          "percentage": 31.47
+        },
+        {
+          "label": "AI agents and automation",
+          "label_en": "AI agents and automation",
+          "label_tr": "AI agents and automation",
+          "translation_status": "original_label",
+          "count": 266,
+          "percentage": 17.96
+        },
+        {
+          "label": "Robotics",
+          "label_en": "Robotics",
+          "label_tr": "Robotics",
+          "translation_status": "original_label",
+          "count": 138,
+          "percentage": 9.32
+        },
+        {
+          "label": "Cybersecurity advances",
+          "label_en": "Cybersecurity advances",
+          "label_tr": "Cybersecurity advances",
+          "translation_status": "original_label",
+          "count": 117,
+          "percentage": 7.9
+        },
+        {
+          "label": "Quantum computing",
+          "label_en": "Quantum computing",
+          "label_tr": "Quantum computing",
+          "translation_status": "original_label",
+          "count": 111,
+          "percentage": 7.49
+        },
+        {
+          "label": "Augmented/ virtual reality",
+          "label_en": "Augmented/ virtual reality",
+          "label_tr": "Augmented/ virtual reality",
+          "translation_status": "original_label",
+          "count": 103,
+          "percentage": 6.95
+        },
+        {
+          "label": "Electric and self- Driving vehicles",
+          "label_en": "Electric and self- Driving vehicles",
+          "label_tr": "Electric and self- Driving vehicles",
+          "translation_status": "original_label",
+          "count": 92,
+          "percentage": 6.21
+        },
+        {
+          "label": "Internet of Things ( smart Devices)",
+          "label_en": "Internet of Things ( smart Devices)",
+          "label_tr": "Internet of Things ( smart Devices)",
+          "translation_status": "original_label",
+          "count": 79,
+          "percentage": 5.33
+        },
+        {
+          "label": "Renewable energy technology",
+          "label_en": "Renewable energy technology",
+          "label_tr": "Renewable energy technology",
+          "translation_status": "original_label",
+          "count": 72,
+          "percentage": 4.86
+        },
+        {
+          "label": "Blockchain/web3",
+          "label_en": "Blockchain/web3",
+          "label_tr": "Blockchain/web3",
+          "translation_status": "original_label",
+          "count": 37,
+          "percentage": 2.5
+        }
+      ]
+    },
+    "mendeley_question_5": {
+      "title": "İlgi duyulan teknoloji eğilimleri",
+      "title_tr": "İlgi duyulan teknoloji eğilimleri",
+      "title_en": "Technology trends of interest",
+      "source": "mendeley",
+      "question": "Which Technology trends are you most interested in following?",
+      "total_responses": 1481,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers from uploaded Mendeley survey (1,481 records)",
+      "results": [
+        {
+          "label": "Artificial intelligence",
+          "label_en": "Artificial intelligence",
+          "label_tr": "Artificial intelligence",
+          "translation_status": "original_label",
+          "count": 487,
+          "percentage": 32.88
+        },
+        {
+          "label": "Cybersecurity and Privacy",
+          "label_en": "Cybersecurity and Privacy",
+          "label_tr": "Cybersecurity and Privacy",
+          "translation_status": "original_label",
+          "count": 192,
+          "percentage": 12.96
+        },
+        {
+          "label": "Wearable and health tech",
+          "label_en": "Wearable and health tech",
+          "label_tr": "Wearable and health tech",
+          "translation_status": "original_label",
+          "count": 176,
+          "percentage": 11.88
+        },
+        {
+          "label": "Cloud computing",
+          "label_en": "Cloud computing",
+          "label_tr": "Cloud computing",
+          "translation_status": "original_label",
+          "count": 160,
+          "percentage": 10.8
+        },
+        {
+          "label": "5G /6G connectivity",
+          "label_en": "5G /6G connectivity",
+          "label_tr": "5G /6G connectivity",
+          "translation_status": "original_label",
+          "count": 129,
+          "percentage": 8.71
+        },
+        {
+          "label": "Biotechnology",
+          "label_en": "Biotechnology",
+          "label_tr": "Biotechnology",
+          "translation_status": "original_label",
+          "count": 120,
+          "percentage": 8.1
+        },
+        {
+          "label": "Smart home and IOT",
+          "label_en": "Smart home and IOT",
+          "label_tr": "Smart home and IOT",
+          "translation_status": "original_label",
+          "count": 112,
+          "percentage": 7.56
+        },
+        {
+          "label": "Edge computing",
+          "label_en": "Edge computing",
+          "label_tr": "Edge computing",
+          "translation_status": "original_label",
+          "count": 105,
+          "percentage": 7.09
+        }
+      ]
+    },
+    "mendeley_question_6": {
+      "title": "AI ve yeni teknolojilere dair kaygılar",
+      "title_tr": "AI ve yeni teknolojilere dair kaygılar",
+      "title_en": "Concerns about AI and emerging technologies",
+      "source": "mendeley",
+      "question": "What is your biggest concern about AI and emerging technology",
+      "total_responses": 1481,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers from uploaded Mendeley survey (1,481 records)",
+      "results": [
+        {
+          "label": "Job Displacement",
+          "label_en": "Job Displacement",
+          "label_tr": "Job Displacement",
+          "translation_status": "original_label",
+          "count": 351,
+          "percentage": 23.7
+        },
+        {
+          "label": "Privacy and data misuse",
+          "label_en": "Privacy and data misuse",
+          "label_tr": "Privacy and data misuse",
+          "translation_status": "original_label",
+          "count": 268,
+          "percentage": 18.1
+        },
+        {
+          "label": "Misinformation and deepfakes",
+          "label_en": "Misinformation and deepfakes",
+          "label_tr": "Misinformation and deepfakes",
+          "translation_status": "original_label",
+          "count": 227,
+          "percentage": 15.33
+        },
+        {
+          "label": "Over- reliance on Technology",
+          "label_en": "Over- reliance on Technology",
+          "label_tr": "Over- reliance on Technology",
+          "translation_status": "original_label",
+          "count": 183,
+          "percentage": 12.36
+        },
+        {
+          "label": "Loss of human creativity",
+          "label_en": "Loss of human creativity",
+          "label_tr": "Loss of human creativity",
+          "translation_status": "original_label",
+          "count": 131,
+          "percentage": 8.85
+        },
+        {
+          "label": "Bias and unfair decisions",
+          "label_en": "Bias and unfair decisions",
+          "label_tr": "Bias and unfair decisions",
+          "translation_status": "original_label",
+          "count": 126,
+          "percentage": 8.51
+        },
+        {
+          "label": "Environment impact ( energy use)",
+          "label_en": "Environment impact ( energy use)",
+          "label_tr": "Environment impact ( energy use)",
+          "translation_status": "original_label",
+          "count": 100,
+          "percentage": 6.75
+        },
+        {
+          "label": "I have no major concern",
+          "label_en": "I have no major concern",
+          "label_tr": "I have no major concern",
+          "translation_status": "original_label",
+          "count": 95,
+          "percentage": 6.41
+        }
+      ]
+    },
+    "mendeley_question_7": {
+      "title": "Yeni araçları öğrenme kaynakları",
+      "title_tr": "Yeni araçları öğrenme kaynakları",
+      "title_en": "Sources for learning about AI tools",
+      "source": "mendeley",
+      "question": "Where do you usually learn about new AI tools and techniques trends?",
+      "total_responses": 1481,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers from uploaded Mendeley survey (1,481 records)",
+      "results": [
+        {
+          "label": "YouTube",
+          "label_en": "YouTube",
+          "label_tr": "YouTube",
+          "translation_status": "original_label",
+          "count": 390,
+          "percentage": 26.33
+        },
+        {
+          "label": "Social media (X, LinkedIn, Instagram)",
+          "label_en": "Social media (X, LinkedIn, Instagram)",
+          "label_tr": "Social media (X, LinkedIn, Instagram)",
+          "translation_status": "original_label",
+          "count": 307,
+          "percentage": 20.73
+        },
+        {
+          "label": "Friends and colleagues",
+          "label_en": "Friends and colleagues",
+          "label_tr": "Friends and colleagues",
+          "translation_status": "original_label",
+          "count": 180,
+          "percentage": 12.15
+        },
+        {
+          "label": "Workplace or college",
+          "label_en": "Workplace or college",
+          "label_tr": "Workplace or college",
+          "translation_status": "original_label",
+          "count": 133,
+          "percentage": 8.98
+        },
+        {
+          "label": "Reddit/ online communication",
+          "label_en": "Reddit/ online communication",
+          "label_tr": "Reddit/ online communication",
+          "translation_status": "original_label",
+          "count": 126,
+          "percentage": 8.51
+        },
+        {
+          "label": "Tech News websites",
+          "label_en": "Tech News websites",
+          "label_tr": "Tech News websites",
+          "translation_status": "original_label",
+          "count": 124,
+          "percentage": 8.37
+        },
+        {
+          "label": "Online courses",
+          "label_en": "Online courses",
+          "label_tr": "Online courses",
+          "translation_status": "original_label",
+          "count": 81,
+          "percentage": 5.47
+        },
+        {
+          "label": "Podcasts",
+          "label_en": "Podcasts",
+          "label_tr": "Podcasts",
+          "translation_status": "original_label",
+          "count": 76,
+          "percentage": 5.13
+        },
+        {
+          "label": "Newsletters",
+          "label_en": "Newsletters",
+          "label_tr": "Newsletters",
+          "translation_status": "original_label",
+          "count": 53,
+          "percentage": 3.58
+        },
+        {
+          "label": "Option 10",
+          "label_en": "Option 10",
+          "label_tr": "Option 10",
+          "translation_status": "original_label",
+          "count": 11,
+          "percentage": 0.74
+        }
+      ]
+    },
+    "mendeley_question_8": {
+      "title": "AI kullanım sıklığı",
+      "title_tr": "AI kullanım sıklığı",
+      "title_en": "AI usage frequency",
+      "source": "mendeley",
+      "question": "How often do you use AI Tools?",
+      "total_responses": 1481,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers from uploaded Mendeley survey (1,481 records)",
+      "results": [
+        {
+          "label": "A few times a week",
+          "label_en": "A few times a week",
+          "label_tr": "A few times a week",
+          "translation_status": "original_label",
+          "count": 389,
+          "percentage": 26.27
+        },
+        {
+          "label": "Once a day",
+          "label_en": "Once a day",
+          "label_tr": "Once a day",
+          "translation_status": "original_label",
+          "count": 326,
+          "percentage": 22.01
+        },
+        {
+          "label": "Several times a day",
+          "label_en": "Several times a day",
+          "label_tr": "Several times a day",
+          "translation_status": "original_label",
+          "count": 279,
+          "percentage": 18.84
+        },
+        {
+          "label": "Once a week",
+          "label_en": "Once a week",
+          "label_tr": "Once a week",
+          "translation_status": "original_label",
+          "count": 210,
+          "percentage": 14.18
+        },
+        {
+          "label": "A few times a month",
+          "label_en": "A few times a month",
+          "label_tr": "A few times a month",
+          "translation_status": "original_label",
+          "count": 109,
+          "percentage": 7.36
+        },
+        {
+          "label": "Rarely",
+          "label_en": "Rarely",
+          "label_tr": "Rarely",
+          "translation_status": "original_label",
+          "count": 80,
+          "percentage": 5.4
+        },
+        {
+          "label": "Never",
+          "label_en": "Never",
+          "label_tr": "Never",
+          "translation_status": "original_label",
+          "count": 51,
+          "percentage": 3.44
+        },
+        {
+          "label": "I've tried them but stopped",
+          "label_en": "I've tried them but stopped",
+          "label_tr": "I've tried them but stopped",
+          "translation_status": "original_label",
+          "count": 37,
+          "percentage": 2.5
+        }
+      ]
+    },
+    "stackoverflow_AISelect": {
+      "title": "İşte AI kullanım türleri",
+      "title_tr": "İşte AI kullanım türleri",
+      "title_en": "Types of AI use at work",
+      "source": "stackoverflow_2026",
+      "question": "Do you currently use AI tools or AI agents in your role at work?",
+      "total_responses": 17464,
+      "multiple_choice": true,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "AI coding assistants or coding agents",
+          "label_en": "AI coding assistants or coding agents",
+          "label_tr": "AI coding assistants or coding agents",
+          "translation_status": "original_label",
+          "count": 11509,
+          "percentage": 65.9
+        },
+        {
+          "label": "General-purpose AI chat tools",
+          "label_en": "General-purpose AI chat tools",
+          "label_tr": "General-purpose AI chat tools",
+          "translation_status": "original_label",
+          "count": 10920,
+          "percentage": 62.53
+        },
+        {
+          "label": "AI agents or automated workflows",
+          "label_en": "AI agents or automated workflows",
+          "label_tr": "AI agents or automated workflows",
+          "translation_status": "original_label",
+          "count": 4582,
+          "percentage": 26.24
+        },
+        {
+          "label": "Internal AI tools built by my company",
+          "label_en": "Internal AI tools built by my company",
+          "label_tr": "Internal AI tools built by my company",
+          "translation_status": "original_label",
+          "count": 3115,
+          "percentage": 17.84
+        },
+        {
+          "label": "I don’t use AI tools",
+          "label_en": "I don’t use AI tools",
+          "label_tr": "I don’t use AI tools",
+          "translation_status": "original_label",
+          "count": 3003,
+          "percentage": 17.2
+        }
+      ]
+    },
+    "stackoverflow_AISentiment": {
+      "title": "AI kullanımına yaklaşım",
+      "title_tr": "AI kullanımına yaklaşım",
+      "title_en": "Attitude to AI use",
+      "source": "stackoverflow_2026",
+      "question": "How would you describe your attitude toward using AI tools or agents as part of your work?",
+      "total_responses": 14428,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "Very favorable",
+          "label_en": "Very favorable",
+          "label_tr": "Very favorable",
+          "translation_status": "original_label",
+          "count": 4564,
+          "percentage": 31.63
+        },
+        {
+          "label": "Somewhat favorable",
+          "label_en": "Somewhat favorable",
+          "label_tr": "Somewhat favorable",
+          "translation_status": "original_label",
+          "count": 4385,
+          "percentage": 30.39
+        },
+        {
+          "label": "Neutral",
+          "label_en": "Neutral",
+          "label_tr": "Neutral",
+          "translation_status": "original_label",
+          "count": 2205,
+          "percentage": 15.28
+        },
+        {
+          "label": "Somewhat unfavorable",
+          "label_en": "Somewhat unfavorable",
+          "label_tr": "Somewhat unfavorable",
+          "translation_status": "original_label",
+          "count": 2110,
+          "percentage": 14.62
+        },
+        {
+          "label": "Very unfavorable",
+          "label_en": "Very unfavorable",
+          "label_tr": "Very unfavorable",
+          "translation_status": "original_label",
+          "count": 994,
+          "percentage": 6.89
+        },
+        {
+          "label": "Not sure",
+          "label_en": "Not sure",
+          "label_tr": "Not sure",
+          "translation_status": "original_label",
+          "count": 170,
+          "percentage": 1.18
+        }
+      ]
+    },
+    "stackoverflow_AITrust": {
+      "title": "AI çıktısına güven",
+      "title_tr": "AI çıktısına güven",
+      "title_en": "Trust in AI outputs",
+      "source": "stackoverflow_2026",
+      "question": "How much do you trust the output from AI tools or AI agents as part of your workflow?",
+      "total_responses": 14304,
+      "multiple_choice": false,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "I trust it when I can easily verify the output",
+          "label_en": "I trust it when I can easily verify the output",
+          "label_tr": "I trust it when I can easily verify the output",
+          "translation_status": "original_label",
+          "count": 6872,
+          "percentage": 48.04
+        },
+        {
+          "label": "I trust it for many tasks, but not important work decisions",
+          "label_en": "I trust it for many tasks, but not important work decisions",
+          "label_tr": "I trust it for many tasks, but not important work decisions",
+          "translation_status": "original_label",
+          "count": 2329,
+          "percentage": 16.28
+        },
+        {
+          "label": "I trust it for low-risk work tasks only",
+          "label_en": "I trust it for low-risk work tasks only",
+          "label_tr": "I trust it for low-risk work tasks only",
+          "translation_status": "original_label",
+          "count": 2326,
+          "percentage": 16.26
+        },
+        {
+          "label": "I do not trust it for most work tasks",
+          "label_en": "I do not trust it for most work tasks",
+          "label_tr": "I do not trust it for most work tasks",
+          "translation_status": "original_label",
+          "count": 1754,
+          "percentage": 12.26
+        },
+        {
+          "label": "I trust it for many tasks, including important work decisions",
+          "label_en": "I trust it for many tasks, including important work decisions",
+          "label_tr": "I trust it for many tasks, including important work decisions",
+          "translation_status": "original_label",
+          "count": 949,
+          "percentage": 6.63
+        },
+        {
+          "label": "Not sure / I do not use AI tools",
+          "label_en": "Not sure / I do not use AI tools",
+          "label_tr": "Not sure / I do not use AI tools",
+          "translation_status": "original_label",
+          "count": 74,
+          "percentage": 0.52
+        }
+      ]
+    },
+    "stackoverflow_LLMHaveWorkedWith": {
+      "title": "Kullanılan model sağlayıcıları",
+      "title_tr": "Kullanılan model sağlayıcıları",
+      "title_en": "Model vendors used",
+      "source": "stackoverflow_2026",
+      "question": "Which LLM model vendors for AI tools have you used for work in the past year? Which would you like to use next year? Select all that apply.",
+      "total_responses": 11637,
+      "multiple_choice": true,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "Anthropic",
+          "label_en": "Anthropic",
+          "label_tr": "Anthropic",
+          "translation_status": "original_label",
+          "count": 8869,
+          "percentage": 76.21
+        },
+        {
+          "label": "OpenAI",
+          "label_en": "OpenAI",
+          "label_tr": "OpenAI",
+          "translation_status": "original_label",
+          "count": 8833,
+          "percentage": 75.9
+        },
+        {
+          "label": "Google AI",
+          "label_en": "Google AI",
+          "label_tr": "Google AI",
+          "translation_status": "original_label",
+          "count": 6483,
+          "percentage": 55.71
+        },
+        {
+          "label": "Microsoft",
+          "label_en": "Microsoft",
+          "label_tr": "Microsoft",
+          "translation_status": "original_label",
+          "count": 3142,
+          "percentage": 27.0
+        },
+        {
+          "label": "DeepSeek",
+          "label_en": "DeepSeek",
+          "label_tr": "DeepSeek",
+          "translation_status": "original_label",
+          "count": 2251,
+          "percentage": 19.34
+        },
+        {
+          "label": "Alibaba Qwen",
+          "label_en": "Alibaba Qwen",
+          "label_tr": "Alibaba Qwen",
+          "translation_status": "original_label",
+          "count": 1203,
+          "percentage": 10.34
+        },
+        {
+          "label": "Mistral AI",
+          "label_en": "Mistral AI",
+          "label_tr": "Mistral AI",
+          "translation_status": "original_label",
+          "count": 1162,
+          "percentage": 9.99
+        },
+        {
+          "label": "xAI",
+          "label_en": "xAI",
+          "label_tr": "xAI",
+          "translation_status": "original_label",
+          "count": 895,
+          "percentage": 7.69
+        },
+        {
+          "label": "Meta AI",
+          "label_en": "Meta AI",
+          "label_tr": "Meta AI",
+          "translation_status": "original_label",
+          "count": 754,
+          "percentage": 6.48
+        },
+        {
+          "label": "Other, please specify",
+          "label_en": "Other, please specify",
+          "label_tr": "Other, please specify",
+          "translation_status": "original_label",
+          "count": 475,
+          "percentage": 4.08
+        },
+        {
+          "label": "Moonshot AI",
+          "label_en": "Moonshot AI",
+          "label_tr": "Moonshot AI",
+          "translation_status": "original_label",
+          "count": 466,
+          "percentage": 4.0
+        },
+        {
+          "label": "Zhipu AI",
+          "label_en": "Zhipu AI",
+          "label_tr": "Zhipu AI",
+          "translation_status": "original_label",
+          "count": 263,
+          "percentage": 2.26
+        },
+        {
+          "label": "Snowflake",
+          "label_en": "Snowflake",
+          "label_tr": "Snowflake",
+          "translation_status": "original_label",
+          "count": 234,
+          "percentage": 2.01
+        },
+        {
+          "label": "Databricks (DBRX)",
+          "label_en": "Databricks (DBRX)",
+          "label_tr": "Databricks (DBRX)",
+          "translation_status": "original_label",
+          "count": 194,
+          "percentage": 1.67
+        },
+        {
+          "label": "Black Forest Labs",
+          "label_en": "Black Forest Labs",
+          "label_tr": "Black Forest Labs",
+          "translation_status": "original_label",
+          "count": 120,
+          "percentage": 1.03
+        },
+        {
+          "label": "Cohere",
+          "label_en": "Cohere",
+          "label_tr": "Cohere",
+          "translation_status": "original_label",
+          "count": 112,
+          "percentage": 0.96
+        },
+        {
+          "label": "Stability AI",
+          "label_en": "Stability AI",
+          "label_tr": "Stability AI",
+          "translation_status": "original_label",
+          "count": 102,
+          "percentage": 0.88
+        },
+        {
+          "label": "Voyage AI (MongoDB)",
+          "label_en": "Voyage AI (MongoDB)",
+          "label_tr": "Voyage AI (MongoDB)",
+          "translation_status": "original_label",
+          "count": 92,
+          "percentage": 0.79
+        },
+        {
+          "label": "Cascade",
+          "label_en": "Cascade",
+          "label_tr": "Cascade",
+          "translation_status": "original_label",
+          "count": 82,
+          "percentage": 0.7
+        },
+        {
+          "label": "01.AI",
+          "label_en": "01.AI",
+          "label_tr": "01.AI",
+          "translation_status": "original_label",
+          "count": 56,
+          "percentage": 0.48
+        },
+        {
+          "label": "Luel",
+          "label_en": "Luel",
+          "label_tr": "Luel",
+          "translation_status": "original_label",
+          "count": 41,
+          "percentage": 0.35
+        },
+        {
+          "label": "Guide Labs",
+          "label_en": "Guide Labs",
+          "label_tr": "Guide Labs",
+          "translation_status": "original_label",
+          "count": 39,
+          "percentage": 0.34
+        },
+        {
+          "label": "Reka",
+          "label_en": "Reka",
+          "label_tr": "Reka",
+          "translation_status": "original_label",
+          "count": 39,
+          "percentage": 0.34
+        }
+      ]
+    },
+    "stackoverflow_AICodeAgentHaveWorkedWith": {
+      "title": "Kullanılan kodlama ajanları",
+      "title_tr": "Kullanılan kodlama ajanları",
+      "title_en": "Coding agents used",
+      "source": "stackoverflow_2026",
+      "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+      "total_responses": 11739,
+      "multiple_choice": true,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "Claude Code",
+          "label_en": "Claude Code",
+          "label_tr": "Claude Code",
+          "translation_status": "original_label",
+          "count": 8030,
+          "percentage": 68.4
+        },
+        {
+          "label": "GitHub Copilot",
+          "label_en": "GitHub Copilot",
+          "label_tr": "GitHub Copilot",
+          "translation_status": "original_label",
+          "count": 7196,
+          "percentage": 61.3
+        },
+        {
+          "label": "OpenAI Codex",
+          "label_en": "OpenAI Codex",
+          "label_tr": "OpenAI Codex",
+          "translation_status": "original_label",
+          "count": 3620,
+          "percentage": 30.84
+        },
+        {
+          "label": "Cursor",
+          "label_en": "Cursor",
+          "label_tr": "Cursor",
+          "translation_status": "original_label",
+          "count": 3127,
+          "percentage": 26.64
+        },
+        {
+          "label": "Google Antigravity",
+          "label_en": "Google Antigravity",
+          "label_tr": "Google Antigravity",
+          "translation_status": "original_label",
+          "count": 1956,
+          "percentage": 16.66
+        },
+        {
+          "label": "Gemini Code Assist",
+          "label_en": "Gemini Code Assist",
+          "label_tr": "Gemini Code Assist",
+          "translation_status": "original_label",
+          "count": 1789,
+          "percentage": 15.24
+        },
+        {
+          "label": "Open Code",
+          "label_en": "Open Code",
+          "label_tr": "Open Code",
+          "translation_status": "original_label",
+          "count": 1662,
+          "percentage": 14.16
+        },
+        {
+          "label": "JetBrains AI",
+          "label_en": "JetBrains AI",
+          "label_tr": "JetBrains AI",
+          "translation_status": "original_label",
+          "count": 1569,
+          "percentage": 13.37
+        },
+        {
+          "label": "Windsurf",
+          "label_en": "Windsurf",
+          "label_tr": "Windsurf",
+          "translation_status": "original_label",
+          "count": 796,
+          "percentage": 6.78
+        },
+        {
+          "label": "Warp",
+          "label_en": "Warp",
+          "label_tr": "Warp",
+          "translation_status": "original_label",
+          "count": 641,
+          "percentage": 5.46
+        },
+        {
+          "label": "Cline",
+          "label_en": "Cline",
+          "label_tr": "Cline",
+          "translation_status": "original_label",
+          "count": 551,
+          "percentage": 4.69
+        },
+        {
+          "label": "Pi",
+          "label_en": "Pi",
+          "label_tr": "Pi",
+          "translation_status": "original_label",
+          "count": 535,
+          "percentage": 4.56
+        },
+        {
+          "label": "Amazon Q Developer",
+          "label_en": "Amazon Q Developer",
+          "label_tr": "Amazon Q Developer",
+          "translation_status": "original_label",
+          "count": 476,
+          "percentage": 4.05
+        },
+        {
+          "label": "Continue",
+          "label_en": "Continue",
+          "label_tr": "Continue",
+          "translation_status": "original_label",
+          "count": 466,
+          "percentage": 3.97
+        },
+        {
+          "label": "Mistral Vibe",
+          "label_en": "Mistral Vibe",
+          "label_tr": "Mistral Vibe",
+          "translation_status": "original_label",
+          "count": 393,
+          "percentage": 3.35
+        },
+        {
+          "label": "Kilo Code",
+          "label_en": "Kilo Code",
+          "label_tr": "Kilo Code",
+          "translation_status": "original_label",
+          "count": 392,
+          "percentage": 3.34
+        },
+        {
+          "label": "Devin",
+          "label_en": "Devin",
+          "label_tr": "Devin",
+          "translation_status": "original_label",
+          "count": 360,
+          "percentage": 3.07
+        },
+        {
+          "label": "Google Jules",
+          "label_en": "Google Jules",
+          "label_tr": "Google Jules",
+          "translation_status": "original_label",
+          "count": 307,
+          "percentage": 2.62
+        },
+        {
+          "label": "Replit Agent",
+          "label_en": "Replit Agent",
+          "label_tr": "Replit Agent",
+          "translation_status": "original_label",
+          "count": 285,
+          "percentage": 2.43
+        },
+        {
+          "label": "Tabnine",
+          "label_en": "Tabnine",
+          "label_tr": "Tabnine",
+          "translation_status": "original_label",
+          "count": 257,
+          "percentage": 2.19
+        },
+        {
+          "label": "Aider",
+          "label_en": "Aider",
+          "label_tr": "Aider",
+          "translation_status": "original_label",
+          "count": 256,
+          "percentage": 2.18
+        },
+        {
+          "label": "Codium (Qodo)",
+          "label_en": "Codium (Qodo)",
+          "label_tr": "Codium (Qodo)",
+          "translation_status": "original_label",
+          "count": 206,
+          "percentage": 1.75
+        },
+        {
+          "label": "BLACKBOX AI",
+          "label_en": "BLACKBOX AI",
+          "label_tr": "BLACKBOX AI",
+          "translation_status": "original_label",
+          "count": 202,
+          "percentage": 1.72
+        },
+        {
+          "label": "Supermaven",
+          "label_en": "Supermaven",
+          "label_tr": "Supermaven",
+          "translation_status": "original_label",
+          "count": 158,
+          "percentage": 1.35
+        },
+        {
+          "label": "Trae",
+          "label_en": "Trae",
+          "label_tr": "Trae",
+          "translation_status": "original_label",
+          "count": 154,
+          "percentage": 1.31
+        },
+        {
+          "label": "Augment Code",
+          "label_en": "Augment Code",
+          "label_tr": "Augment Code",
+          "translation_status": "original_label",
+          "count": 145,
+          "percentage": 1.24
+        },
+        {
+          "label": "Sourcegraph Cody",
+          "label_en": "Sourcegraph Cody",
+          "label_tr": "Sourcegraph Cody",
+          "translation_status": "original_label",
+          "count": 114,
+          "percentage": 0.97
+        },
+        {
+          "label": "Emdash",
+          "label_en": "Emdash",
+          "label_tr": "Emdash",
+          "translation_status": "original_label",
+          "count": 85,
+          "percentage": 0.72
+        },
+        {
+          "label": "Approxima",
+          "label_en": "Approxima",
+          "label_tr": "Approxima",
+          "translation_status": "original_label",
+          "count": 69,
+          "percentage": 0.59
+        },
+        {
+          "label": "ECA",
+          "label_en": "ECA",
+          "label_tr": "ECA",
+          "translation_status": "original_label",
+          "count": 68,
+          "percentage": 0.58
+        },
+        {
+          "label": "Sweep",
+          "label_en": "Sweep",
+          "label_tr": "Sweep",
+          "translation_status": "original_label",
+          "count": 68,
+          "percentage": 0.58
+        },
+        {
+          "label": "Kavia AI",
+          "label_en": "Kavia AI",
+          "label_tr": "Kavia AI",
+          "translation_status": "original_label",
+          "count": 63,
+          "percentage": 0.54
+        },
+        {
+          "label": "Syntropy",
+          "label_en": "Syntropy",
+          "label_tr": "Syntropy",
+          "translation_status": "original_label",
+          "count": 63,
+          "percentage": 0.54
+        }
+      ]
+    },
+    "stackoverflow_AIWorkCurrentlyUse": {
+      "title": "AI kullanılan iş akışı görevleri",
+      "title_tr": "AI kullanılan iş akışı görevleri",
+      "title_en": "Workflow tasks using AI",
+      "source": "stackoverflow_2026",
+      "question": "Which parts of your workflow are you currently integrating into AI or using AI agents to accomplish? Will they be more or less integrated over the next year? Please select one for each scenario.",
+      "total_responses": 11210,
+      "multiple_choice": true,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "Generating code in a familiar area",
+          "label_en": "Generating code in a familiar area",
+          "label_tr": "Bilinen alanda kod üretme",
+          "translation_status": "translated",
+          "count": 8402,
+          "percentage": 74.95
+        },
+        {
+          "label": "Debugging, troubleshooting, or refactoring code",
+          "label_en": "Debugging, troubleshooting, or refactoring code",
+          "label_tr": "Hata ayıklama, sorun giderme veya refactoring",
+          "translation_status": "translated",
+          "count": 7684,
+          "percentage": 68.55
+        },
+        {
+          "label": "Answering straightforward technical questions",
+          "label_en": "Answering straightforward technical questions",
+          "label_tr": "Basit teknik soruları yanıtlama",
+          "translation_status": "translated",
+          "count": 7017,
+          "percentage": 62.6
+        },
+        {
+          "label": "Writing or improving tests",
+          "label_en": "Writing or improving tests",
+          "label_tr": "Test yazma veya iyileştirme",
+          "translation_status": "translated",
+          "count": 6915,
+          "percentage": 61.69
+        },
+        {
+          "label": "Generating code in an unfamiliar area",
+          "label_en": "Generating code in an unfamiliar area",
+          "label_tr": "Bilinmeyen alanda kod üretme",
+          "translation_status": "translated",
+          "count": 6707,
+          "percentage": 59.83
+        },
+        {
+          "label": "Writing documentation, comments, or knowledge base content",
+          "label_en": "Writing documentation, comments, or knowledge base content",
+          "label_tr": "Dokümantasyon ve bilgi tabanı içeriği yazma",
+          "translation_status": "translated",
+          "count": 6036,
+          "percentage": 53.84
+        },
+        {
+          "label": "Answering complex or ambiguous technical questions",
+          "label_en": "Answering complex or ambiguous technical questions",
+          "label_tr": "Karmaşık teknik soruları yanıtlama",
+          "translation_status": "translated",
+          "count": 5874,
+          "percentage": 52.4
+        },
+        {
+          "label": "Understanding or onboarding to a new codebase",
+          "label_en": "Understanding or onboarding to a new codebase",
+          "label_tr": "Yeni kod tabanını anlama",
+          "translation_status": "translated",
+          "count": 5870,
+          "percentage": 52.36
+        },
+        {
+          "label": "Searching, summarizing, or interpreting internal knowledge",
+          "label_en": "Searching, summarizing, or interpreting internal knowledge",
+          "label_tr": "Kurum içi bilgiyi arama ve özetleme",
+          "translation_status": "translated",
+          "count": 5786,
+          "percentage": 51.61
+        },
+        {
+          "label": "Architecture or technical design exploration",
+          "label_en": "Architecture or technical design exploration",
+          "label_tr": "Mimari veya teknik tasarım araştırması",
+          "translation_status": "translated",
+          "count": 5656,
+          "percentage": 50.45
+        },
+        {
+          "label": "Analyzing data, logs, metrics, or query results",
+          "label_en": "Analyzing data, logs, metrics, or query results",
+          "label_tr": "Veri, log, metrik veya sorgu analizi",
+          "translation_status": "translated",
+          "count": 4848,
+          "percentage": 43.25
+        },
+        {
+          "label": "Reviewing code, pull requests, or design decisions",
+          "label_en": "Reviewing code, pull requests, or design decisions",
+          "label_tr": "Kod, PR veya tasarım kararlarını inceleme",
+          "translation_status": "translated",
+          "count": 4757,
+          "percentage": 42.44
+        },
+        {
+          "label": "Finding or fixing security issues",
+          "label_en": "Finding or fixing security issues",
+          "label_tr": "Güvenlik sorunlarını bulma veya giderme",
+          "translation_status": "translated",
+          "count": 4018,
+          "percentage": 35.84
+        },
+        {
+          "label": "Product, UX, or visual design",
+          "label_en": "Product, UX, or visual design",
+          "label_tr": "Ürün, UX veya görsel tasarım",
+          "translation_status": "translated",
+          "count": 3551,
+          "percentage": 31.68
+        },
+        {
+          "label": "Creating or configuring development/test environments",
+          "label_en": "Creating or configuring development/test environments",
+          "label_tr": "Geliştirme/test ortamı kurma",
+          "translation_status": "translated",
+          "count": 3219,
+          "percentage": 28.72
+        },
+        {
+          "label": "Writing tickets, requirements, plans, or project updates",
+          "label_en": "Writing tickets, requirements, plans, or project updates",
+          "label_tr": "İş kaydı, gereksinim veya plan yazma",
+          "translation_status": "translated",
+          "count": 3187,
+          "percentage": 28.43
+        },
+        {
+          "label": "Writing emails, messages, summaries, or other communication",
+          "label_en": "Writing emails, messages, summaries, or other communication",
+          "label_tr": "E-posta, mesaj veya özet yazma",
+          "translation_status": "translated",
+          "count": 2700,
+          "percentage": 24.09
+        },
+        {
+          "label": "Deploying, operating, or troubleshooting production systems",
+          "label_en": "Deploying, operating, or troubleshooting production systems",
+          "label_tr": "Üretim sistemlerini dağıtma ve işletme",
+          "translation_status": "translated",
+          "count": 2264,
+          "percentage": 20.2
+        },
+        {
+          "label": "Generating visual, audio, or multimedia elements",
+          "label_en": "Generating visual, audio, or multimedia elements",
+          "label_tr": "Görsel, ses veya multimedya üretimi",
+          "translation_status": "translated",
+          "count": 1997,
+          "percentage": 17.81
+        }
+      ]
+    },
+    "stackoverflow_AIWorkDoNotPlanToUse": {
+      "title": "AI kullanılması planlanmayan görevler",
+      "title_tr": "AI kullanılması planlanmayan görevler",
+      "title_en": "Tasks not planned for AI use",
+      "source": "stackoverflow_2026",
+      "question": "Which parts of your workflow are you currently integrating into AI or using AI agents to accomplish? Will they be more or less integrated over the next year? Please select one for each scenario.",
+      "total_responses": 8338,
+      "multiple_choice": true,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "Writing emails, messages, summaries, or other communication",
+          "label_en": "Writing emails, messages, summaries, or other communication",
+          "label_tr": "E-posta, mesaj veya özet yazma",
+          "translation_status": "translated",
+          "count": 5279,
+          "percentage": 63.31
+        },
+        {
+          "label": "Deploying, operating, or troubleshooting production systems",
+          "label_en": "Deploying, operating, or troubleshooting production systems",
+          "label_tr": "Üretim sistemlerini dağıtma ve işletme",
+          "translation_status": "translated",
+          "count": 4093,
+          "percentage": 49.09
+        },
+        {
+          "label": "Writing tickets, requirements, plans, or project updates",
+          "label_en": "Writing tickets, requirements, plans, or project updates",
+          "label_tr": "İş kaydı, gereksinim veya plan yazma",
+          "translation_status": "translated",
+          "count": 3500,
+          "percentage": 41.98
+        },
+        {
+          "label": "Creating or configuring development/test environments",
+          "label_en": "Creating or configuring development/test environments",
+          "label_tr": "Geliştirme/test ortamı kurma",
+          "translation_status": "translated",
+          "count": 3282,
+          "percentage": 39.36
+        },
+        {
+          "label": "Generating visual, audio, or multimedia elements",
+          "label_en": "Generating visual, audio, or multimedia elements",
+          "label_tr": "Görsel, ses veya multimedya üretimi",
+          "translation_status": "translated",
+          "count": 2752,
+          "percentage": 33.01
+        },
+        {
+          "label": "Reviewing code, pull requests, or design decisions",
+          "label_en": "Reviewing code, pull requests, or design decisions",
+          "label_tr": "Kod, PR veya tasarım kararlarını inceleme",
+          "translation_status": "translated",
+          "count": 2657,
+          "percentage": 31.87
+        },
+        {
+          "label": "Architecture or technical design exploration",
+          "label_en": "Architecture or technical design exploration",
+          "label_tr": "Mimari veya teknik tasarım araştırması",
+          "translation_status": "translated",
+          "count": 2292,
+          "percentage": 27.49
+        },
+        {
+          "label": "Answering complex or ambiguous technical questions",
+          "label_en": "Answering complex or ambiguous technical questions",
+          "label_tr": "Karmaşık teknik soruları yanıtlama",
+          "translation_status": "translated",
+          "count": 2098,
+          "percentage": 25.16
+        },
+        {
+          "label": "Answering straightforward technical questions",
+          "label_en": "Answering straightforward technical questions",
+          "label_tr": "Basit teknik soruları yanıtlama",
+          "translation_status": "translated",
+          "count": 1952,
+          "percentage": 23.41
+        },
+        {
+          "label": "Writing documentation, comments, or knowledge base content",
+          "label_en": "Writing documentation, comments, or knowledge base content",
+          "label_tr": "Dokümantasyon ve bilgi tabanı içeriği yazma",
+          "translation_status": "translated",
+          "count": 1928,
+          "percentage": 23.12
+        },
+        {
+          "label": "Analyzing data, logs, metrics, or query results",
+          "label_en": "Analyzing data, logs, metrics, or query results",
+          "label_tr": "Veri, log, metrik veya sorgu analizi",
+          "translation_status": "translated",
+          "count": 1887,
+          "percentage": 22.63
+        },
+        {
+          "label": "Searching, summarizing, or interpreting internal knowledge",
+          "label_en": "Searching, summarizing, or interpreting internal knowledge",
+          "label_tr": "Kurum içi bilgiyi arama ve özetleme",
+          "translation_status": "translated",
+          "count": 1844,
+          "percentage": 22.12
+        },
+        {
+          "label": "Product, UX, or visual design",
+          "label_en": "Product, UX, or visual design",
+          "label_tr": "Ürün, UX veya görsel tasarım",
+          "translation_status": "translated",
+          "count": 1768,
+          "percentage": 21.2
+        },
+        {
+          "label": "Finding or fixing security issues",
+          "label_en": "Finding or fixing security issues",
+          "label_tr": "Güvenlik sorunlarını bulma veya giderme",
+          "translation_status": "translated",
+          "count": 1711,
+          "percentage": 20.52
+        },
+        {
+          "label": "Understanding or onboarding to a new codebase",
+          "label_en": "Understanding or onboarding to a new codebase",
+          "label_tr": "Yeni kod tabanını anlama",
+          "translation_status": "translated",
+          "count": 1520,
+          "percentage": 18.23
+        },
+        {
+          "label": "Generating code in an unfamiliar area",
+          "label_en": "Generating code in an unfamiliar area",
+          "label_tr": "Bilinmeyen alanda kod üretme",
+          "translation_status": "translated",
+          "count": 1470,
+          "percentage": 17.63
+        },
+        {
+          "label": "Generating code in a familiar area",
+          "label_en": "Generating code in a familiar area",
+          "label_tr": "Bilinen alanda kod üretme",
+          "translation_status": "translated",
+          "count": 1091,
+          "percentage": 13.08
+        },
+        {
+          "label": "Debugging, troubleshooting, or refactoring code",
+          "label_en": "Debugging, troubleshooting, or refactoring code",
+          "label_tr": "Hata ayıklama, sorun giderme veya refactoring",
+          "translation_status": "translated",
+          "count": 1065,
+          "percentage": 12.77
+        },
+        {
+          "label": "Writing or improving tests",
+          "label_en": "Writing or improving tests",
+          "label_tr": "Test yazma veya iyileştirme",
+          "translation_status": "translated",
+          "count": 1015,
+          "percentage": 12.17
+        }
+      ]
+    },
+    "stackoverflow_AIAutomateHaveWorkedWith": {
+      "title": "Kullanılan otomasyon araçları",
+      "title_tr": "Kullanılan otomasyon araçları",
+      "title_en": "Automation tools used",
+      "source": "stackoverflow_2026",
+      "question": "Have you used any of the following workflow automation tools in the past year? Do you want to use any of the following in the next 6 months?",
+      "total_responses": 3261,
+      "multiple_choice": true,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "Make",
+          "label_en": "Make",
+          "label_tr": "Make",
+          "translation_status": "original_label",
+          "count": 1625,
+          "percentage": 49.83
+        },
+        {
+          "label": "n8n",
+          "label_en": "n8n",
+          "label_tr": "n8n",
+          "translation_status": "original_label",
+          "count": 1364,
+          "percentage": 41.83
+        },
+        {
+          "label": "Zapier",
+          "label_en": "Zapier",
+          "label_tr": "Zapier",
+          "translation_status": "original_label",
+          "count": 771,
+          "percentage": 23.64
+        },
+        {
+          "label": "Temporal",
+          "label_en": "Temporal",
+          "label_tr": "Temporal",
+          "translation_status": "original_label",
+          "count": 249,
+          "percentage": 7.64
+        },
+        {
+          "label": "Prefect",
+          "label_en": "Prefect",
+          "label_tr": "Prefect",
+          "translation_status": "original_label",
+          "count": 125,
+          "percentage": 3.83
+        },
+        {
+          "label": "Trigger.dev",
+          "label_en": "Trigger.dev",
+          "label_tr": "Trigger.dev",
+          "translation_status": "original_label",
+          "count": 100,
+          "percentage": 3.07
+        },
+        {
+          "label": "Inngest",
+          "label_en": "Inngest",
+          "label_tr": "Inngest",
+          "translation_status": "original_label",
+          "count": 96,
+          "percentage": 2.94
+        },
+        {
+          "label": "Gumloop",
+          "label_en": "Gumloop",
+          "label_tr": "Gumloop",
+          "translation_status": "original_label",
+          "count": 93,
+          "percentage": 2.85
+        },
+        {
+          "label": "Relay.app",
+          "label_en": "Relay.app",
+          "label_tr": "Relay.app",
+          "translation_status": "original_label",
+          "count": 92,
+          "percentage": 2.82
+        },
+        {
+          "label": "DBOS",
+          "label_en": "DBOS",
+          "label_tr": "DBOS",
+          "translation_status": "original_label",
+          "count": 89,
+          "percentage": 2.73
+        },
+        {
+          "label": "Activepieces",
+          "label_en": "Activepieces",
+          "label_tr": "Activepieces",
+          "translation_status": "original_label",
+          "count": 82,
+          "percentage": 2.51
+        },
+        {
+          "label": "Bubble Lab",
+          "label_en": "Bubble Lab",
+          "label_tr": "Bubble Lab",
+          "translation_status": "original_label",
+          "count": 79,
+          "percentage": 2.42
+        },
+        {
+          "label": "Cofia",
+          "label_en": "Cofia",
+          "label_tr": "Cofia",
+          "translation_status": "original_label",
+          "count": 69,
+          "percentage": 2.12
+        }
+      ]
+    },
+    "stackoverflow_AINoCodeHaveWorkedWith": {
+      "title": "Kullanılan no-code ajan araçları",
+      "title_tr": "Kullanılan no-code ajan araçları",
+      "title_en": "No-code agent tools used",
+      "source": "stackoverflow_2026",
+      "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+      "total_responses": 1782,
+      "multiple_choice": true,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "Lovable",
+          "label_en": "Lovable",
+          "label_tr": "Lovable",
+          "translation_status": "original_label",
+          "count": 850,
+          "percentage": 47.7
+        },
+        {
+          "label": "Replit",
+          "label_en": "Replit",
+          "label_tr": "Replit",
+          "translation_status": "original_label",
+          "count": 629,
+          "percentage": 35.3
+        },
+        {
+          "label": "v0",
+          "label_en": "v0",
+          "label_tr": "v0",
+          "translation_status": "original_label",
+          "count": 611,
+          "percentage": 34.29
+        },
+        {
+          "label": "Bolt.new",
+          "label_en": "Bolt.new",
+          "label_tr": "Bolt.new",
+          "translation_status": "original_label",
+          "count": 381,
+          "percentage": 21.38
+        },
+        {
+          "label": "Base44",
+          "label_en": "Base44",
+          "label_tr": "Base44",
+          "translation_status": "original_label",
+          "count": 250,
+          "percentage": 14.03
+        },
+        {
+          "label": "Langflow",
+          "label_en": "Langflow",
+          "label_tr": "Langflow",
+          "translation_status": "original_label",
+          "count": 174,
+          "percentage": 9.76
+        },
+        {
+          "label": "Stack AI",
+          "label_en": "Stack AI",
+          "label_tr": "Stack AI",
+          "translation_status": "original_label",
+          "count": 159,
+          "percentage": 8.92
+        },
+        {
+          "label": "Flowise",
+          "label_en": "Flowise",
+          "label_tr": "Flowise",
+          "translation_status": "original_label",
+          "count": 92,
+          "percentage": 5.16
+        },
+        {
+          "label": "Voiceflow",
+          "label_en": "Voiceflow",
+          "label_tr": "Voiceflow",
+          "translation_status": "original_label",
+          "count": 92,
+          "percentage": 5.16
+        },
+        {
+          "label": "Create",
+          "label_en": "Create",
+          "label_tr": "Create",
+          "translation_status": "original_label",
+          "count": 91,
+          "percentage": 5.11
+        },
+        {
+          "label": "Glue",
+          "label_en": "Glue",
+          "label_tr": "Glue",
+          "translation_status": "original_label",
+          "count": 85,
+          "percentage": 4.77
+        },
+        {
+          "label": "Rivet",
+          "label_en": "Rivet",
+          "label_tr": "Rivet",
+          "translation_status": "original_label",
+          "count": 78,
+          "percentage": 4.38
+        },
+        {
+          "label": "Botpress",
+          "label_en": "Botpress",
+          "label_tr": "Botpress",
+          "translation_status": "original_label",
+          "count": 77,
+          "percentage": 4.32
+        },
+        {
+          "label": "Relevance AI",
+          "label_en": "Relevance AI",
+          "label_tr": "Relevance AI",
+          "translation_status": "original_label",
+          "count": 72,
+          "percentage": 4.04
+        },
+        {
+          "label": "Sparkles",
+          "label_en": "Sparkles",
+          "label_tr": "Sparkles",
+          "translation_status": "original_label",
+          "count": 68,
+          "percentage": 3.82
+        },
+        {
+          "label": "Wordware",
+          "label_en": "Wordware",
+          "label_tr": "Wordware",
+          "translation_status": "original_label",
+          "count": 67,
+          "percentage": 3.76
+        },
+        {
+          "label": "Marblism",
+          "label_en": "Marblism",
+          "label_tr": "Marblism",
+          "translation_status": "original_label",
+          "count": 65,
+          "percentage": 3.65
+        },
+        {
+          "label": "Pickaxe",
+          "label_en": "Pickaxe",
+          "label_tr": "Pickaxe",
+          "translation_status": "original_label",
+          "count": 61,
+          "percentage": 3.42
+        }
+      ]
+    },
+    "stackoverflow_LanguagesUsedAI": {
+      "title": "AI ile kullanılan programlama dilleri",
+      "title_tr": "AI ile kullanılan programlama dilleri",
+      "title_en": "Languages used with AI",
+      "source": "stackoverflow_2026",
+      "question": "Which programming, scripting, and markup languages have you done extensive development work in over the past year, which do you want to work with over the next year, and which have you used AI tools or AI agents to work with? Select all that apply in each row.",
+      "total_responses": 9897,
+      "multiple_choice": true,
+      "unit": "respondents",
+      "population": "Valid answers to this question; not all 30,903 survey records",
+      "results": [
+        {
+          "label": "Python",
+          "label_en": "Python",
+          "label_tr": "Python",
+          "translation_status": "original_label",
+          "count": 5493,
+          "percentage": 55.5
+        },
+        {
+          "label": "JavaScript",
+          "label_en": "JavaScript",
+          "label_tr": "JavaScript",
+          "translation_status": "original_label",
+          "count": 5419,
+          "percentage": 54.75
+        },
+        {
+          "label": "HTML/CSS",
+          "label_en": "HTML/CSS",
+          "label_tr": "HTML/CSS",
+          "translation_status": "original_label",
+          "count": 4691,
+          "percentage": 47.4
+        },
+        {
+          "label": "TypeScript",
+          "label_en": "TypeScript",
+          "label_tr": "TypeScript",
+          "translation_status": "original_label",
+          "count": 4291,
+          "percentage": 43.36
+        },
+        {
+          "label": "SQL",
+          "label_en": "SQL",
+          "label_tr": "SQL",
+          "translation_status": "original_label",
+          "count": 4207,
+          "percentage": 42.51
+        },
+        {
+          "label": "Bash/Shell (all shells)",
+          "label_en": "Bash/Shell (all shells)",
+          "label_tr": "Bash/Shell (all shells)",
+          "translation_status": "original_label",
+          "count": 4038,
+          "percentage": 40.8
+        },
+        {
+          "label": "C#",
+          "label_en": "C#",
+          "label_tr": "C#",
+          "translation_status": "original_label",
+          "count": 2274,
+          "percentage": 22.98
+        },
+        {
+          "label": "PowerShell",
+          "label_en": "PowerShell",
+          "label_tr": "PowerShell",
+          "translation_status": "original_label",
+          "count": 2057,
+          "percentage": 20.78
+        },
+        {
+          "label": "Java",
+          "label_en": "Java",
+          "label_tr": "Java",
+          "translation_status": "original_label",
+          "count": 2052,
+          "percentage": 20.73
+        },
+        {
+          "label": "Rust",
+          "label_en": "Rust",
+          "label_tr": "Rust",
+          "translation_status": "original_label",
+          "count": 1599,
+          "percentage": 16.16
+        },
+        {
+          "label": "C++",
+          "label_en": "C++",
+          "label_tr": "C++",
+          "translation_status": "original_label",
+          "count": 1595,
+          "percentage": 16.12
+        },
+        {
+          "label": "Go",
+          "label_en": "Go",
+          "label_tr": "Go",
+          "translation_status": "original_label",
+          "count": 1522,
+          "percentage": 15.38
+        },
+        {
+          "label": "PHP",
+          "label_en": "PHP",
+          "label_tr": "PHP",
+          "translation_status": "original_label",
+          "count": 1302,
+          "percentage": 13.16
+        },
+        {
+          "label": "C",
+          "label_en": "C",
+          "label_tr": "C",
+          "translation_status": "original_label",
+          "count": 1120,
+          "percentage": 11.32
+        },
+        {
+          "label": "Kotlin",
+          "label_en": "Kotlin",
+          "label_tr": "Kotlin",
+          "translation_status": "original_label",
+          "count": 976,
+          "percentage": 9.86
+        },
+        {
+          "label": "Swift",
+          "label_en": "Swift",
+          "label_tr": "Swift",
+          "translation_status": "original_label",
+          "count": 595,
+          "percentage": 6.01
+        },
+        {
+          "label": "Lua",
+          "label_en": "Lua",
+          "label_tr": "Lua",
+          "translation_status": "original_label",
+          "count": 529,
+          "percentage": 5.35
+        },
+        {
+          "label": "Ruby",
+          "label_en": "Ruby",
+          "label_tr": "Ruby",
+          "translation_status": "original_label",
+          "count": 509,
+          "percentage": 5.14
+        },
+        {
+          "label": "Dart",
+          "label_en": "Dart",
+          "label_tr": "Dart",
+          "translation_status": "original_label",
+          "count": 460,
+          "percentage": 4.65
+        },
+        {
+          "label": "Other, please specify",
+          "label_en": "Other, please specify",
+          "label_tr": "Other, please specify",
+          "translation_status": "original_label",
+          "count": 422,
+          "percentage": 4.26
+        },
+        {
+          "label": "Assembly",
+          "label_en": "Assembly",
+          "label_tr": "Assembly",
+          "translation_status": "original_label",
+          "count": 322,
+          "percentage": 3.25
+        },
+        {
+          "label": "Nix",
+          "label_en": "Nix",
+          "label_tr": "Nix",
+          "translation_status": "original_label",
+          "count": 318,
+          "percentage": 3.21
+        },
+        {
+          "label": "R",
+          "label_en": "R",
+          "label_tr": "R",
+          "translation_status": "original_label",
+          "count": 295,
+          "percentage": 2.98
+        },
+        {
+          "label": "Elixir",
+          "label_en": "Elixir",
+          "label_tr": "Elixir",
+          "translation_status": "original_label",
+          "count": 256,
+          "percentage": 2.59
+        },
+        {
+          "label": "Groovy",
+          "label_en": "Groovy",
+          "label_tr": "Groovy",
+          "translation_status": "original_label",
+          "count": 256,
+          "percentage": 2.59
+        },
+        {
+          "label": "Visual Basic (.Net)",
+          "label_en": "Visual Basic (.Net)",
+          "label_tr": "Visual Basic (.Net)",
+          "translation_status": "original_label",
+          "count": 255,
+          "percentage": 2.58
+        },
+        {
+          "label": "VBA",
+          "label_en": "VBA",
+          "label_tr": "VBA",
+          "translation_status": "original_label",
+          "count": 242,
+          "percentage": 2.45
+        },
+        {
+          "label": "Perl",
+          "label_en": "Perl",
+          "label_tr": "Perl",
+          "translation_status": "original_label",
+          "count": 226,
+          "percentage": 2.28
+        },
+        {
+          "label": "GDScript",
+          "label_en": "GDScript",
+          "label_tr": "GDScript",
+          "translation_status": "original_label",
+          "count": 216,
+          "percentage": 2.18
+        },
+        {
+          "label": "Objective-C",
+          "label_en": "Objective-C",
+          "label_tr": "Objective-C",
+          "translation_status": "original_label",
+          "count": 212,
+          "percentage": 2.14
+        },
+        {
+          "label": "MATLAB",
+          "label_en": "MATLAB",
+          "label_tr": "MATLAB",
+          "translation_status": "original_label",
+          "count": 200,
+          "percentage": 2.02
+        },
+        {
+          "label": "Scala",
+          "label_en": "Scala",
+          "label_tr": "Scala",
+          "translation_status": "original_label",
+          "count": 199,
+          "percentage": 2.01
+        },
+        {
+          "label": "Zig",
+          "label_en": "Zig",
+          "label_tr": "Zig",
+          "translation_status": "original_label",
+          "count": 199,
+          "percentage": 2.01
+        },
+        {
+          "label": "MicroPython",
+          "label_en": "MicroPython",
+          "label_tr": "MicroPython",
+          "translation_status": "original_label",
+          "count": 172,
+          "percentage": 1.74
+        },
+        {
+          "label": "Delphi",
+          "label_en": "Delphi",
+          "label_tr": "Delphi",
+          "translation_status": "original_label",
+          "count": 151,
+          "percentage": 1.53
+        },
+        {
+          "label": "Ada",
+          "label_en": "Ada",
+          "label_tr": "Ada",
+          "translation_status": "original_label",
+          "count": 134,
+          "percentage": 1.35
+        },
+        {
+          "label": "Lisp",
+          "label_en": "Lisp",
+          "label_tr": "Lisp",
+          "translation_status": "original_label",
+          "count": 133,
+          "percentage": 1.34
+        },
+        {
+          "label": "Clojure",
+          "label_en": "Clojure",
+          "label_tr": "Clojure",
+          "translation_status": "original_label",
+          "count": 132,
+          "percentage": 1.33
+        },
+        {
+          "label": "Erlang",
+          "label_en": "Erlang",
+          "label_tr": "Erlang",
+          "translation_status": "original_label",
+          "count": 127,
+          "percentage": 1.28
+        },
+        {
+          "label": "Haskell",
+          "label_en": "Haskell",
+          "label_tr": "Haskell",
+          "translation_status": "original_label",
+          "count": 127,
+          "percentage": 1.28
+        },
+        {
+          "label": "F#",
+          "label_en": "F#",
+          "label_tr": "F#",
+          "translation_status": "original_label",
+          "count": 117,
+          "percentage": 1.18
+        },
+        {
+          "label": "Fortran",
+          "label_en": "Fortran",
+          "label_tr": "Fortran",
+          "translation_status": "original_label",
+          "count": 113,
+          "percentage": 1.14
+        },
+        {
+          "label": "Julia",
+          "label_en": "Julia",
+          "label_tr": "Julia",
+          "translation_status": "original_label",
+          "count": 111,
+          "percentage": 1.12
+        },
+        {
+          "label": "COBOL",
+          "label_en": "COBOL",
+          "label_tr": "COBOL",
+          "translation_status": "original_label",
+          "count": 104,
+          "percentage": 1.05
+        },
+        {
+          "label": "Solidity",
+          "label_en": "Solidity",
+          "label_tr": "Solidity",
+          "translation_status": "original_label",
+          "count": 101,
+          "percentage": 1.02
+        },
+        {
+          "label": "OCaml",
+          "label_en": "OCaml",
+          "label_tr": "OCaml",
+          "translation_status": "original_label",
+          "count": 96,
+          "percentage": 0.97
+        },
+        {
+          "label": "Prolog",
+          "label_en": "Prolog",
+          "label_tr": "Prolog",
+          "translation_status": "original_label",
+          "count": 90,
+          "percentage": 0.91
+        },
+        {
+          "label": "Gleam",
+          "label_en": "Gleam",
+          "label_tr": "Gleam",
+          "translation_status": "original_label",
+          "count": 86,
+          "percentage": 0.87
+        },
+        {
+          "label": "Mojo",
+          "label_en": "Mojo",
+          "label_tr": "Mojo",
+          "translation_status": "original_label",
+          "count": 68,
+          "percentage": 0.69
+        }
+      ]
+    },
+    "catalog_categories": {
+      "title": "200 araç: kategori dağılımı",
+      "title_tr": "200 araç: kategori dağılımı",
+      "title_en": "200 tools: categories",
+      "source": "project_catalog",
+      "question": null,
+      "total_responses": 200,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "Curated 200 records, not popularity",
+      "results": [
+        {
+          "label": "coding",
+          "label_en": "Coding",
+          "label_tr": "Yazılım ve programlama",
+          "translation_status": "translated",
+          "count": 25,
+          "percentage": 12.5
+        },
+        {
+          "label": "education",
+          "label_en": "Education",
+          "label_tr": "Eğitim ve öğrenme",
+          "translation_status": "translated",
+          "count": 20,
+          "percentage": 10.0
+        },
+        {
+          "label": "image",
+          "label_en": "Image generation",
+          "label_tr": "Görsel oluşturma ve düzenleme",
+          "translation_status": "translated",
+          "count": 20,
+          "percentage": 10.0
+        },
+        {
+          "label": "audio",
+          "label_en": "Audio",
+          "label_tr": "Ses, müzik ve seslendirme",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 7.5
+        },
+        {
+          "label": "automation",
+          "label_en": "Automation and AI agents",
+          "label_tr": "Otomasyon ve yapay zekâ ajanları",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 7.5
+        },
+        {
+          "label": "business",
+          "label_en": "Business",
+          "label_tr": "İş dünyası ve pazarlama",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 7.5
+        },
+        {
+          "label": "chat",
+          "label_en": "Chat assistants",
+          "label_tr": "Sohbet ve genel amaçlı yapay zekâ",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 7.5
+        },
+        {
+          "label": "research",
+          "label_en": "Research",
+          "label_tr": "Araştırma ve bilgi edinme",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 7.5
+        },
+        {
+          "label": "video",
+          "label_en": "Video",
+          "label_tr": "Video oluşturma ve düzenleme",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 7.5
+        },
+        {
+          "label": "writing",
+          "label_en": "Writing",
+          "label_tr": "Metin ve içerik üretimi",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 7.5
+        },
+        {
+          "label": "data",
+          "label_en": "Data analysis",
+          "label_tr": "Veri analizi",
+          "translation_status": "translated",
+          "count": 10,
+          "percentage": 5.0
+        },
+        {
+          "label": "design",
+          "label_en": "Design",
+          "label_tr": "Tasarım",
+          "translation_status": "translated",
+          "count": 10,
+          "percentage": 5.0
+        },
+        {
+          "label": "presentation",
+          "label_en": "Presentation",
+          "label_tr": "Sunum ve doküman hazırlama",
+          "translation_status": "translated",
+          "count": 10,
+          "percentage": 5.0
+        }
+      ]
+    },
+    "catalog_detail_levels": {
+      "title": "Katalog ayrıntı düzeyi",
+      "title_tr": "Katalog ayrıntı düzeyi",
+      "title_en": "Catalogue detail levels",
+      "source": "project_catalog",
+      "question": null,
+      "total_responses": 200,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "Curated 200 records",
+      "results": [
+        {
+          "label": "basic",
+          "label_en": "Supporting",
+          "label_tr": "Destekleyici",
+          "translation_status": "translated",
+          "count": 159,
+          "percentage": 79.5
+        },
+        {
+          "label": "detailed",
+          "label_en": "Detailed",
+          "label_tr": "Ayrıntılı",
+          "translation_status": "translated",
+          "count": 41,
+          "percentage": 20.5
+        }
+      ]
+    },
+    "catalog_support_categories": {
+      "title": "159 destekleyici araç: kategoriler",
+      "title_tr": "159 destekleyici araç: kategoriler",
+      "title_en": "159 supporting tools: categories",
+      "source": "project_catalog",
+      "question": null,
+      "total_responses": 159,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "159 supporting records only",
+      "results": [
+        {
+          "label": "education",
+          "label_en": "Education",
+          "label_tr": "Eğitim ve öğrenme",
+          "translation_status": "translated",
+          "count": 20,
+          "percentage": 12.58
+        },
+        {
+          "label": "image",
+          "label_en": "Image generation",
+          "label_tr": "Görsel oluşturma ve düzenleme",
+          "translation_status": "translated",
+          "count": 18,
+          "percentage": 11.32
+        },
+        {
+          "label": "audio",
+          "label_en": "Audio",
+          "label_tr": "Ses, müzik ve seslendirme",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 9.43
+        },
+        {
+          "label": "business",
+          "label_en": "Business",
+          "label_tr": "İş dünyası ve pazarlama",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 9.43
+        },
+        {
+          "label": "video",
+          "label_en": "Video",
+          "label_tr": "Video oluşturma ve düzenleme",
+          "translation_status": "translated",
+          "count": 15,
+          "percentage": 9.43
+        },
+        {
+          "label": "research",
+          "label_en": "Research",
+          "label_tr": "Araştırma ve bilgi edinme",
+          "translation_status": "translated",
+          "count": 14,
+          "percentage": 8.81
+        },
+        {
+          "label": "writing",
+          "label_en": "Writing",
+          "label_tr": "Metin ve içerik üretimi",
+          "translation_status": "translated",
+          "count": 14,
+          "percentage": 8.81
+        },
+        {
+          "label": "chat",
+          "label_en": "Chat assistants",
+          "label_tr": "Sohbet ve genel amaçlı yapay zekâ",
+          "translation_status": "translated",
+          "count": 12,
+          "percentage": 7.55
+        },
+        {
+          "label": "data",
+          "label_en": "Data analysis",
+          "label_tr": "Veri analizi",
+          "translation_status": "translated",
+          "count": 10,
+          "percentage": 6.29
+        },
+        {
+          "label": "design",
+          "label_en": "Design",
+          "label_tr": "Tasarım",
+          "translation_status": "translated",
+          "count": 10,
+          "percentage": 6.29
+        },
+        {
+          "label": "presentation",
+          "label_en": "Presentation",
+          "label_tr": "Sunum ve doküman hazırlama",
+          "translation_status": "translated",
+          "count": 10,
+          "percentage": 6.29
+        },
+        {
+          "label": "automation",
+          "label_en": "Automation and AI agents",
+          "label_tr": "Otomasyon ve yapay zekâ ajanları",
+          "translation_status": "translated",
+          "count": 4,
+          "percentage": 2.52
+        },
+        {
+          "label": "coding",
+          "label_en": "Coding",
+          "label_tr": "Yazılım ve programlama",
+          "translation_status": "translated",
+          "count": 2,
+          "percentage": 1.26
+        }
+      ]
+    },
+    "catalog_support_data_coverage": {
+      "title": "Destekleyici araçların veri eşleşmesi",
+      "title_tr": "Destekleyici araçların veri eşleşmesi",
+      "title_en": "Supporting tool source matching",
+      "source": "project_catalog",
+      "question": null,
+      "total_responses": 159,
+      "multiple_choice": false,
+      "unit": "catalog_records",
+      "population": "159 supporting records; data matching, not usage",
+      "results": [
+        {
+          "label": "matched",
+          "label_en": "matched",
+          "label_tr": "matched",
+          "translation_status": "original_label",
+          "count": 99,
+          "percentage": 62.26
+        },
+        {
+          "label": "not_found",
+          "label_en": "not_found",
+          "label_tr": "not_found",
+          "translation_status": "original_label",
+          "count": 59,
+          "percentage": 37.11
+        },
+        {
+          "label": "manual_review",
+          "label_en": "manual_review",
+          "label_tr": "manual_review",
+          "translation_status": "original_label",
+          "count": 1,
+          "percentage": 0.63
+        }
+      ]
+    }
+  },
+  "tool_statistics": {
+    "AI-001": {
+      "name": "Activepieces",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AIAutomateHaveWorkedWith",
+          "survey_label": "Activepieces",
+          "scope": "individual",
+          "total_responses": 3261,
+          "multiple_choice": true,
+          "count": 82,
+          "percentage": 2.51,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following workflow automation tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-007": {
+      "name": "Aider",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Aider",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 256,
+          "percentage": 2.18,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-012": {
+      "name": "Amazon Q Developer",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Amazon Q Developer",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 476,
+          "percentage": 4.05,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-015": {
+      "name": "Augment Code",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Augment Code",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 145,
+          "percentage": 1.24,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-018": {
+      "name": "Base44",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Base44",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 250,
+          "percentage": 14.03,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-021": {
+      "name": "Blackbox AI",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "BLACKBOX AI",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 202,
+          "percentage": 1.72,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-022": {
+      "name": "Bolt.new",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Bolt.new",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 381,
+          "percentage": 21.38,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-024": {
+      "name": "Botpress",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Botpress",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 77,
+          "percentage": 4.32,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-029": {
+      "name": "ChatGPT",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Chatgpt",
+          "scope": "individual",
+          "group_members": [
+            "ChatGPT"
+          ],
+          "total_responses": 573,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 73,
+              "percentage": 12.74,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 14,
+              "percentage": 2.44,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 41,
+              "percentage": 7.16,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 14,
+              "percentage": 2.44,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 124,
+              "percentage": 21.64,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 133,
+              "percentage": 23.21,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 70,
+              "percentage": 12.22,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 27,
+              "percentage": 4.71,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 77,
+              "percentage": 13.44,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Chatgpt"
+        }
+      ]
+    },
+    "AI-032": {
+      "name": "Claude",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Claude",
+          "scope": "individual",
+          "group_members": [
+            "Claude"
+          ],
+          "total_responses": 130,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 23,
+              "percentage": 17.69,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 0,
+              "percentage": 0.0,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 11,
+              "percentage": 8.46,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 5,
+              "percentage": 3.85,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 24,
+              "percentage": 18.46,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 15,
+              "percentage": 11.54,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 17,
+              "percentage": 13.08,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 1,
+              "percentage": 0.77,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 34,
+              "percentage": 26.15,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Claude"
+        }
+      ]
+    },
+    "AI-033": {
+      "name": "Claude Code",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Claude Code",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 8030,
+          "percentage": 68.4,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-034": {
+      "name": "Cline",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Cline",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 551,
+          "percentage": 4.69,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-037": {
+      "name": "Codex",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "OpenAI Codex",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 3620,
+          "percentage": 30.84,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator.",
+          "mapping_note": "Historical survey label mapped to catalogue name; not proof of unchanged product scope."
+        }
+      ]
+    },
+    "AI-040": {
+      "name": "Continue",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Continue",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 466,
+          "percentage": 3.97,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-044": {
+      "name": "Cursor",
+      "statistics_type": "individual_and_group",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Cursor/GitHub copilot (coding assistants)",
+          "scope": "group",
+          "group_members": [
+            "Cursor",
+            "GitHub Copilot"
+          ],
+          "total_responses": 107,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 72,
+              "percentage": 67.29,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 3,
+              "percentage": 2.8,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 8,
+              "percentage": 7.48,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 1,
+              "percentage": 0.93,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 8,
+              "percentage": 7.48,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 6,
+              "percentage": 5.61,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 5,
+              "percentage": 4.67,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 1,
+              "percentage": 0.93,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 3,
+              "percentage": 2.8,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Cursor/GitHub copilot (coding assistants)"
+        },
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Cursor",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 3127,
+          "percentage": 26.64,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-045": {
+      "name": "DALL-E",
+      "statistics_type": "group",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Midjourney/DALL-E(image generation)",
+          "scope": "group",
+          "group_members": [
+            "Midjourney",
+            "DALL-E"
+          ],
+          "total_responses": 61,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 6,
+              "percentage": 9.84,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 2,
+              "percentage": 3.28,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 1,
+              "percentage": 1.64,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 34,
+              "percentage": 55.74,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 4,
+              "percentage": 6.56,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 4,
+              "percentage": 6.56,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 2,
+              "percentage": 3.28,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 1,
+              "percentage": 1.64,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 7,
+              "percentage": 11.48,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Midjourney/DALL-E(image generation)"
+        }
+      ]
+    },
+    "AI-053": {
+      "name": "Devin",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Devin",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 360,
+          "percentage": 3.07,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-064": {
+      "name": "Flowise",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Flowise",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 92,
+          "percentage": 5.16,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-071": {
+      "name": "Gemini",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Google Gemini",
+          "scope": "individual",
+          "group_members": [
+            "Gemini"
+          ],
+          "total_responses": 187,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 12,
+              "percentage": 6.42,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 1,
+              "percentage": 0.53,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 14,
+              "percentage": 7.49,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 6,
+              "percentage": 3.21,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 52,
+              "percentage": 27.81,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 40,
+              "percentage": 21.39,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 14,
+              "percentage": 7.49,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 18,
+              "percentage": 9.63,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 30,
+              "percentage": 16.04,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Google Gemini"
+        }
+      ]
+    },
+    "AI-072": {
+      "name": "Gemini Code Assist",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Gemini Code Assist",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 1789,
+          "percentage": 15.24,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-074": {
+      "name": "GitHub Copilot",
+      "statistics_type": "individual_and_group",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Cursor/GitHub copilot (coding assistants)",
+          "scope": "group",
+          "group_members": [
+            "Cursor",
+            "GitHub Copilot"
+          ],
+          "total_responses": 107,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 72,
+              "percentage": 67.29,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 3,
+              "percentage": 2.8,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 8,
+              "percentage": 7.48,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 1,
+              "percentage": 0.93,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 8,
+              "percentage": 7.48,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 6,
+              "percentage": 5.61,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 5,
+              "percentage": 4.67,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 1,
+              "percentage": 0.93,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 3,
+              "percentage": 2.8,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Cursor/GitHub copilot (coding assistants)"
+        },
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "GitHub Copilot",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 7196,
+          "percentage": 61.3,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-076": {
+      "name": "Grammarly",
+      "statistics_type": "group",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Notion AI/Grammerly( writing and Productivity)",
+          "scope": "group",
+          "group_members": [
+            "Notion AI",
+            "Grammarly"
+          ],
+          "total_responses": 110,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 5,
+              "percentage": 4.55,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 2,
+              "percentage": 1.82,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 3,
+              "percentage": 2.73,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 1,
+              "percentage": 0.91,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 9,
+              "percentage": 8.18,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 12,
+              "percentage": 10.91,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 13,
+              "percentage": 11.82,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 5,
+              "percentage": 4.55,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 60,
+              "percentage": 54.55,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Notion AI/Grammerly( writing and Productivity)"
+        }
+      ]
+    },
+    "AI-078": {
+      "name": "Gumloop",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AIAutomateHaveWorkedWith",
+          "survey_label": "Gumloop",
+          "scope": "individual",
+          "total_responses": 3261,
+          "multiple_choice": true,
+          "count": 93,
+          "percentage": 2.85,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following workflow automation tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-091": {
+      "name": "JetBrains AI Assistant",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "JetBrains AI",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 1569,
+          "percentage": 13.37,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator.",
+          "mapping_note": "Historical survey label mapped to catalogue name; not proof of unchanged product scope."
+        }
+      ]
+    },
+    "AI-102": {
+      "name": "Langflow",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Langflow",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 174,
+          "percentage": 9.76,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-110": {
+      "name": "Lovable",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Lovable",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 850,
+          "percentage": 47.7,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-115": {
+      "name": "Make",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AIAutomateHaveWorkedWith",
+          "survey_label": "Make",
+          "scope": "individual",
+          "total_responses": 3261,
+          "multiple_choice": true,
+          "count": 1625,
+          "percentage": 49.83,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following workflow automation tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-122": {
+      "name": "Midjourney",
+      "statistics_type": "group",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Midjourney/DALL-E(image generation)",
+          "scope": "group",
+          "group_members": [
+            "Midjourney",
+            "DALL-E"
+          ],
+          "total_responses": 61,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 6,
+              "percentage": 9.84,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 2,
+              "percentage": 3.28,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 1,
+              "percentage": 1.64,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 34,
+              "percentage": 55.74,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 4,
+              "percentage": 6.56,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 4,
+              "percentage": 6.56,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 2,
+              "percentage": 3.28,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 1,
+              "percentage": 1.64,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 7,
+              "percentage": 11.48,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Midjourney/DALL-E(image generation)"
+        }
+      ]
+    },
+    "AI-125": {
+      "name": "n8n",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AIAutomateHaveWorkedWith",
+          "survey_label": "n8n",
+          "scope": "individual",
+          "total_responses": 3261,
+          "multiple_choice": true,
+          "count": 1364,
+          "percentage": 41.83,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following workflow automation tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-129": {
+      "name": "Notion AI",
+      "statistics_type": "group",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Notion AI/Grammerly( writing and Productivity)",
+          "scope": "group",
+          "group_members": [
+            "Notion AI",
+            "Grammarly"
+          ],
+          "total_responses": 110,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 5,
+              "percentage": 4.55,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 2,
+              "percentage": 1.82,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 3,
+              "percentage": 2.73,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 1,
+              "percentage": 0.91,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 9,
+              "percentage": 8.18,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 12,
+              "percentage": 10.91,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 13,
+              "percentage": 11.82,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 5,
+              "percentage": 4.55,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 60,
+              "percentage": 54.55,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Notion AI/Grammerly( writing and Productivity)"
+        }
+      ]
+    },
+    "AI-135": {
+      "name": "Perplexity",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Mendeley Data",
+          "metric": "general_ai_usage_purpose",
+          "survey_label": "Perplexity",
+          "scope": "individual",
+          "group_members": [
+            "Perplexity"
+          ],
+          "total_responses": 227,
+          "multiple_choice": false,
+          "results": [
+            {
+              "label": "Coding and debugging",
+              "count": 8,
+              "percentage": 3.52,
+              "label_en": "Coding and debugging",
+              "label_tr": "Kodlama ve hata ayıklama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Customer support or buisness automation",
+              "count": 2,
+              "percentage": 0.88,
+              "label_en": "Customer support or buisness automation",
+              "label_tr": "Müşteri desteği veya iş otomasyonu",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Data Analysis",
+              "count": 24,
+              "percentage": 10.57,
+              "label_en": "Data Analysis",
+              "label_tr": "Veri analizi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Image or video creation",
+              "count": 2,
+              "percentage": 0.88,
+              "label_en": "Image or video creation",
+              "label_tr": "Görsel veya video üretimi",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Research and Answering questions",
+              "count": 126,
+              "percentage": 55.51,
+              "label_en": "Research and Answering questions",
+              "label_tr": "Araştırma ve soru yanıtlama",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Studying and homework help",
+              "count": 37,
+              "percentage": 16.3,
+              "label_en": "Studying and homework help",
+              "label_tr": "Ders çalışma ve ödev desteği",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Summarising documents or meetings",
+              "count": 18,
+              "percentage": 7.93,
+              "label_en": "Summarising documents or meetings",
+              "label_tr": "Belge veya toplantı özetleme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Translation and language learning",
+              "count": 2,
+              "percentage": 0.88,
+              "label_en": "Translation and language learning",
+              "label_tr": "Çeviri ve dil öğrenme",
+              "translation_status": "translated"
+            },
+            {
+              "label": "Writing and editing content",
+              "count": 8,
+              "percentage": 3.52,
+              "label_en": "Writing and editing content",
+              "label_tr": "İçerik yazma ve düzenleme",
+              "translation_status": "translated"
+            }
+          ],
+          "source_id": "mendeley",
+          "metric_title_tr": "Bu araç/araç grubunu en sık kullandığını belirtenlerin genel AI kullanım amaçları",
+          "metric_title_en": "General AI use purposes among respondents selecting this tool or tool group as most used",
+          "interpretation_tr": "Doğrudan araç içi kullanım ölçümü değildir. Grup sonuçları üyelerine ayrı ayrı atanamaz.",
+          "interpretation_en": "Not a direct measure of use within this tool. Group results cannot be attributed separately to members.",
+          "group_id": "mendeley:Perplexity"
+        }
+      ]
+    },
+    "AI-151": {
+      "name": "Qodo",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Codium (Qodo)",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 206,
+          "percentage": 1.75,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator.",
+          "mapping_note": "Historical survey label mapped to catalogue name; not proof of unchanged product scope."
+        }
+      ]
+    },
+    "AI-157": {
+      "name": "Relevance AI",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Relevance AI",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 72,
+          "percentage": 4.04,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-159": {
+      "name": "Replit",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Replit Agent",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 285,
+          "percentage": 2.43,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator.",
+          "mapping_note": "Replit Agent and Replit are separate labels/questions; never sum."
+        },
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Replit",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 629,
+          "percentage": 35.3,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator.",
+          "mapping_note": "Replit Agent and Replit are separate labels/questions; never sum."
+        }
+      ]
+    },
+    "AI-175": {
+      "name": "Sourcegraph Cody",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Sourcegraph Cody",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 114,
+          "percentage": 0.97,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-185": {
+      "name": "Tabnine",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Tabnine",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 257,
+          "percentage": 2.19,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-188": {
+      "name": "Trae",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Trae",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 154,
+          "percentage": 1.31,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-191": {
+      "name": "v0",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "v0",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 611,
+          "percentage": 34.29,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-193": {
+      "name": "Voiceflow",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AINoCodeHaveWorkedWith",
+          "survey_label": "Voiceflow",
+          "scope": "individual",
+          "total_responses": 1782,
+          "multiple_choice": true,
+          "count": 92,
+          "percentage": 5.16,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following no-code agent builder tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-194": {
+      "name": "Windsurf",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AICodeAgentHaveWorkedWith",
+          "survey_label": "Windsurf",
+          "scope": "individual",
+          "total_responses": 11739,
+          "multiple_choice": true,
+          "count": 796,
+          "percentage": 6.78,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following coding agents or assistants in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    },
+    "AI-200": {
+      "name": "Zapier",
+      "statistics_type": "individual",
+      "surveys": [
+        {
+          "source": "Stack Overflow 2026",
+          "metric": "tool_usage",
+          "question_id": "AIAutomateHaveWorkedWith",
+          "survey_label": "Zapier",
+          "scope": "individual",
+          "total_responses": 3261,
+          "multiple_choice": true,
+          "count": 771,
+          "percentage": 23.64,
+          "source_id": "stackoverflow_2026",
+          "question": "Have you used any of the following workflow automation tools in the past year? Do you want to use any of the following in the next 6 months?",
+          "metric_title_tr": "Geçen yıl bu araç etiketini seçen geçerli soru yanıtlayıcıları",
+          "metric_title_en": "Valid question respondents selecting this tool label in the past year",
+          "interpretation_tr": "Çoklu seçim; tüm örneklem veya pazar payı değildir. Soru bazında payda kullanılır.",
+          "interpretation_en": "Multiple choice; not market share or the entire sample. Question-specific denominator."
+        }
+      ]
+    }
+  }
+}
