@@ -1,77 +1,84 @@
-# Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi
+# Kullanım Atlası — Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi
 
-Marmara Üniversitesi Yazılım Mühendisliği Temelleri dersi için, yapay zekâ araçları arasında seçim yapmayı kolaylaştıran bir web uygulaması geliştiriyoruz. Kullanıcının iki soruya yanıt bulmasını istiyoruz. Bir araç yapmak istediğim işe uygun mu? Ücretsiz planı bu iş için yeterli mi?
+Marmara Üniversitesi — Yazılım Mühendisliği Temelleri dersi kapsamında geliştirilen; hazır anket ve kullanım veri seti analizine dayalı, kullanıcıdan hiçbir kişisel veri toplamadan çalışan etkileşimli yapay zekâ araç öneri ve karşılaştırma platformudur.
 
-## Projenin şu anki durumu
+* **GitHub Deposu:** https://github.com/KeremKilicgedik/Proje-Marmara
+* **Hızlı Sunum (Demo):** Depodaki `demo.html` dosyasını indirip çift tıklayarak sunucu veya internet bağlantısı olmadan çalıştırabilirsiniz.
 
-Depoda açıp deneyebileceğiniz sürüm, ilk çalışmamız olan **Kullanım Atlası**. Kısa bir anket doldurduğunuzda yanıtlarınızı Mendeley anketinde sizinle aynı sıklıkta yapay zekâ kullanan kişilerin yanıtlarıyla karşılaştırıyor. Yeni yanıtları kaydetmiyoruz. [Anket prototipinin gereksinimleri](docs/anket-prototipi-gereksinimleri.md)
+---
 
-## Final sürümünde neler planlıyoruz?
+## Problem Tanımı
+Yapay zekâ araçlarının sayısının hızla artmasıyla birlikte kullanıcılar; hangi aracın kendi kullanım amacına uygun olduğunu, ücretsiz planların veya kota/token sınırlarının yeterli olup olmadığını ve ücretli araçlara kıyasla hangi ücretsiz alternatiflerin bulunduğunu tek bir yerden net biçimde görememektedir.
 
-- **Araç kataloğu.** Her araç için logosunu, ne işe yaradığını ve hangi işlerde kullanılabildiğini aynı ekranda göstermek istiyoruz.
-- **Katalogda arama.** Arama kutusu, kataloğa ekleyip bilgilerini doğruladığımız araçlar içinde arama yapacak.
-- **Amaca göre öneri.** Kullanıcı ne yapmak istediğini, ücret tercihini ve varsa kullandığı aracı seçebilecek. Her önerinin yanında aracın bu tercihlerle nasıl eşleştiği yazacak.
-- **Ücretler ve kotalar.** Aracın tamamen ücretsiz mi, belirli bir kota veya token sınırından sonra mı ücretli, yoksa baştan mı ücretli olduğu görülebilecek.
-- **Ücretsiz alternatifler.** Ücretli veya kotası sınırlı bir araç seçildiğinde aynı iş için kullanılabilecek ücretsiz seçenekler ve bunların bilinen eksileri gösterilecek.
-- **Yan yana karşılaştırma.** Kullanıcı 2–4 araç seçip kullanım alanlarını, ücret ve kota koşullarını, artılarını, eksilerini ve ücretsiz alternatiflerini aynı tabloda inceleyebilecek.
-- **Kullanım rehberi.** Araç kartı açıldığında kısa bir tanıtım, adım adım kullanım rehberi ve aracın resmî sitesine bağlantı bulunacak.
-- **Favoriler ve kişisel puanlar.** Kullanıcı arayüzün anlaşılırlığına, çıktının doğruluğu ve kalitesine, hız ve verimliliğe, ücretsiz kullanım ile kota dengesine ayrı ayrı puan verebilecek. Favoriler ve puanlar kendi tarayıcısında (`localStorage`) tutulacak. Sunucuda kişisel veri veya kullanıcı yanıtı saklanmayacak.
-- **Dil, tema ve ekran boyutu.** Arayüzü telefon ve bilgisayar için hazırlıyoruz. Açılışta açık veya koyu tema seçilebilecek. Arayüz Türkçe ve İngilizce kullanılabilecek.
+## Hedef Kullanıcı
+* Hangi yapay zekâ aracını kullanacağı konusunda kararsızlık yaşayanlar,
+* Yapay zekâ araçlarının ne işe yaradığı, nasıl kullanıldığı ve ücret/kota sınırları hakkında hızlı bilgi almak isteyen öğrenciler, yazılım geliştiriciler, içerik üreticileri ve genel kullanıcılar.
 
-Özellikleri nasıl sınayacağımızı gereksinim belgesinde, aralarındaki ilişkileri de UML diyagramlarında gösterdik. [Final gereksinimleri](docs/gereksinim-analizi.md) · [Final tasarımı](docs/final-tasarim.md)
+---
 
-## Ekipte kim ne yapıyor?
+## Kapsam ve Gereksinimler
 
-| Ekip üyesi | Alanı | Üstlendiği işler |
-|---|---|---|
-| Seyfettin Ökmen | Arayüz ve final sunumu | `index.html`, stil dosyası ve tek dosyalık demo üzerinde çalışmakla görevli. Tema, TR/EN, araç ayrıntıları ve puanlama ekranlarını tasarlamak, finalde uygulamayı canlı göstermek ve sunumu hazırlamak onun sorumluluğunda. |
-| Suhayb Alalwohs | Colab analizi ve araç verileri | Verileri Google Colab’da temizlemek ve istatistiksel grafikleri hazırlamakla görevli. Kullanım adımlarını, ücret ve token sınırlarını, ücretsiz alternatifleri iki dilli `data.json` dosyasında toplamak da bu görevin parçası. |
-| Umut Yaş | Arama, öneri ve karşılaştırma | `app.js` tarafında katalog aramasından, amaç, mevcut araç ve ücret tercihini kullanan kurallardan ve karşılaştırma tablosundan sorumlu. Favorilerle kriter puanlarının tarayıcıya kaydedilmesi de bu göreve dahil. |
-| Kerem Kılıçgedik | UML, GitHub, yayın ve rapor | Kullanım senaryosu, sınıf ve aktivite diyagramlarını hazırlıyor. Depoyu ve sürümleri takip etmek, GitHub Pages veya Vercel üzerindeki yayını test etmek ve final raporunu derlemek onun sorumluluğunda. |
+### Kapsam İçi Özellikler
+1. **Doğrulanmış Araç Kataloğu:** Veri setindeki yapay zekâ araçlarını logoları, kullanım amaçları ve özet bilgileriyle listeleme.
+2. **Kapsam İçi Arama ve Filtreleme:** Yalnızca doğrulanmış veri seti içinde arama yapma; kullanım amacı, mevcut kullanılan araç ve ücret/kota durumuna göre filtreleme.
+3. **Maliyet ve Kota Şeffaflığı:** *Tamamen Ücretsiz*, *Belirli Kota/Token Sonrası Ücretli* ve *Ücretli* belirteçleriyle kullanım sınırlarını gösterme.
+4. **Ücretsiz Alternatif Önerisi:** Ücretli veya kota sınırlı araçlar için ücretsiz alternatifleri ve bu alternatiflerin bilinen dezavantajlarını sunma.
+5. **Çoklu Araç Karşılaştırma:** Seçilen 2 ila 4 aracı kullanım alanları, maliyet/kota koşulları, avantaj/dezavantajları ve ücretsiz alternatifleriyle yan yana kıyaslama.
+6. **Kullanım Rehberi ve Yerel Etkileşim:** Araç kartı açıldığında adım adım kullanım rehberi, resmî site bağlantısı ve yalnızca kullanıcının kendi tarayıcısında (`localStorage`) tutulan favori/puanlama sistemi.
 
-## Finalde dosyaları nasıl kullanacağız?
+### Fonksiyonel Olmayan Gereksinimler
+* **Gizlilik:** Uygulama sunucu tarafında hiçbir kişisel veri, IP adresi veya kullanıcı yanıtı toplamaz ve saklamaz; tüm tercihler yalnızca kullanıcının tarayıcısında (`localStorage`) tutulur.
+* **Erişilebilirlik ve Uyumluluk:** Açılışta seçilebilen açık/koyu tema, Türkçe/İngilizce (TR/EN) dil desteği ve mobil/masaüstü uyumlu (responsive) arayüz sunar.
 
-| Dosya | Planlanan içerik |
-|---|---|
-| `index.html` | Açılışta tema seçimi, arama ve filtreler, logolu araç kartları, karşılaştırma tablosu, araç ayrıntıları ve puanlama pencereleri |
-| `style.css` | Açık ve koyu tema, ücret ve kota etiketleri, yıldızla puanlama, telefon ve bilgisayar ekranlarına uygun sayfa düzeni |
-| `data.json` | Türkçe ve İngilizce araç bilgileri, kullanım adımları, ücret ve token sınırları, ücretsiz alternatifler |
-| `app.js` | Arama, amaç ve ücret filtreleri, karşılaştırma, favorileri ve kişisel puanları tarayıcıda saklama |
+### Kapsam Dışı
+* Kullanıcı hesabı oluşturma, giriş yapma (login) veya sunucu tabanlı veritabanı kullanımı.
+* Gerçek zamanlı API üzerinden yapay zekâ modellerini doğrudan site içinde çalıştırma.
+* Doğrulanmamış veya veri seti dışındaki araçlar için canlı web taraması yapma.
 
-## Anket prototipini nasıl açarım?
+### Varsayımlar
+* Kullanıcıların tarayıcılarında JavaScript ve yerel depolama (`localStorage`) özellikleri aktiftir.
+* Araçların ücret ve kota bilgileri, veri setinin güncellendiği tarihteki resmî kaynaklara dayanmaktadır.
 
-En kısa yol `demo.html` dosyasına çift tıklamak. Kaynak dosyalarla çalışmak için VS Code’da proje kökündeki `index.html` dosyasını Live Server ile açabilirsiniz. Python 3 kullanıyorsanız proje klasöründe aşağıdaki komutu çalıştırıp tarayıcıdan `http://127.0.0.1:8000` adresine gidin.
+---
 
+## Literatür Özeti ve Yöntem Gerekçesi
+* **Literatür Özeti:** Mevcut yapay zekâ dizinleri (ör. *There's An AI For That*, *Futurepedia*) araçları genellikle yalnızca statik kategoriler altında listelemekte; ücretsiz/kota sınırlarını ve ücretsiz alternatiflerin dezavantajlarını karşılaştırmalı olarak sunmamaktadır.
+* **Yöntem Gerekçesi:** Ders kuralları gereği yeni kullanıcı verisi toplanamadığından, hazır ve doğrulanmış anket verilerine (Mendeley Data) dayalı **kural tabanlı öneri ve filtreleme** yöntemi seçilmiştir. Bu sayede sonuçlar şeffaf, açıklanabilir ve tamamen gizlilik odaklıdır.
+
+---
+
+## Ekip Üyeleri ve Görev Dağılımı
+
+| Ekip Üyesi | GitHub Kullanıcı Adı | Rol ve Sorumluluk Alanları |
+| :--- | :--- | :--- |
+| **1. Seyfettin Ökmen** | `@seyfettinokmen53-oss` | **Arayüz (UI/UX) ve Final Sunumu:** Açık/koyu tema, TR/EN dil desteği, araç detay/puanlama ekranları, canlı demo ve final sunumu. |
+| **2. Suhayb Alalwohs** | `@aloushsoheb-commits` | **Veri Analizi (Colab) ve Araç Verileri:** Google Colab üzerinde veri temizleme, istatistiksel grafikler, kullanım rehberleri ve ücret/kota/alternatif verilerinin hazırlanması. |
+| **3. Umut Yaş** | `@Umtutu` | **Arama, Öneri ve Karşılaştırma Mantığı:** Katalog araması, amaç/ücret filtre kuralları, karşılaştırma tablosu ve `localStorage` favori/puanlama işlemleri. |
+| **4. Kerem Kılıçgedik** | `@KeremKilicgedik` | **UML, GitHub, Yayın ve Rapor:** Use Case, Class ve Activity diyagramları, depo/Kanban takibi, GitHub Pages yayını ve final LaTeX raporu. |
+
+---
+
+## Proje Dosya Yapısı
+
+| Dosya / Klasör | Açıklama |
+| :--- | :--- |
+| `index.html`, `assets/style.css` | Uygulamanın sayfa yapısı, açık/koyu tema ve mobil uyumlu görünümü. |
+| `src/app.js`, `src/engine.js` | Arama, filtreleme, karşılaştırma, doğrulama ve `localStorage` yönetim mantığı. |
+| `data/reference.js` | Hazır veri setinden üretilen toplu istatistikler ve araç verileri (yeni yanıtlar eklenmez). |
+| `demo.html` | İnternet veya sunucu gerektirmeden çift tıklanarak açılabilen tek dosyalık sürüm. |
+| `scripts/` | Veri hazırlama (`prepare_data.py`) ve tek dosyalık demo üretme (`build_standalone.py`) betikleri. |
+| `tests/` | Hesaplama, filtreleme ve yerel veri temizleme davranışlarını doğrulayan Node.js testleri. |
+| `docs/` | Gereksinim analizi, UML diyagramları, veri/yöntem raporu ve sunum rehberi. |
+| `.github/` | Görev ve değişiklik şablonları. |
+
+---
+
+## Kurulum, Çalıştırma ve Test
+
+### 1. Tek Dosyalık Demo (Sunum İçin)
+Depodaki `demo.html` dosyasını indirip doğrudan tarayıcıda açabilirsiniz.
+
+### 2. Yerel Sunucu ile Geliştirme
+Proje klasöründe aşağıdaki komutu çalıştırıp tarayıcıdan `http://127.0.0.1:8000` adresine gidin:
 ```bash
 python -m http.server 8000 --bind 127.0.0.1
-```
-
-Anket prototipinin testlerini çalıştırmak için Node.js kullanıyoruz.
-
-```bash
-node --test tests/engine.test.js tests/privacy.test.js tests/reset.test.js
-```
-
-## Bugün depoda hangi dosyalar var?
-
-| Yol | İçerik |
-|---|---|
-| `index.html`, `assets/style.css` | Anket prototipinin sayfa yapısı ve görünümü |
-| `src/app.js`, `src/engine.js` | Anket akışı, yanıt doğrulama ve kullanım sıklığına göre karşılaştırma |
-| `data/reference.js` | Anketin toplu referans verisi |
-| `demo.html` | Tek dosyalık anket prototipi |
-| `scripts/prepare_data.py`, `scripts/build_standalone.py` | Referans verisini ve tek dosyalık demoyu üretme betikleri |
-| `package.json`, `tests/` | Prototipin test komutu ve test dosyaları |
-| `Yapay_Zeka_Kullanim_Aliskanliklari_Analizi.ipynb` | Yapay zekâ kullanım alışkanlıkları için Colab analiz defteri |
-| `docs/` | Final gereksinimleri, UML, görev listesi, rapor taslağı ve anket prototipinin belgeleri |
-| `.github/` | Görev ve değişiklik şablonları |
-
-İşleri Kanban üzerinden takip ediyoruz. İlk prototipin kodunu ve belgelerini hazırlarken Codex kullandık. [Final için kalan işler](docs/final-takip.md)
-
-## İlk prototipte kullandığımız kaynaklar
-
-- [Tasarım ve UML](docs/tasarim.md)
-- [Veri ve yöntem](docs/veri-ve-yontem.md)
-- [Sunum rehberi](docs/sunum-rehberi.md)
-
-Anket için Abhijeet Kumar’ın Mendeley Data’da yayımladığı veri setinin ilk sürümünü kullandık (DOI `10.17632/wphjf9t7bv.1`, CC BY 4.0). Kaynak dosyada 1.481 kayıt ve yanıt içeren sekiz soru alanı var. Yaş ve cinsiyet bilgisi bulunmuyor. Prototipte gösterdiğimiz sayılar bu ankete yanıt veren kişileri kapsıyor. [AI Tools and Technology Trends](https://data.mendeley.com/datasets/wphjf9t7bv/1)
