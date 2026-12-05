@@ -14,6 +14,16 @@
       "description": "Free AI product description generator. Templates for Amazon, Shopify, and ecommerce.",
       "website": "https://www.copy.ai/",
       "review_url": "https://autoventure.live/reviews/copy-ai.html"
+    },
+    {
+      "name": "Designs.ai",
+      "slug": "designs-ai",
+      "category": "Design",
+      "category_id": "design-tools",
+      "pricing": "Free",
+      "description": "Free AI design suite for logos, videos, and banners. Generous free credits.",
+      "website": "https://designs.ai/",
+      "review_url": "https://autoventure.live/reviews/designs-ai.html"
     }
   ]
 }

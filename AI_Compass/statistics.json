@@ -170,6 +170,16 @@
       "name": "ArtificialIntelligences.com",
       "url": "https://artificialintelligences.com/data",
       "license": "CC BY 4.0"
+    },
+    "genai_tools_2025": {
+      "name": "Tarek Masryo · GenAI Tools",
+      "url": "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data",
+      "license": "CC BY 4.0"
+    },
+    "wd_catalog_fields": {
+      "name": "Wikidata · ürün alanları",
+      "url": "https://query.wikidata.org/",
+      "license": "CC0 1.0"
     }
   },
   "methodology": {
@@ -3571,16 +3581,16 @@
           "label": "2",
           "label_en": "2",
           "label_tr": "2",
-          "count": 13,
-          "percentage": 52.0,
+          "count": 9,
+          "percentage": 36.0,
           "translation_status": "translated"
         },
         {
           "label": "3",
           "label_en": "3",
           "label_tr": "3",
-          "count": 6,
-          "percentage": 24.0,
+          "count": 8,
+          "percentage": 32.0,
           "translation_status": "translated"
         },
         {
@@ -3589,6 +3599,14 @@
           "label_tr": "1",
           "count": 6,
           "percentage": 24.0,
+          "translation_status": "translated"
+        },
+        {
+          "label": "4",
+          "label_en": "4",
+          "label_tr": "4",
+          "count": 2,
+          "percentage": 8.0,
           "translation_status": "translated"
         }
       ]

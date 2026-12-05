@@ -40,6 +40,18 @@
     },
     "AI-239": {
       "record": "- [Haystack](https://github.com/deepset-ai/haystack) — Production RAG framework from deepset for wiring any LLM, retriever and vector store together. **Free · Open source · deepset's hosted platform is a separate paid product.**"
+    },
+    "external-coolors": {
+      "record": "- [Coolors](https://coolors.co/) — Generates colour palettes with keyboard shortcuts, contrast checks and image extraction. **Free tier · saving and some exports need Pro.**"
+    },
+    "AI-083": {
+      "record": "- [HuggingChat](https://huggingface.co/chat) — Chat interface to open models from Hugging Face, also available as a self-hostable app. **Free · Open source.**"
+    },
+    "AI-103": {
+      "record": "- [LanguageTool](https://languagetool.org/) — Multilingual grammar, style and spelling checker with browser add-ons; core is open source. **Free tier · Open source · premium checks paid.**"
+    },
+    "AI-227": {
+      "record": "- [InvokeAI](https://github.com/invoke-ai/InvokeAI) — Open-source creative suite for running diffusion models with a node-based canvas and pipelines. **Open source · Local/offline.**"
     }
   },
   "license_text": "MIT License\n\nCopyright (c) 2026 Kritagya Dubey\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"

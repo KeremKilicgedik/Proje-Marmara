@@ -10,7 +10,7 @@ const $ = id => document.getElementById(id);
 
 
 
-const storage=(()=>{const memory=new Map();let disk;try{disk=window.localStorage;disk.getItem('ai_compass_probe')}catch{}return {getItem(k){try{return disk?disk.getItem(k):memory.get(k)??null}catch{return memory.get(k)??null}},setItem(k,v){memory.set(k,String(v));try{disk?.setItem(k,String(v))}catch{}}}})();
+const storage=(()=>{const memory=new Map();let disk;try{disk=window.localStorage;disk.getItem('ai_compass_probe')}catch{}return {getItem(k){try{return disk?disk.getItem(k):memory.get(k)??null}catch{return memory.get(k)??null}},setItem(k,v){memory.set(k,String(v));try{disk?.setItem(k,String(v))}catch{disk=null}}}})();
 
 
 
@@ -52,7 +52,7 @@ let tools=[],stats={},page='home', favorites=stored('favorites',[]), selected=[]
 
 
 
-let filters={query:'',cat:'',price:'',detail:'',sort:'az'}, rec={purpose:'education',current:'',submitted:false}, graph={key:'',type:'bar'}, ranks={cat:'overall',min:'1'};
+let filters={query:'',cat:'',price:'',detail:'',sort:'az'}, rec={purpose:'education',current:'',budget:'any',submitted:false}, graph={key:'',type:'bar'}, ranks={cat:'overall',min:'1'};
 
 
 
@@ -70,7 +70,7 @@ const phrases={explore:['KEŞFET','EXPLORE'],course:['Yazılım Mühendisliği T
 
 
 
-const navs=[['home','⌂','Ana Sayfa','Home'],['catalog','▦','Araç Kataloğu','Tool catalogue'],['recommend','✦','Akıllı Öneriler','Smart recommendations'],['compare','⇄','Karşılaştırma','Compare'],['stats','▥','İstatistikler','Statistics'],['community','★','Bizim Değerlendirmemiz','Our Reviews'],['favorites','♡','Favorilerim','Favorites'],['sources','ⓘ','Veri Kaynakları','Data sources']];
+const navs=[['home','⌂','Ana Sayfa','Home'],['catalog','▦','Araç Kataloğu','Tool catalogue'],['recommend','✦','Akıllı Öneriler','Smart recommendations'],['compare','⇄','Karşılaştırma','Compare'],['stats','▥','İstatistikler','Statistics'],['community','★','Puanlarım','My ratings'],['favorites','♡','Favorilerim','Favorites'],['sources','ⓘ','Veri Kaynakları','Data sources']];
 
 
 
@@ -194,17 +194,29 @@ function profileFacts(t,key,trTitle,enTitle,missingTr,missingEn) {
   return section(tr(trTitle,enTitle),items.length ? list(items)+cardEvidence(t,key) : '<p class="muted">'+tr(missingTr,missingEn)+'</p>');
 }
 
+function technicalFacts(t) {
+  const unspecified=tr('Kaynakta belirtilmemiş','Unspecified in the source');
+  const status=value=>value===true?tr('Evet','Yes'):value===false?tr('Hayır','No'):unspecified;
+  const rows=[
+    [tr('Platform','Platform'), t.platform || unspecified, 'platform'],
+    [tr('API erişimi','API access'), [status(t.api_available),t.api_scope?tr(...t.api_scope):''].filter(Boolean).join(' · '), 'api'],
+    [tr('Açık kaynak','Open source'), [status(t.open_source),t.open_source_scope?tr(...t.open_source_scope):''].filter(Boolean).join(' · '), 'open_source']
+  ];
+  return section(tr('Teknik bilgiler','Technical details'), rows.map(([title,value,key]) =>
+    `<p><strong>${title}</strong> · ${esc(value)} ${cardEvidence(t,key)}</p>`).join(''));
+}
 function profileDetails(t) {
   const limits=t.usage_limits?.[language];
   const alternatives=t.alternatives.map(toolById).filter(Boolean);
+  const outside=(t.external_alternatives||[]).map(a=>link(a.url,a.name)+' · '+esc(a['task_'+language])+' · '+link(a.evidence,tr('Katalog dışı · kaynak','External alternative · source'))).join('<br>');
   const buttons=alternatives.map(a=>{
     const why=t.alternative_basis[a.id]==='category_and_task'?tr('Aynı kategori ve ortak işlev','Shared category and task'):tr('Ortak kullanım amacı','Shared task');
     return `<button data-tool="${esc(a.id)}">${esc(a.name)} <small>· ${why}</small></button>`;
   }).join('');
-  return profileFacts(t,'advantages','Avantajlar','Advantages','Kaynakta somut bir kullanım avantajı belirtilmemiş.','The data does not specify a concrete advantage.')
+  return technicalFacts(t)+profileFacts(t,'advantages','Avantajlar','Advantages','Kaynakta somut bir kullanım avantajı belirtilmemiş.','The data does not specify a concrete advantage.')
     +profileFacts(t,'disadvantages','Dezavantajlar','Disadvantages','Kaynakta belirli bir dezavantaj kaydedilmemiş.','The data does not document a specific drawback.')
     +section(tr('Kullanım limitleri','Usage limits'),limits?'<p>'+esc(limits).replace(/\n/g,'<br>')+'</p>'+cardEvidence(t,'limits'):'<p class="muted">'+tr('Bu aracın kullanım kotası açık veri kayıtlarında belirtilmemiş.','The open records do not specify a usage allowance for this tool.')+'</p>')
-    +section(tr('Alternatif araçlar','Alternative tools'),'<div class="actions">'+(buttons||tr('Aynı işlev için eşleşme bulunamadı.','No matching task found.'))+'</div><small class="muted">'+tr('Katalog, kullanım alanlarına göre eşleştirdi.','Matched by the catalogue using task categories.')+'</small>');
+    +section(tr('Alternatif araçlar','Alternative tools'),'<div class="actions">'+(buttons||outside||tr('Aynı işlev için eşleşme bulunamadı.','No matching task found.'))+'</div><small class="muted">'+tr('Katalog, kullanım alanlarına göre eşleştirdi.','Matched by the catalogue using task categories.')+'</small>');
 }
 
 
@@ -314,7 +326,7 @@ function purposeMatch(t,p){return t.category_id===p||(extraPurposes[t.name]||[])
 
 
 
-function recommend(){return heading('Akıllı Araç Önerileri','Smart recommendations','İhtiyacına göre uygun araçları bul.','Find tools for your needs.')+`<div class="panel form"><label for="purpose">${tr('Hangi amaçla kullanacaksın?','What will you use it for?')}</label><select id="purpose">${categoryOptions(rec.purpose)}</select><label for="current">${tr('Şu anda kullandığın araç','Current tool')}</label><select id="current">${option('',tr('Araç seçilmedi','No current tool'),rec.current)}${tools.map(t=>option(t.id,t.name,rec.current)).join('')}</select><button class="primary" id="recommendBtn">✦ ${tr('Önerileri Göster','Show recommendations')}</button><p class="muted">${tr('Ana kategori ve editoryal kullanım alanları temel alınır. Performans sıralaması değildir.','Uses primary categories and editorial purpose tags, not a performance ranking.')}</p></div><div id="recResults"></div>`}
+function recommend(){return heading('Akıllı Araç Önerileri','Smart recommendations','İhtiyacına göre uygun araçları bul.','Find tools for your needs.')+`<div class="panel form"><label for="purpose">${tr('Hangi amaçla kullanacaksın?','What will you use it for?')}</label><select id="purpose">${categoryOptions(rec.purpose)}</select><label for="current">${tr('Şu anda kullandığın araç','Current tool')}</label><select id="current">${option('',tr('Araç seçilmedi','No current tool'),rec.current)}${tools.map(t=>option(t.id,t.name,rec.current)).join('')}</select><label for="budget">${tr('Ücret tercihi','Pricing preference')}</label><select id="budget">${option('any',tr('Fark etmez','Any price'),rec.budget)}${option('free',tr('Kalıcı ücretsiz plan','Ongoing free plan'),rec.budget)}${option('trial',tr('Deneme erişimi','Trial access'),rec.budget)}</select><button class="primary" id="recommendBtn">✦ ${tr('Önerileri Göster','Show recommendations')}</button><p class="muted">${tr('Ana kategori ve editoryal kullanım alanları temel alınır. Performans sıralaması değildir.','Uses primary categories and editorial purpose tags, not a performance ranking.')}</p></div><div id="recResults"></div>`}
 
 
 
@@ -326,13 +338,24 @@ function recommendCards(arr,current,alts){return `<div class="tool-grid">${arr.m
 
 
 
-function recommendResults(){const el=$('recResults');if(!el||!rec.submitted)return;const current=toolById(rec.current);const alternatives=new Set(current?.alternatives||[]);const sorted=(a,b)=>Number(alternatives.has(b.id))-Number(alternatives.has(a.id))||Number(b.category_id===rec.purpose)-Number(a.category_id===rec.purpose)||a.name.localeCompare(b.name);const matches=tools.filter(t=>!t.lifecycle_source&&t.id!==rec.current&&purposeMatch(t,rec.purpose));const confirmed=matches.filter(t=>t.recommendation_eligible===true).sort(sorted);const candidates=matches.filter(t=>t.detail_level==='basic'&&t.website&&t.access_status!=='inactive').sort(sorted);const other=matches.filter(t=>t.detail_level==='basic'&&!t.website).sort(sorted);el.innerHTML=`<div class="section-heading"><h2>${tr('Ayrıntılı öneri adayları','Detailed recommendation candidates')} (${confirmed.length})</h2></div>${confirmed.length?recommendCards(confirmed,current,alternatives):`<div class="notice">${tr('Bu ölçütlerle ayrıntılı bir öneri yok. Aşağıda daha az ayrıntı içeren kayıtlar gösteriliyor.','No detailed recommendation meets these criteria. The catalogue entries below have fewer details.')}</div>`}${candidates.length?`<div class="section-heading"><h2>${tr('Destekleyici katalog adayları','Supporting catalogue candidates')} (${candidates.length})</h2></div><p class="muted">${tr('Ürün ve fiyat bilgileri bağımsız olarak doğrulanmadı; kullanmadan önce kontrol et.','Product and price data are not independently verified; check before use.')}</p>${recommendCards(candidates,current,alternatives)}`:''}${other.length?`<details class="panel"><summary>${tr('Web sitesi eksik katalog kayıtları','Catalogue records without website')} (${other.length})</summary>${cards(other)}</details>`:''}${!matches.length?`<p>${tr('Bu kullanım amacına uygun katalog kaydı bulunamadı.','No catalogue records match this purpose.')}</p>`:''}`}
+function matchesRecommendation(t, request) {
+  if (t.lifecycle_source || t.access_status === 'inactive' || t.id === request.current) return false;
+  if (request.budget === 'free' && (t.free_plan !== true || ['trial','intro','conditional'].includes(t.access_status))) return false;
+  if (request.budget === 'trial' && t.access_status !== 'trial') return false;
+  return purposeMatch(t, request.purpose);
+}
+
+function recommendResults(){const el=$('recResults');if(!el||!rec.submitted)return;const current=toolById(rec.current);const alternatives=new Set(current?.alternatives||[]);const sorted=(a,b)=>Number(alternatives.has(b.id))-Number(alternatives.has(a.id))||Number(b.category_id===rec.purpose)-Number(a.category_id===rec.purpose)||a.name.localeCompare(b.name);const matches=tools.filter(t=>matchesRecommendation(t,rec));const confirmed=matches.filter(t=>t.recommendation_eligible===true).sort(sorted);const candidates=matches.filter(t=>t.detail_level==='basic'&&t.website&&t.access_status!=='inactive').sort(sorted);const other=matches.filter(t=>t.detail_level==='basic'&&!t.website).sort(sorted);el.innerHTML=`<div class="section-heading"><h2>${tr('Ayrıntılı öneri adayları','Detailed recommendation candidates')} (${confirmed.length})</h2></div>${confirmed.length?recommendCards(confirmed,current,alternatives):`<div class="notice">${tr('Bu ölçütlere uyan ayrıntılı öneri bulunamadı.','No detailed recommendation meets these criteria.')}</div>`}${candidates.length?`<div class="section-heading"><h2>${tr('Destekleyici katalog adayları','Supporting catalogue candidates')} (${candidates.length})</h2></div><p class="muted">${tr('Ürün ve fiyat bilgileri bağımsız olarak doğrulanmadı; kullanmadan önce kontrol et.','Product and price data are not independently verified; check before use.')}</p>${recommendCards(candidates,current,alternatives)}`:''}${other.length?`<details class="panel"><summary>${tr('Web sitesi eksik katalog kayıtları','Catalogue records without website')} (${other.length})</summary>${cards(other)}</details>`:''}${!matches.length?`<p>${tr('Bu kullanım amacına uygun katalog kaydı bulunamadı.','No catalogue records match this purpose.')}</p>`:''}`}
 
 
 
 
 
 function comparisonSources(t,access){return access?(t.access_evidence||'').split('; ').join('\n'):t.price_source||'';}
+function fieldLinks(tool, field) {
+  return (tool.field_sources[field] || []).map(s => tool.source_links[tool.sources.indexOf(s)]).filter(Boolean).join('\n');
+}
+
 function comparisonRows(toolsToCompare){
   const yn=value=>value===true?tr('Evet','Yes'):value===false?tr('Hayır','No'):'';
   const rows=[
@@ -341,10 +364,13 @@ function comparisonRows(toolsToCompare){
     [tr('Açıklama','Description'),t=>[field(t,'description'),t['relation_'+language],t['comparison_note_'+language]].filter(Boolean).join(' ')],
     [tr('Katalog özellikleri','Catalogue features'),t=>(t['catalog_features_'+language]||[]).join(' • ')],
     [tr('Platform','Platform'),t=>t.platform],
+    [tr('Platform kaynağı','Platform reference'),t=>fieldLinks(t,'platform'),true],
     [tr('Kartın veri kaynakları','Card datasets'),t=>t.source_links.join('\n'),true],
     [tr('API erişimi','API access'),t=>t.api_conflict?(t.api_records||[]).map(([name,v])=>name+' · '+yn(v)).join('\n'):t.api_scope?yn(t.api_available)+' · '+tr(...t.api_scope):yn(t.api_available)],
     [tr('API kapsam kontrolü','API scope reference'),t=>t.api_review?.scope_checked_against||'',true],
-    [tr('Açık kaynak','Open source'),t=>yn(t.open_source)],
+    [tr('Açık kaynak','Open source'),t=>[yn(t.open_source),t.open_source_scope?tr(...t.open_source_scope):''].filter(Boolean).join(' · ')],
+    [tr('Lisans sınıflandırma kaynağı','Open-source classification reference'),t=>fieldLinks(t,'open_source'),true],
+    [tr('API veri kaynağı','API dataset reference'),t=>fieldLinks(t,'api'),true],
     [tr('Ücretsiz erişim','Free access'),t=>t.free_records?t.free_records.map(([s,v])=>s+' · '+yn(v)).join('\n'):freeLabel(t)],
     [tr('Erişim kaynağı','Access source'),t=>comparisonSources(t,true),true],
     [tr('Fiyat','Pricing'),t=>(t['price_display_'+language]||'').split(' | ').map(v=>language==='tr'?v.replace(/\bmonth\b/g,'ay'):v).join('\n')],
@@ -352,7 +378,7 @@ function comparisonRows(toolsToCompare){
     [tr('Limitler','Usage limits'),t=>t.usage_limits?.[language]],
     [tr('Avantajlar','Advantages'),t=>(t['advantages_'+language]||[]).join(' • ')],
     [tr('Dezavantajlar','Disadvantages'),t=>(t['disadvantages_'+language]||[]).join(' • ')],
-    [tr('Alternatif araçlar','Alternative tools'),t=>t.alternatives.map(id=>toolById(id)?.name).filter(Boolean).join(' • ')]
+    [tr('Alternatif araçlar','Alternative tools'),t=>t.alternatives.map(id=>toolById(id)?.name).filter(Boolean).concat((t.external_alternatives||[]).map(a=>a.name+tr(' (katalog dışı)',' (external)'))).join(' • ')]
   ];
   return rows.map(([label,get,isSource])=>[label,toolsToCompare.map(t=>get(t)||''),isSource]).filter(([,values])=>values.some(Boolean));
 }
@@ -380,7 +406,7 @@ function drawStats(){const d=stats.general[graph.key];if(!d)return;if(d.multiple
 
 
 
-function sources(){return heading('Veri Kaynakları ve Yöntem','Data sources and methodology','Katalog kaynakları ve araştırma yöntemi.','Catalogue sources and methodology.')+`<div class="panel"><h2>${tr('Yöntem ve sınırlamalar','Method and limitations')}</h2><p>${esc(field(stats.methodology,'denominator'))}</p><p>${esc(field(stats.methodology,'limitations'))}</p><p>${tr('Topluluk değerlendirmeleri kaynak anketlerden ayrı saklanır; gönüllü kullanıcı puanlarıdır.','Community reviews are stored separately from source surveys and represent voluntary user ratings.')}</p><p>${tr('Marmara Üniversitesi · Yazılım Mühendisliği Temelleri · Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi','Marmara University · Software Engineering Fundamentals · AI Tool Recommendation and Comparison System')}</p>${link('https://github.com/KeremKilicgedik/Proje-Marmara','GitHub')}</div>${Object.values(stats.sources||{}).map(s=>`<div class="panel subsection"><h2>${esc(s.name)}</h2><p>${esc(s.license)}</p>${link(s.url,tr('Kaynağı incele','View source'))}</div>`).join('')}`}
+function sources(){return heading('Veri Kaynakları ve Yöntem','Data sources and methodology','Katalog kaynakları ve araştırma yöntemi.','Catalogue sources and methodology.')+`<div class="panel"><h2>${tr('Yöntem ve sınırlamalar','Method and limitations')}</h2><p>${esc(field(stats.methodology,'denominator'))}</p><p>${esc(field(stats.methodology,'limitations'))}</p><p>${tr('Kişisel puanların bu tarayıcıda saklanır. Anket sonuçları ve araç önerileri bu puanlardan bağımsızdır.','Your ratings stay in this browser. They do not affect survey results or recommendations.')}</p><p>${tr('Marmara Üniversitesi · Yazılım Mühendisliği Temelleri · Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi','Marmara University · Software Engineering Fundamentals · AI Tool Recommendation and Comparison System')}</p>${link('https://github.com/KeremKilicgedik/Proje-Marmara','GitHub')}</div>${Object.values(stats.sources||{}).map(s=>`<div class="panel subsection"><h2>${esc(s.name)}</h2><p>${esc(s.license)}</p>${link(s.url,tr('Kaynağı incele','View source'))}</div>`).join('')}`}
 
 
 
@@ -392,41 +418,49 @@ function link(v,label){const u=url(v);return u?`<a href="${esc(u)}" target="_bla
 
 
 
-function community(){return heading('Bizim Değerlendirmemiz','Our Reviews','Sitemizi kullananların gönüllü yıldızları ve yorumları.','Voluntary ratings and reviews from our visitors.')+`<div class="notice">${preview?tr('Önizleme: puanlar yalnızca bu tarayıcıda saklanır, başka kişilerle paylaşılmaz.','Preview: ratings are stored only in this browser and are not shared.'):''} ${tr('Bu bölüm anket sonuçları değildir. Puanlar gerçek site kayıtlarından hesaplanır; temsilî oy eklenmez. En az 3 puan alan araçlar sıralamaya girer, daha azı ön sonuçtur.','These are not survey results. Scores come from actual site records; no sample votes are added. Tools with at least 3 ratings are ranked; smaller samples are preliminary.')}</div><div id="communitySummary" class="summary-grid"></div><div class="panel"><div class="filters"><select id="rankCat">${option('overall',tr('Genel değerlendirme','Overall rating'),ranks.cat)}${categoryOptions(ranks.cat)}${Object.keys(criteria).map(k=>option(k,catName(k),ranks.cat)).join('')}</select><select id="rankMin">${option('1',tr('Tüm sonuçlar','All results'),ranks.min)}${option('3',tr('En az 3 puan','At least 3 ratings'),ranks.min)}${option('5',tr('En az 5 puan','At least 5 ratings'),ranks.min)}</select><button id="refreshRanks">${tr('Yenile','Refresh')}</button></div><div id="rankResults">${tr('Yükleniyor...','Loading...')}</div></div>`}
+function personalRatings() {
+  const saved = stored('compass_personal_ratings', null);
+  if (saved && typeof saved === 'object' && !Array.isArray(saved)) return saved;
+  const migrated = {};
+  const previous = stored('compass_preview_reviews', []);
+  const owner = storage.getItem('reviewerId');
+  if (Array.isArray(previous)) {
+    for (const record of previous) {
+      if (record.reviewer === owner && typeof record.tool_id === 'string' && Number.isInteger(record.rating)) {
+        migrated[record.tool_id] = {rating: record.rating, categories: record.categories || {}, comment: record.comment || ''};
+      }
+    }
+  }
+  storage.setItem('compass_personal_ratings', JSON.stringify(migrated));
+  if (Array.isArray(previous)) storage.setItem('compass_preview_reviews', JSON.stringify(previous.filter(record => record.reviewer !== owner)));
+  return migrated;
+}
 
+function community() {
+  return heading('Puanlarım','My ratings','Bu tarayıcıda kaydettiğin değerlendirmeler.','Ratings saved in this browser.') +
+    `<div class="panel"><label for="rankCat">${tr('Ölçüt','Criterion')}</label>
+    <select id="rankCat">${option('overall',tr('Genel puan','Overall rating'),ranks.cat)}${categories().map(([k])=>option(k,catName(k),ranks.cat)).join('')}${Object.keys(criteria).map(k=>option(k,catName(k),ranks.cat)).join('')}</select>
+    <div id="rankResults"></div></div>`;
+}
 
+function refreshRanks() {
+  const target = $('rankResults');
+  if (!target) return;
+  const rows = Object.entries(personalRatings()).map(([id, record]) => ({
+    tool: toolById(id), score: ranks.cat === 'overall' ? record.rating : record.categories[ranks.cat]
+  })).filter(row => row.tool && row.score).sort((a,b) => b.score-a.score || a.tool.name.localeCompare(b.tool.name,language));
+  target.innerHTML = rows.length ? rows.map(({tool,score}) =>
+    `<div class="rank-row"><button data-tool="${esc(tool.id)}">${esc(tool.name)}</button><strong>★ ${score}/5</strong></div>`).join('') :
+    `<p>${tr('Bu ölçüt için kayıtlı puanın yok.','You have no ratings for this criterion.')}</p>`;
+}
 
-
-
-const preview=Boolean(window.AI_COMPASS_PREVIEW);
-
-
-
-
-
-function previewApi(path,opts){if(path==='data.json')return window.AI_COMPASS_DATA;if(path==='statistics.json')return window.AI_COMPASS_STATS;let records=stored('compass_preview_reviews',[]);const body=opts?.body?JSON.parse(opts.body):null;if(body){records=records.filter(r=>r.tool_id!==body.tool_id||r.reviewer!==body.reviewer);if(path==='/api/reviews')records.push({...body,created_at:new Date().toISOString()});storage.setItem('compass_preview_reviews',JSON.stringify(records));return {success:true}}const aggregate=(arr,key)=>{let m=new Map();for(const r of arr){const k=key(r);let a=m.get(k)||{...r,count:0,sum:0};a.count++;a.sum+=r.rating;m.set(k,a)}return [...m.values()].map(r=>({...r,average:r.sum/r.count}))};const cats=arr=>arr.flatMap(r=>Object.entries(r.categories||{}).map(([category,rating])=>({tool_id:r.tool_id,category,rating})));if(path==='/api/ratings')return {overall:aggregate(records.map(({tool_id,rating})=>({tool_id,rating})),r=>r.tool_id),categories:aggregate(cats(records),r=>r.tool_id+'|'+r.category)};const id=new URL(path,'http://localhost').searchParams.get('tool_id');const a=records.filter(r=>r.tool_id===id);return {count:a.length,average:a.length?a.reduce((sum,r)=>sum+r.rating,0)/a.length:null,categories:aggregate(cats(a),r=>r.category),reviews:a.map(({reviewer,...r})=>r)} }
-
-
-
-
-
-async function api(path,opts){if(preview)return previewApi(path,opts);const response=await fetch(path,{cache:'no-store',...opts});if(!response.ok)throw Error(`HTTP ${response.status}`);return response.json()}
-
-
-
-
-
-async function refreshRanks(){const out=$('rankResults');if(!out)return;try{const data=await api('/api/ratings');if($('rankResults')!==out)return;let overall=data.overall.filter(r=>toolById(r.tool_id));let cats=data.categories.filter(r=>toolById(r.tool_id));$('communitySummary').innerHTML=[[tr('Genel değerlendirme','Overall ratings'),overall.reduce((s,r)=>s+r.count,0)],[tr('Puanlanan araç','Rated tools'),overall.length],[tr('Alan bazlı puan','Purpose ratings'),cats.filter(r=>!criteria[r.category]).reduce((s,r)=>s+r.count,0)],[tr('Puanlanan kullanım alanı','Rated purposes'),new Set(cats.filter(r=>!criteria[r.category]).map(r=>r.category)).size]].map(([l,n])=>`<div class="summary-card"><strong>${n}</strong><span class="muted">${l}</span></div>`).join('');let rows=(ranks.cat==='overall'?overall:cats.filter(r=>r.category===ranks.cat)).filter(r=>r.count>=Number(ranks.min)).sort((a,b)=>b.average-a.average||b.count-a.count||toolById(a.tool_id).name.localeCompare(toolById(b.tool_id).name));const row=(r,i)=>`<div class="rank-row"><span class="rank-num">${i==null?'—':i+1}</span><button data-tool="${esc(r.tool_id)}">${esc(toolById(r.tool_id).name)}</button><strong class="stars">★ ${Number(r.average).toFixed(2)}</strong><small>${r.count} ${tr('puan','ratings')}</small></div>`;let ranked=rows.filter(r=>r.count>=3),pending=rows.filter(r=>r.count<3);out.innerHTML=rows.length?`<h2>${tr('Sıralama','Ranking')}</h2>${ranked.length?ranked.map(row).join(''):`<p class="muted">${tr('Henüz yeterli puan yok.','Not enough ratings yet.')}</p>`}${pending.length?`<h2 class="subsection">${tr('Ön sonuçlar (3 puandan az)','Preliminary results (fewer than 3 ratings)')}</h2>${pending.map(r=>row(r,null)).join('')}`:''}`:`<p>${tr('Henüz bu alanda değerlendirme yok. Katalogdan bir araç seçerek ilk puanı ver.','No ratings for this selection yet. Open a tool to give the first rating.')}</p><button data-page="catalog">${tr('Kataloğa git','Go to catalogue')}</button>`}catch{if($('rankResults')===out)out.innerHTML=serverError()}}
-
-
-
-
-
-function serverError(){return `<div class="notice">${tr('Yorum sunucusuna bağlanılamadı. Live Server yerine terminalde python server.py çalıştır ve http://localhost:8000 adresini aç.','Review server unavailable. Run python server.py in the terminal and open http://localhost:8000 instead of Live Server.')}</div>`}
-
-
-
-
+const preview = Boolean(window.AI_COMPASS_PREVIEW);
+async function api(path) {
+  if (preview) return path === 'data.json' ? window.AI_COMPASS_DATA : window.AI_COMPASS_STATS;
+  const response = await fetch(path, {cache:'no-store'});
+  if (!response.ok) throw Error('HTTP '+response.status);
+  return response.json();
+}
 
 function render(){const c=$('content');if(page==='home'){c.innerHTML=home();drawOrbit()}else if(page==='catalog'){c.innerHTML=catalog();renderCatalogResults()}else if(page==='recommend'){c.innerHTML=recommend();recommendResults()}else if(page==='compare')c.innerHTML=compare();else if(page==='stats'){c.innerHTML=statisticsPage();drawStats()}else if(page==='community'){c.innerHTML=community();refreshRanks()}else if(page==='favorites')c.innerHTML=heading('Favorilerim','Favorites','Kaydettiğin araçlar.','Your saved tools.')+cards(tools.filter(t=>favorites.includes(t.id)));else c.innerHTML=sources();if(preview)c.insertAdjacentHTML('afterbegin',`<div class="preview-banner">${tr('ÖNİZLEME · Python gerekmez · Değerlendirmeler yalnızca bu tarayıcıda saklanır.','PREVIEW · No Python required · Reviews are stored in this browser only.')}</div>`)}
 
@@ -464,16 +498,16 @@ function picker(key,label){return `<div class="rating-row"><span>${esc(label)}</
 
 
 
-function reviewSection(t){return `<div id="reviewSummary" class="rating-summary">${tr('Yükleniyor...','Loading...')}</div><div id="categoryAverages"></div><form class="review-form" id="reviewForm"><h3>${tr('Deneyimini paylaş','Share your experience')}</h3><label for="nickname">${tr('Takma ad (isteğe bağlı)','Nickname (optional)')}</label><input id="nickname" maxlength="30" placeholder="${tr('Anonim','Anonymous')}"><label>${tr('Genel puan (zorunlu)','Overall rating (required)')}</label>${picker('overall',tr('Genel deneyim','Overall experience'))}<details open><summary><strong>${tr('Kullanım alanına göre puanla (isteğe bağlı)','Rate by use case (optional)')}</strong></summary><p class="muted">${tr('Sadece denediğin alanları puanla. Boş bırakılan alanlar ortalamaya dahil edilmez.','Rate only areas you have tried. Unrated areas are excluded from averages.')}</p>${categories().map(([k])=>picker(k,catName(k))).join('')}</details><details><summary><strong>${tr('Dört değerlendirme ölçütü (isteğe bağlı)','Four review criteria (optional)')}</strong></summary>${Object.keys(criteria).map(k=>picker(k,catName(k))).join('')}</details><label for="comment">${tr('Yorum (isteğe bağlı)','Comment (optional)')}</label><textarea id="comment" maxlength="500" placeholder="${tr('Bu araç hakkındaki deneyimin...','Your experience with this tool...')}"></textarea><small id="chars">0/500</small><p class="muted">${preview?tr('Önizleme modu: yorum ve puan yalnızca bu tarayıcıda saklanır. Kişisel bilgi paylaşma.','Preview mode: comments and ratings are saved in this browser only. Do not share personal information.'):tr('Takma ad ve yorum yerel sunucuyu kullananlara görünür. Kişisel bilgi paylaşma. Hesap açılmaz. Tekrar kaydetmek önceki puan ve alanları değiştirir.','Nickname and comment are visible to users of this local server. Do not share personal information. No account is created. Submitting again replaces your previous review.')}</p><button type="submit" class="primary" id="submitReview" disabled>${tr('Değerlendirmeyi paylaş','Submit review')}</button><button type="button" id="deleteReview" disabled>${tr('Bu tarayıcıdan yaptığım değerlendirmeyi sil','Delete my review from this browser')}</button><div id="reviewMessage" role="status"></div></form><div id="reviewList"></div>`}
+function reviewSection(t){return `<div id="reviewSummary" class="rating-summary">${tr('Yükleniyor...','Loading...')}</div><div id="categoryAverages"></div><form class="review-form" id="reviewForm"><h3>${tr('Kişisel puanım','My rating')}</h3><label>${tr('Genel puan (zorunlu)','Overall rating (required)')}</label>${picker('overall',tr('Genel deneyim','Overall experience'))}<details open><summary><strong>${tr('Kullanım alanına göre puanla (isteğe bağlı)','Rate by use case (optional)')}</strong></summary><p class="muted">${tr('Sadece denediğin alanları puanla. Boş bırakılan alanlar ortalamaya dahil edilmez.','Rate only areas you have tried. Unrated areas are excluded from averages.')}</p>${categories().map(([k])=>picker(k,catName(k))).join('')}</details><details><summary><strong>${tr('Dört değerlendirme ölçütü (isteğe bağlı)','Four review criteria (optional)')}</strong></summary>${Object.keys(criteria).map(k=>picker(k,catName(k))).join('')}</details><label for="comment">${tr('Yorum (isteğe bağlı)','Comment (optional)')}</label><textarea id="comment" maxlength="500" placeholder="${tr('Bu araç hakkındaki deneyimin...','Your experience with this tool...')}"></textarea><small id="chars">0/500</small><p class="muted">${tr('Puan ve not yalnızca bu tarayıcıda saklanır.','Your rating and note are saved only in this browser.')}</p><button type="submit" class="primary" id="submitReview" disabled>${tr('Puanı kaydet','Save rating')}</button><button type="button" id="deleteReview" disabled>${tr('Bu tarayıcıdan yaptığım değerlendirmeyi sil','Delete my review from this browser')}</button><div id="reviewMessage" role="status"></div></form><div id="reviewList"></div>`}
 
 
 
 
 
 function openTool(id){const t=toolById(id);if(!t)return;modalId=id;modalVersion++;reviewDraft={overall:0,categories:{}};const alts=(t.alternatives||[]).map(toolById).filter(Boolean);$('details').innerHTML=`${logoHTML(t)}<h1>${esc(t.name)}</h1><span class="tag">${esc(catName(t.category_id))}</span><p>${esc(field(t,'description'))}</p>${t.lifecycle_source?link(t.lifecycle_source,tr('Sağlayıcının durum duyurusu','Provider status notice')):cardEvidence(t,'description')}${t.relation_tr?'<p>'+esc(field(t,'relation'))+'</p>':''}${link(t.website,(t.website_kind==='vendor'?tr('Sağlayıcının sitesine git','Visit provider website'):tr('Ürün bağlantısını aç','Open product link')))}${t.detail_level==='basic'?`<p class="notice">${tr('Bu araç için açık veri kaynaklarında daha az ayrıntı bulunuyor.','The open datasets provide fewer details about this tool.')}</p>`:''}${!t.recommendation_eligible&&t.detail_level==='detailed'?`<p class="notice">${tr('Bu ürün güncel öneri listesi dışında. Geçmiş veriler korunuyor.','This product is excluded from current recommendations. Historical data is retained.')}</p>`:''}${t.catalog_features_en?.length?section(tr('Katalogda listelenen özellikler','Features listed in the catalogue'),list(t['catalog_features_'+language])+cardEvidence(t,'features')):''}${section(tr('Fiyatlandırma','Pricing'),priceTable(t)+(t.price_source?link(t.price_source,tr('Plan veri seti','Plan dataset')):''))}
-${section(tr('Erişim','Access'),esc(freeLabel(t))+(t.platform?'<p>'+esc(tr('Platform: ','Platform: ')+t.platform)+'</p>':''))}
+${section(tr('Erişim','Access'),esc(freeLabel(t)))}
 ${t.plan_notes.length?section(tr('Planlara göre kapsam','What each plan includes'),t.plan_notes.map(p=>`<div><strong>${esc(p.name)}</strong>${p.models.length?'<p>'+esc(p.models.join(' · '))+'</p>':''}${p.limit?'<p>'+esc(p['limit_'+language]||p.limit)+'</p>':''}${p.constraint?'<p>'+esc(p.constraint)+'</p>':''}<small>${esc(p.source+' · '+p.date)}</small></div>`).join('')):''}
-${profileDetails(t)}${section(tr('Kaynak anket istatistikleri','Source survey statistics'),surveySection(t))}${section(tr('Topluluk değerlendirmeleri','Community reviews'),reviewSection(t))}${section(tr('Kartın kaynakları','Card sources'),t.sources.map((name,i)=>link(t.source_links[i],name)).join(' · ')+(t.last_verified?'<p>'+esc(tr('En son tarihli kaynak kaydı: ','Latest dated source record: ')+t.last_verified)+'</p>':''))}`;if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0;loadReviews(id,modalVersion)}
+${profileDetails(t)}${section(tr('Kaynak anket istatistikleri','Source survey statistics'),surveySection(t))}${section(tr('Kişisel değerlendirmem','My rating'),reviewSection(t))}${section(tr('Kartın kaynakları','Card sources'),t.sources.map((name,i)=>link(t.source_links[i],name)).join(' · ')+(t.last_verified?'<p>'+esc(tr('En son tarihli kaynak kaydı: ','Latest dated source record: ')+t.last_verified)+'</p>':''))}`;if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0;loadReviews(id,modalVersion)}
 
 
 
@@ -502,29 +536,36 @@ function exportCompare(){
   const rows=comparisonRows(list);
   downloadCSV('AI-Compass-comparison.csv',[[tr('Araç','Tool'),...rows.map(row=>row[0])],...list.map((t,i)=>[t.name,...rows.map(row=>row[1][i])])]);
 }
-function reviewerId(){let id=storage.getItem('reviewerId');if(!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(id||'')){id=crypto.randomUUID?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint8Array(16)),(v,i)=>([4,6,8,10].includes(i)?'-':'')+v.toString(16).padStart(2,'0')).join('');storage.setItem('reviewerId',id)}return id}
+function loadReviews(id) {
+  const record = personalRatings()[id];
+  if (record) {
+    updatePicker('overall', record.rating);
+    for (const [key, score] of Object.entries(record.categories)) updatePicker(key, score);
+    $('comment').value = record.comment;
+  }
+  $('chars').textContent = $('comment').value.length+'/500';
+  $('reviewSummary').textContent = record ? tr('Kayıtlı puanım','My saved rating')+' · '+record.rating+'/5' : '';
+  $('submitReview').disabled = false;
+  $('deleteReview').disabled = !record;
+}
 
+function saveReview() {
+  if (!reviewDraft.overall) { $('reviewMessage').textContent=tr('Önce bir puan seç.','Select a rating first.'); return; }
+  const records = personalRatings();
+  records[modalId] = {rating:reviewDraft.overall, categories:{...reviewDraft.categories}, comment:$('comment').value.trim()};
+  storage.setItem('compass_personal_ratings', JSON.stringify(records));
+  loadReviews(modalId);
+  $('reviewMessage').textContent=tr('Puanın kaydedildi.','Rating saved.');
+}
 
-
-
-
-async function loadReviews(id,version){try{const d=await api(`/api/reviews?tool_id=${encodeURIComponent(id)}`);if(modalId!==id||modalVersion!==version)return;$('reviewSummary').innerHTML=`<div class="score">${ratingText(d.average,d.count)}</div><div class="stars">${stars(d.average)}</div><p class="muted">${d.count} ${tr('değerlendirme','reviews')}</p>`;$('categoryAverages').innerHTML=d.categories.length?`<h3>${tr('Alan bazlı ortalamalar','Purpose averages')}</h3>${d.categories.map(r=>`<div class="rating-row"><span>${esc(catName(r.category))}</span><strong class="stars">★ ${Number(r.average).toFixed(2)} <small>n=${r.count}</small></strong></div>`).join('')}`:'';$('reviewList').innerHTML=d.reviews.length?d.reviews.map(r=>`<article class="review-item"><div class="tool-top"><strong>${esc(r.nickname||tr('Anonim','Anonymous'))}</strong><small>${esc(r.created_at.slice(0,10))}</small></div><div class="stars">${stars(r.rating)} · ${r.rating}/5</div><p class="review-comment">${esc(r.comment)}</p><div class="tags">${Object.entries(r.categories||{}).map(([k,v])=>`<span class="tag">${esc(catName(k))}: ★ ${v}/5</span>`).join('')}</div></article>`).join(''):`<p class="muted">${tr('Henüz değerlendirme yok.','No reviews yet.')}</p>`;$('submitReview').disabled=false;$('deleteReview').disabled=false}catch{if(modalId===id&&modalVersion===version){$('reviewSummary').innerHTML=serverError();$('reviewMessage').textContent=tr('Yorum kaydetmek için Python sunucusunu aç.','Start the Python server to submit reviews.')}}}
-
-
-
-
-
-async function saveReview(form){const id=modalId,version=modalVersion;if(!reviewDraft.overall){$('reviewMessage').textContent=tr('Önce genel yıldız puanını seç.','Select an overall rating first.');return}const button=$('submitReview');button.disabled=true;try{await api('/api/reviews',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tool_id:id,reviewer:reviewerId(),nickname:$('nickname').value.trim(),comment:$('comment').value.trim(),rating:reviewDraft.overall,categories:reviewDraft.categories})});if(modalId!==id||modalVersion!==version)return;form.reset();document.querySelectorAll('.star-picker').forEach(e=>updatePicker(e.dataset.ratingKey,0));$('chars').textContent='0/500';$('reviewMessage').textContent=tr('Değerlendirmen kaydedildi.','Your review has been saved.');await loadReviews(id,version);if(page==='community')refreshRanks()}catch{if(modalVersion===version)$('reviewMessage').textContent=tr('Kayıt başarısız. Sunucuyu kontrol et.','Could not save. Check the server.')}finally{if(modalVersion===version)button.disabled=false}}
-
-
-
-
-
-async function deleteReview(){if(!confirm(tr('Bu tarayıcıdan yaptığın değerlendirme silinsin mi?','Delete your review from this browser?')))return;const id=modalId,version=modalVersion;try{await api('/api/reviews/delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tool_id:id,reviewer:reviewerId()})});if(modalVersion!==version)return;$('reviewMessage').textContent=tr('Değerlendirmen silindi.','Your review was deleted.');await loadReviews(id,version);if(page==='community')refreshRanks()}catch{if(modalVersion===version)$('reviewMessage').textContent=tr('Silinemedi.','Could not delete.')}}
-
-
-
-
+function deleteReview() {
+  if (!confirm(tr('Kişisel puanın ve notun silinsin mi?','Delete your rating and note?'))) return;
+  const records = personalRatings();
+  delete records[modalId];
+  storage.setItem('compass_personal_ratings', JSON.stringify(records));
+  openTool(modalId);
+  $('reviewMessage').textContent=tr('Değerlendirmen silindi.','Your rating was deleted.');
+}
 
 document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.orbit){if(d.orbit==='pause'){orbitPaused=!orbitPaused;document.querySelector('.orbit-ring')?.classList.toggle('paused',orbitPaused);$('orbitPause').textContent=orbitPaused?tr('Oynat','Play'):tr('Duraklat','Pause')}else{orbitGroup+=d.orbit==='next'?1:-1;drawOrbit()}}else if(b.id==='exportGraph')exportGraph();else if(b.id==='exportCompare')exportCompare();else if(b.id==='clearCompare'){selected=[];updateShell();render()}else if(d.page)go(d.page);else if(d.tool)openTool(d.tool);else if(d.cat){filters.cat=d.cat;filters.query='';$('search').value='';go('catalog')}else if(d.favorite){favorites=favorites.includes(d.favorite)?favorites.filter(v=>v!==d.favorite):[...favorites,d.favorite];storage.setItem('favorites',JSON.stringify(favorites));render()}else if(d.compare){if(selected.includes(d.compare))selected=selected.filter(x=>x!==d.compare);else selected.push(d.compare);updateShell();render();notify(`${selected.length} ${tr('araç seçildi','tools selected')}`)}else if('reset'in d){filters={query:'',cat:'',price:'',detail:'',sort:'az'};$('search').value='';render()}else if('star'in d)updatePicker(b.closest('.star-picker').dataset.ratingKey,Number(d.star));else if(b.id==='recommendBtn'){rec.submitted=true;recommendResults()}else if(b.id==='refreshRanks')refreshRanks();else if(b.id==='deleteReview')deleteReview();else if(b.id==='close')$('modal').close();else if(b.id==='lang'){language=language==='tr'?'en':'tr';storage.setItem('language',language);updateShell();render();if($('modal').open&&modalId)openTool(modalId)}else if(b.id==='theme'){document.body.classList.toggle('dark');storage.setItem('theme',document.body.classList.contains('dark')?'dark':'light');updateShell()}});
 
@@ -532,7 +573,7 @@ document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)ret
 
 
 
-document.addEventListener('change',e=>{let id=e.target.id,v=e.target.value;if(id==='catFilter'||id==='priceFilter'||id==='detailFilter'||id==='sortFilter'){filters[({catFilter:'cat',priceFilter:'price',detailFilter:'detail',sortFilter:'sort'})[id]]=v;renderCatalogResults()}else if(['purpose','current'].includes(id)){rec[id]=v;if(rec.submitted)recommendResults()}else if(id==='graphKey'||id==='graphType'){graph[id==='graphKey'?'key':'type']=v;drawStats()}else if(id==='rankCat'||id==='rankMin'){ranks[id==='rankCat'?'cat':'min']=v;refreshRanks()}});
+document.addEventListener('change',e=>{let id=e.target.id,v=e.target.value;if(id==='catFilter'||id==='priceFilter'||id==='detailFilter'||id==='sortFilter'){filters[({catFilter:'cat',priceFilter:'price',detailFilter:'detail',sortFilter:'sort'})[id]]=v;renderCatalogResults()}else if(['purpose','current','budget'].includes(id)){rec[id]=v;if(rec.submitted)recommendResults()}else if(id==='graphKey'||id==='graphType'){graph[id==='graphKey'?'key':'type']=v;drawStats()}else if(id==='rankCat'||id==='rankMin'){ranks[id==='rankCat'?'cat':'min']=v;refreshRanks()}});
 
 
 

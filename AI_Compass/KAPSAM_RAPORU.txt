@@ -1,28 +1,27 @@
-﻿Yusuf için güncel katalog | 5 Aralık 2026
-233 araç · ONIZLEME.html ile açılır. Önceki kaynaklı ZIP → güncel ZIP.
+﻿AI Compass | 233 araç | 5 Aralık 2026
 
-Avantajı eksik: 0 → 0
-Tamamlandı
+Katalog özellikleri — açık kayıt: 0
 
-Dezavantajı eksik: 17 → 17
-Anara, Coursebox, Dzine, Gauth, HubSpot Breeze, Khroma, MagicSchool, Obviously AI, Polymer, Question.AI, Rows AI, Brave AI Search, InvokeAI, AUTOMATIC1111 WebUI, Open-Sora, LangGraph, AutoGen
 
-Kullanım limiti eksik: 49 → 45
+Platform — açık kayıt: 68
+AI Fiesta, Akkio, Anara, Auphonic, Brisk Teaching, ChatPDF, Clipdrop, Connected Papers, Coursebox, Dataiku, DataRobot, Decktopus, DeepSeek, Designs.ai, Duolingo Max, Dzine, ELSA Speak, Freepik AI, Gauth, Google Flow, H2O.ai, HubSpot Breeze, Humata, HyperWrite, Hypotenuse AI, Intercom Fin, Kagi Assistant, Khanmigo, Kits AI, Knowt, Litmaps, MagicSchool, Mathway, Moises, NovelAI, Ocoya, Photomath, Pitch, Playground, Plus AI, Polymer, Praktika, Predis.ai, Presentations.AI, Prezi AI, Question.AI, Quizlet, ResearchRabbit, Rows AI, Soundraw, Sourcegraph Cody, Speak, Talkpal, Tidio Lyro, Voiceflow, Wolfram Alpha, Whisper, Bark, Kokoro, AudioCraft, Topaz Labs AI, Luminar Neo, Copysmith, LTX-Video, Open-Sora, LangGraph, AutoGen, Haystack
+
+API durumu — açık kayıt: 66
+AI Fiesta, Akkio, Anara, Auphonic, Brisk Teaching, Connected Papers, Continue, Coursebox, Dataiku, Decktopus, Designs.ai, Duck.ai, Duolingo Max, Dzine, Gauth, Gemini Code Assist, Google Flow, Hex, HubSpot Breeze, HuggingChat, HyperWrite, Kagi Assistant, Khanmigo, Khroma, Kits AI, Knowt, Le Chat, Litmaps, MagicSchool, Mathway, Moises, NovelAI, Ocoya, Photomath, Pitch, Playground, Polymer, Praktika, Prezi AI, Question.AI, Quizlet, Qwen Chat, ResearchRabbit, Roo Code, SlidesAI, Soundraw, Speak, Talkpal, Tidio Lyro, Bark, Kokoro, AudioCraft, Draw Things, Topaz Labs AI, Luminar Neo, Hemingway Editor, Phind, Brave AI Search, SearXNG, Fooocus, InvokeAI, AUTOMATIC1111 WebUI, LTX-Video, Open-Sora, LangGraph, AutoGen
+
+Açık kaynak durumu — açık kayıt: 155
+AdCreative.ai, AI Fiesta, AIVA, Akkio, Anara, Augment Code, Auphonic, Bardeen, Base44, Blackbox AI, Bolt.new, Boomy, Botpress, Brisk Teaching, Canva, CapCut, Captions, ChatPDF, Claude Code, Clipdrop, CodeRabbit, Connected Papers, Consensus, Copy.ai, Coursebox, DALL-E, Dataiku, DataRobot, Decktopus, DeepL, DeepSeek, Designs.ai, Devin, Duck.ai, Duolingo Max, Dzine, Elicit, ELSA Speak, Exa, Figma, Fireflies.ai, Framer, Freepik AI, Gauth, Gemini Code Assist, getimg.ai, Google Flow, Grammarly, Gumloop, H2O.ai, Hex, HubSpot Breeze, Humata, HyperWrite, Hypotenuse AI, Intercom Fin, InVideo AI, Jasper, Julius AI, Kagi Assistant, Khanmigo, Khroma, Kits AI, Kling AI, Knowt, Krisp, Le Chat, Lex, Lindy, Litmaps, Looka, Lovable, LOVO AI, Luma AI, MagicSchool, Make, Mathway, Meshy, Microsoft Copilot, Microsoft Designer, Moises, Murf AI, Napkin AI, NightCafe, NotebookLM, Notion AI, NovelAI, Obviously AI, Ocoya, OpusClip, Otter.ai, Photoroom, Pi, Pictory, Pitch, Pixlr, Playground, Plus AI, Poe, Polymer, Praktika, Predis.ai, Presentations.AI, Prezi AI, Qodo, Question.AI, QuillBot, Quizlet, Qwen Chat, Recraft, Relevance AI, Relume, Replit, ResearchRabbit, Rows AI, Runway, Rytr, SciSpace, Scite, SlidesAI, Sora, Soundraw, Speak, Speechify, Sudowrite, Surfer SEO, Talkpal, Tidio Lyro, Trae, Uizard, v0, VEED, Voiceflow, Windsurf, Wolfram Alpha, Wordtune, Writer, Writesonic, You.com, Zapier, Character.AI, LALAL.AI, Draw Things, Topaz Labs AI, Luminar Neo, Remove.bg, Jenni AI, Hemingway Editor, ProWritingAid, Copysmith, Phind, Tavily, Brave AI Search, Google Veo, Kiro
+
+Alternatif — açık kayıt: 0
+
+
+Kullanım limiti — açık kayıt: 45
 AI Fiesta, AISEO, Akkio, Alli AI, Anara, Brisk Teaching, Coursebox, Dataiku, DataRobot, Decktopus, Designs.ai, Duolingo Max, Dzine, ELSA Speak, Gauth, H2O.ai, Hex, HubSpot Breeze, Langflow, Le Chat, MagicSchool, Mathway, Obviously AI, Photomath, Plus AI, Polymer, Praktika, Prezi AI, Question.AI, Rows AI, Speak, Wolfram Alpha, Topaz Labs AI, Luminar Neo, Hemingway Editor, Copysmith, Brave AI Search, Fooocus, InvokeAI, AUTOMATIC1111 WebUI, Open-Sora, Goose, LangGraph, AutoGen, Haystack
 
-Ücretsiz erişim uyuşmazlığı: 0 → 0
-Tamamlandı
+Dezavantaj — açık kayıt: 17
+Anara, Coursebox, Dzine, Gauth, HubSpot Breeze, Khroma, MagicSchool, Obviously AI, Polymer, Question.AI, Rows AI, Brave AI Search, InvokeAI, AUTOMATIC1111 WebUI, Open-Sora, LangGraph, AutoGen
 
-API uyuşmazlığı: 5 → 0
-Tamamlandı
+API çelişkisi — açık kayıt: 0
 
-Ürün bağlantısı eksik: 0 → 0
-Tamamlandı
 
-Yalnız kategorisi ortak alternatif: 0 → 0
-Tamamlandı
-
-Ortak görev alternatifi eksik: 3 → 3
-DeepL, Khroma, Meshy
-
-Ürün sürümü, plan kapsamı ve yerel model yapılandırması kartta belirtilir. Sayısal işlem kotası ve yerel donanım ihtiyacı farklı ölçülerdir. Ham kayıtlar KAYNAK_SATIRLARI.json içindedir.
+Ücretsiz erişim çelişkisi — açık kayıt: 0

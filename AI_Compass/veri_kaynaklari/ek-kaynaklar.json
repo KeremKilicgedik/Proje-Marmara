@@ -108,7 +108,7 @@
     "url": "https://globalaiproductindex.com/dataset/globalaiproductindex-products.json",
     "file": "Global-AI-Product-Index.json",
     "license": "CC BY 4.0",
-    "sha256": "1202839ce498882b0416d3d63ffade6910192f7ce4340d1b58fcc2dd9b461893",
+    "sha256": "9d4c8d6f2bf0ddf3add77a4ebbc6548686332201f878ef2314cc4fa800b4b9c9",
     "retrieved": "2026-12-05"
   },
   {
@@ -116,7 +116,7 @@
     "url": "https://github.com/autoventure-projects/ai-tools-dataset",
     "file": "AutoVenture.json",
     "license": "CC BY 4.0",
-    "sha256": "2ceb85a8c9cc852a5ff915b46b0b1ffee96b95616b7eadb53faaf287b61a5461",
+    "sha256": "f54052182f4f3c0f638dd0a3aa8d6078a24961f49970037fe5a94166b25af4f2",
     "retrieved": "2026-12-05"
   },
   {
@@ -172,7 +172,7 @@
     "url": "https://github.com/kritagyadubey/awesome-tools",
     "file": "alan-kaynagi-7.json",
     "license": "MIT",
-    "sha256": "ba481387b6ae304faba8e70167be22cb53b96c50c38abca6da8e446ce68cedba",
+    "sha256": "36158350c0c398c7de89b080637d894a84c7512e791f19009c435ae902cfdd77",
     "retrieved": "2026-12-05"
   },
   {
@@ -181,6 +181,22 @@
     "file": "alan-kaynagi-8.json",
     "license": "CC BY 4.0",
     "sha256": "0bc0a697babdbd57d472622644ca728973186b4e9127ba22c880d7d61642489f",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Tarek Masryo · GenAI Tools",
+    "url": "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data",
+    "file": "genai-tools-2025.json",
+    "license": "CC BY 4.0",
+    "retrieved": "2026-12-05",
+    "sha256": "8111a1127eb0d0cda9a36c6e2a4d3a1d08a5efe366dbeac34a68bb11d0daeb18"
+  },
+  {
+    "name": "Wikidata · ürün alanları",
+    "url": "https://query.wikidata.org/",
+    "file": "wikidata-urun-alanlari.json",
+    "license": "CC0 1.0",
+    "sha256": "458bffb06f1d482fee0caaca319865e94a46522981731e72759b35eca55cec37",
     "retrieved": "2026-12-05"
   }
 ]

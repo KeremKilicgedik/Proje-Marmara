@@ -8,7 +8,7 @@
 
 Şekildeki F1–F9 kodları, gereksinim belgesindeki işlemlerle aynı sırada.
 
-Kullanıcı aracın adını biliyorsa katalogda doğrudan arayabilir. Aklında belirli bir araç yoksa kullanım amacına ve ücret tercihine göre öneri alabilir ya da kullandığı aracın ücretsiz alternatiflerine bakabilir. Karar verirken 2–4 aracı karşılaştırabilir, rehberleri açabilir ve kendi tarayıcısında favori veya puan kaydedebilir.
+Kullanıcı aracın adını biliyorsa katalogda doğrudan arayabilir. Aklında belirli bir araç yoksa kullanım amacına ve ücret tercihine göre öneri alabilir ya da kullandığı aracın ücretsiz alternatiflerine bakabilir. Karar verirken en az iki aracı karşılaştırabilir, rehberleri açabilir ve kendi tarayıcısında favori veya puan kaydedebilir.
 
 ## Aktivite diyagramı
 
@@ -23,10 +23,7 @@ flowchart TD
     F --> G{Kullanıcı ne yapmak istiyor?}
     G -->|Bir aracı incelemek| H[Rehberi ve resmî site bağlantısını göster]
     G -->|Araçları karşılaştırmak| I[Karşılaştırılacak araçları seç]
-    I --> J{Beşinci araç eklenmek istendi mi?}
-    J -->|Evet| K[Dört araç sınırını bildir ve ilk dört seçimi koru]
-    K --> I
-    J -->|Hayır| L{En az iki farklı araç seçildi mi?}
+    I --> L{En az iki farklı araç seçildi mi?}
     L -->|Hayır| M[İkinci bir araç seçilmesini iste]
     M --> I
     L -->|Evet| N[Seçilen araçları aynı tabloda göster]
@@ -34,7 +31,7 @@ flowchart TD
     N --> O
 ```
 
-Kullanıcı tercihlerini seçtiğinde uygulama bu koşullara uyan araçları arar. Eşleşme varsa gerekçesini gösterir, yoksa seçimleri ekranda tutar ve kullanıcının yeniden denemesine izin verir. Karşılaştırma iki araçla açılır ve beşinci araç eklenmek istendiğinde ilk dört seçim korunur.
+Kullanıcı tercihlerini seçtiğinde uygulama bu koşullara uyan araçları arar. Eşleşme varsa gerekçesini gösterir, yoksa seçimleri ekranda tutar ve kullanıcının yeniden denemesine izin verir. Karşılaştırma iki araçla açılır ve sabit bir üst sınır uygulanmaz.
 
 ## Sınıf diyagramı
 

@@ -1,0 +1,148 @@
+{
+  "source": "Wikidata · ürün alanları",
+  "url": "https://query.wikidata.org/",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "properties": [
+    "P856",
+    "P275",
+    "P306"
+  ],
+  "retrieved": "2026-12-05",
+  "records": {
+    "AI-031": [
+      {
+        "url": "https://civitai.com",
+        "item": "http://www.wikidata.org/entity/Q131416873",
+        "itemLabel": "Civitai",
+        "licenseLabel": "Apache License 2.0"
+      }
+    ],
+    "AI-242": [
+      {
+        "url": "https://www.warp.dev/",
+        "item": "http://www.wikidata.org/entity/Q123757936",
+        "itemLabel": "Warp",
+        "osLabel": "macOS"
+      },
+      {
+        "url": "https://www.warp.dev/",
+        "item": "http://www.wikidata.org/entity/Q123757936",
+        "itemLabel": "Warp",
+        "licenseLabel": "GNU Affero General Public License, version 3.0 or later"
+      },
+      {
+        "url": "https://www.warp.dev/",
+        "item": "http://www.wikidata.org/entity/Q123757936",
+        "itemLabel": "Warp",
+        "osLabel": "Linux"
+      }
+    ],
+    "AI-062": [
+      {
+        "url": "https://www.figma.com",
+        "item": "http://www.wikidata.org/entity/Q96186334",
+        "itemLabel": "Figma",
+        "osLabel": "Q48493"
+      },
+      {
+        "url": "https://www.figma.com",
+        "item": "http://www.wikidata.org/entity/Q96186334",
+        "itemLabel": "Figma",
+        "osLabel": "Android"
+      },
+      {
+        "url": "https://www.figma.com",
+        "item": "http://www.wikidata.org/entity/Q96186334",
+        "itemLabel": "Figma",
+        "osLabel": "Linux"
+      },
+      {
+        "url": "https://www.figma.com",
+        "item": "http://www.wikidata.org/entity/Q96186334",
+        "itemLabel": "Figma",
+        "osLabel": "Microsoft Windows"
+      },
+      {
+        "url": "https://www.figma.com",
+        "item": "http://www.wikidata.org/entity/Q96186334",
+        "itemLabel": "Figma",
+        "osLabel": "macOS"
+      }
+    ],
+    "AI-077": [
+      {
+        "url": "https://grok.com",
+        "item": "http://www.wikidata.org/entity/Q123361035",
+        "itemLabel": "Grok",
+        "osLabel": "Q48493"
+      },
+      {
+        "url": "https://grok.com",
+        "item": "http://www.wikidata.org/entity/Q123361035",
+        "itemLabel": "Grok",
+        "osLabel": "Android"
+      },
+      {
+        "url": "https://grok.com",
+        "item": "http://www.wikidata.org/entity/Q123361035",
+        "itemLabel": "Grok",
+        "licenseLabel": "proprietary license"
+      }
+    ],
+    "AI-103": [
+      {
+        "url": "https://languagetool.org",
+        "item": "http://www.wikidata.org/entity/Q15991270",
+        "itemLabel": "LanguageTool",
+        "osLabel": "Q48493"
+      },
+      {
+        "url": "https://languagetool.org",
+        "item": "http://www.wikidata.org/entity/Q15991270",
+        "itemLabel": "LanguageTool",
+        "osLabel": "Android"
+      },
+      {
+        "url": "https://languagetool.org",
+        "item": "http://www.wikidata.org/entity/Q15991270",
+        "itemLabel": "LanguageTool",
+        "osLabel": "Linux"
+      },
+      {
+        "url": "https://languagetool.org",
+        "item": "http://www.wikidata.org/entity/Q15991270",
+        "itemLabel": "LanguageTool",
+        "osLabel": "Microsoft Windows"
+      },
+      {
+        "url": "https://languagetool.org",
+        "item": "http://www.wikidata.org/entity/Q15991270",
+        "itemLabel": "LanguageTool",
+        "osLabel": "macOS"
+      },
+      {
+        "url": "https://languagetool.org",
+        "item": "http://www.wikidata.org/entity/Q15991270",
+        "itemLabel": "LanguageTool",
+        "licenseLabel": "GNU Lesser General Public License, version 2.1 or later"
+      }
+    ],
+    "AI-096": [
+      {
+        "url": "https://kimi.com",
+        "item": "http://www.wikidata.org/entity/Q131993396",
+        "itemLabel": "Kimi",
+        "licenseLabel": "proprietary license"
+      }
+    ],
+    "AI-136": [
+      {
+        "url": "https://photomath.net",
+        "item": "http://www.wikidata.org/entity/Q29364554",
+        "itemLabel": "Photomath",
+        "licenseLabel": "proprietary license"
+      }
+    ]
+  }
+}

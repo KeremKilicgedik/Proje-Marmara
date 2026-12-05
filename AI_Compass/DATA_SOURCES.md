@@ -127,3 +127,11 @@ API karşılaştırmasında seçilen evet/hayır değeri mevcut açık veri sat�
 - DALL-E · DALL·E 2 ve 3, 12 Mayıs 2026’da OpenAI API’sinden kaldırıldı. Bu kart eski modelleri anlatır. https://developers.openai.com/api/docs/deprecations
 - Gemini Code Assist · 18 Haziran 2026’da bireysel, Google AI Pro ve Ultra hesaplarının IDE eklentileri ve Gemini CLI üzerinden erişimi sona erdi. Standard ve Enterprise ayrı bir takvime tabi. https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals
 - Flowise · Flowise ekibi 29 Temmuz 2026’da yeni özellik geliştirmeyi durdurdu. Açık kaynak kodla kendi kurulumunu sürdürmek mümkün. https://flowiseai.com/sunset
+
+## Karşılaştırma alanlarının kapsamı
+
+Tarek Masryo, GenAI Tools & Platforms (2025), CC BY 4.0. https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data · https://creativecommons.org/licenses/by/4.0/. Araç adı ve ürün adresi eşleşen satırlar seçildi. API ve açık kaynak sınıflandırması veri setinin 2025 sürümüne aittir. Kod, model ağırlıkları ve barındırılan ürünün lisansı farklı olabilir. Orijinal satırlar veri_kaynaklari/genai-tools-2025.json içindedir.
+
+Özellikler kayıtların özellik listelerinden ve araca özgü işlev açıklamalarından seçilip kısaltıldı. Teknik alanlar için kanıt bulunmadığında değer boş kalır. Katalog dışı alternatifler etiketlidir: Khroma için Awesome Tools içindeki Coolors, Meshy için Global AI Product Index içindeki Tripo AI. DeepL ile QuillBot ve Notion AI eşleşmesi ComparEdge içindeki çeviri özelliğine dayanır.
+
+Wikidata · https://www.wikidata.org/wiki/Wikidata:Licensing · CC0. Ürün adı ve resmî alan adı eşleştirildi. Lisans (P275) ve işletim sistemi (P306) ifadeleri açıkça kayıtlı olduğunda kullanıldı. Saklanan satırlar ve varlık adresleri veri_kaynaklari/wikidata-urun-alanlari.json dosyasındadır.

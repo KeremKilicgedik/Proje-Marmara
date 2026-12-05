@@ -2,3 +2,6 @@ ZIP’i tamamen çıkarıp ONIZLEME.html dosyasını açın.
 Sunuculu kullanım: python server.py, ardından http://localhost:8000.
 Önizlemeyi yeniden oluşturmak için python onizleme_olustur.py kullanın.
 Karşılaştırma en az iki araçla çalışır ve üst sınırı yoktur. Kaynaklar ve lisanslar DATA_SOURCES.md dosyasındadır.
+
+Kişisel puan ve notlar tarayıcıda kalır. Farklı bir tarayıcı, adres veya dosya yolu ayrı bir kayıt alanı kullanabilir.
+Final tarayıcı testleri: ZIP klasöründe Node.js ile npm install --no-save --package-lock=false playwright@1.62.1, ardından npx playwright install chromium ve node tests/catalog.cjs. GitHub deposunda aynı test için kökten npm ci ve npm run test:catalog kullanılır.

@@ -14,14 +14,16 @@
       "OuterSpacee",
       "AITrendTool",
       "AI Tool Compass",
-      "CostKite"
+      "CostKite",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://costkite.com/data"
+      "https://costkite.com/data",
+      "https://globalaiproductindex.com/products/activepieces/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -29,8 +31,16 @@
     "platform": "Web",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Combine agents and automation flows in one workspace",
+      "EN · Connect app actions through integrations and MCP",
+      "EN · Route support triage, invoice intake and lead handling through flows"
+    ],
+    "catalog_features_en": [
+      "Combine agents and automation flows in one workspace",
+      "Connect app actions through integrations and MCP",
+      "Route support triage, invoice intake and lead handling through flows"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -174,6 +184,9 @@
         "AGIPicks",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -228,8 +241,12 @@
     "platform": "web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Reklam görselleri ve video taslakları"
+    ],
+    "catalog_features_en": [
+      "Ad image and video generation"
+    ],
     "plans": [
       {
         "plan": "Starter Plans",
@@ -376,6 +393,9 @@
         "AI Tool Compass"
       ],
       "advantages": [
+        "AITrendTool"
+      ],
+      "features": [
         "AITrendTool"
       ]
     },
@@ -621,14 +641,16 @@
       "TiorAI",
       "OuterSpacee",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/tioraicom/ai-tools-dataset",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/adobe-podcast/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -636,8 +658,14 @@
     "platform": "Web",
     "api_available": false,
     "open_source": false,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Arka plan gürültüsünü azaltma",
+      "Video düzenleme"
+    ],
+    "catalog_features_en": [
+      "Background noise reduction",
+      "Video editing"
+    ],
     "plans": [
       {
         "plan": "Free plan",
@@ -744,6 +772,10 @@
       ],
       "advantages": [
         "OuterSpacee"
+      ],
+      "features": [
+        "TiorAI",
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -794,8 +826,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Tek abonelikle birden fazla asistana erişim"
+    ],
+    "catalog_features_en": [
+      "Multiple assistants in one subscription"
+    ],
     "plans": [
       {
         "plan": "Gemini",
@@ -939,6 +975,9 @@
       ],
       "advantages": [
         "AIToolBuzz · Devadigax"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -987,8 +1026,12 @@
     "platform": "Web",
     "api_available": false,
     "open_source": false,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Metni seslendirme"
+    ],
+    "catalog_features_en": [
+      "Text to speech"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -1127,6 +1170,9 @@
       ],
       "limits": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "TiorAI"
       ]
     },
     "advantages_en": [
@@ -1179,8 +1225,12 @@
     "platform": "CLI",
     "api_available": false,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Terminalde kodlama yardımı"
+    ],
+    "catalog_features_en": [
+      "Coding assistance in the terminal"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -1232,6 +1282,9 @@
       ],
       "limits": [
         "Baipiaoji"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -1284,8 +1337,12 @@
     "platform": "Web",
     "api_available": false,
     "open_source": false,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Arama motorlarına yönelik metin üretimi"
+    ],
+    "catalog_features_en": [
+      "Search-oriented content generation"
+    ],
     "plans": [
       {
         "plan": "Entry",
@@ -1372,6 +1429,9 @@
       ],
       "advantages": [
         "TiorAI"
+      ],
+      "features": [
+        "TiorAI"
       ]
     },
     "advantages_en": [
@@ -1422,8 +1482,12 @@
     "platform": "web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Müzik üretimi"
+    ],
+    "catalog_features_en": [
+      "Music generation"
+    ],
     "plans": [
       {
         "plan": "Free, Forever",
@@ -1556,6 +1620,9 @@
         "AGIPicks",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "eudk"
       ]
     },
     "advantages_en": [
@@ -1595,12 +1662,14 @@
     "sources": [
       "AGIPicks",
       "AIToolBuzz · Devadigax",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/akkio/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -1608,8 +1677,16 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Chat-based data exploration and reporting",
+      "EN · No-code predictive modeling such as forecasting and lead scoring",
+      "EN · Integrations with spreadsheets, databases, and ad platforms"
+    ],
+    "catalog_features_en": [
+      "Chat-based data exploration and reporting",
+      "No-code predictive modeling such as forecasting and lead scoring",
+      "Integrations with spreadsheets, databases, and ad platforms"
+    ],
     "plans": [
       {
         "plan": "Enterprise AI Analytics Platform",
@@ -1673,6 +1750,9 @@
       ],
       "advantages": [
         "AIToolBuzz · Devadigax"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -1717,8 +1797,12 @@
     "platform": "Web",
     "api_available": false,
     "open_source": false,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Anahtar kelime araştırması ve içerik optimizasyonu"
+    ],
+    "catalog_features_en": [
+      "Keyword research and content optimization"
+    ],
     "plans": [
       {
         "plan": "Business",
@@ -1819,6 +1903,9 @@
       ],
       "advantages": [
         "TiorAI"
+      ],
+      "features": [
+        "TiorAI"
       ]
     },
     "advantages_en": [
@@ -1854,21 +1941,29 @@
     "sources": [
       "OuterSpacee",
       "AITrendTool",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Tarek Masryo · GenAI Tools",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data",
+      "https://globalaiproductindex.com/products/amazon-q-developer/"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
     "platform": "Desktop",
     "api_available": false,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": false,
+    "catalog_features_tr": [
+      "Kod tamamlama"
+    ],
+    "catalog_features_en": [
+      "Code completion"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -1929,6 +2024,12 @@
       "advantages": [
         "OuterSpacee",
         "AITrendTool"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -1980,8 +2081,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Belgeden bilgi çıkarma"
+    ],
+    "catalog_features_en": [
+      "Information extraction from documents"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -2107,6 +2212,9 @@
         "AIToolBuzz · Devadigax",
         "AGIPicks",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -2151,8 +2259,12 @@
     "platform": "Web · API",
     "api_available": true,
     "open_source": false,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Satış e-postalarını otomatikleştirme"
+    ],
+    "catalog_features_en": [
+      "Sales email automation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -2306,6 +2418,9 @@
       "advantages": [
         "TiorAI",
         "AGIPicks"
+      ],
+      "features": [
+        "TiorAI"
       ]
     },
     "advantages_en": [
@@ -2347,12 +2462,14 @@
     "sources": [
       "CodingPlans",
       "AITrendTool",
-      "CostKite"
+      "CostKite",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://codingplans.dev/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://costkite.com/data"
+      "https://costkite.com/data",
+      "https://globalaiproductindex.com/products/augment-code/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -2360,8 +2477,12 @@
     "platform": "extension · cli · web · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Kod tamamlama"
+    ],
+    "catalog_features_en": [
+      "Code completion"
+    ],
     "plans": [
       {
         "plan": "Augment Standard",
@@ -2510,6 +2631,9 @@
       ],
       "advantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -2566,8 +2690,16 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Background noise and reverb reduction",
+      "EN · Automatic balancing of speech and music levels",
+      "EN · Automated publishing and file-transfer integrations"
+    ],
+    "catalog_features_en": [
+      "Background noise and reverb reduction",
+      "Automatic balancing of speech and music levels",
+      "Automated publishing and file-transfer integrations"
+    ],
     "plans": [
       {
         "plan": "Auphonic Free",
@@ -2715,6 +2847,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -2755,13 +2890,15 @@
       "AGIPicks",
       "AITrendTool",
       "AI Tool Compass",
-      "CostKite"
+      "CostKite",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://costkite.com/data"
+      "https://costkite.com/data",
+      "https://globalaiproductindex.com/products/bardeen/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -2769,8 +2906,16 @@
     "platform": "extension · web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Extract leads with configurable web scrapers",
+      "EN · Research and qualify prospects with AI",
+      "EN · Export enriched leads to CSV and connected business tools"
+    ],
+    "catalog_features_en": [
+      "Extract leads with configurable web scrapers",
+      "Research and qualify prospects with AI",
+      "Export enriched leads to CSV and connected business tools"
+    ],
     "plans": [
       {
         "plan": "Basic",
@@ -2915,6 +3060,9 @@
       ],
       "advantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -2953,13 +3101,15 @@
       "AGIPicks",
       "AITrendTool",
       "Kuponaut",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://github.com/kuponaut/awesome-ai-tool-pricing",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://globalaiproductindex.com/products/base44/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -2967,8 +3117,16 @@
     "platform": "web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Generates complete web apps from natural-language prompts",
+      "EN · Built-in database, authentication, and hosting",
+      "EN · Conversational editing to iterate on generated apps"
+    ],
+    "catalog_features_en": [
+      "Generates complete web apps from natural-language prompts",
+      "Built-in database, authentication, and hosting",
+      "Conversational editing to iterate on generated apps"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -3164,6 +3322,9 @@
       "advantages": [
         "AITrendTool",
         "AGIPicks"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -3431,8 +3592,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": false,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "E-posta bülteni hazırlama"
+    ],
+    "catalog_features_en": [
+      "Newsletter creation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -3587,6 +3752,9 @@
         "TiorAI",
         "AGIPicks",
         "AITrendTool"
+      ],
+      "features": [
+        "TiorAI"
       ]
     },
     "api_conflict": false,
@@ -3633,8 +3801,12 @@
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Multi-agent coding tasks"
+    ],
+    "catalog_features_tr": [
+      "Kodlama görevini birden fazla ajana verme"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
@@ -3695,6 +3867,9 @@
         "AI Tool Compass"
       ],
       "disadvantages": [
+        "AITrendTool"
+      ],
+      "features": [
         "AITrendTool"
       ]
     },
@@ -4035,8 +4210,12 @@
     "platform": "web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Müzik üretimi"
+    ],
+    "catalog_features_en": [
+      "Music generation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -4156,6 +4335,9 @@
       ],
       "advantages": [
         "eudk"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -4484,8 +4666,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Öğrenci yazılarını inceleme"
+    ],
+    "catalog_features_en": [
+      "Review of student writing"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -4579,6 +4765,9 @@
       ],
       "disadvantages": [
         "AGIPicks"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -4615,14 +4804,16 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/canva"
+      "https://baipiaoji.com/en/tools/canva",
+      "https://globalaiproductindex.com/products/canva/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -4630,8 +4821,14 @@
     "platform": "web · mobile · desktop",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görsel üretimi",
+      "Arka planı kaldırma"
+    ],
+    "catalog_features_en": [
+      "Image generation",
+      "Background removal"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -4789,6 +4986,10 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "AITrendTool",
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -5056,12 +5257,14 @@
     "sources": [
       "AGIPicks",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/captions/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -5069,8 +5272,16 @@
     "platform": "web · desktop · mobile · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Automatic animated captions for spoken video",
+      "EN · AI editing including filler-word removal and eye-contact correction",
+      "EN · AI dubbing and translation into many languages"
+    ],
+    "catalog_features_en": [
+      "Automatic animated captions for spoken video",
+      "AI editing including filler-word removal and eye-contact correction",
+      "AI dubbing and translation into many languages"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -5237,6 +5448,9 @@
       ],
       "advantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -5280,7 +5494,8 @@
       "CodingPlans",
       "GeekInData",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -5290,14 +5505,15 @@
       "https://codingplans.dev/data/",
       "https://ai.geekindata.com/data",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://ai.geekindata.com/data; https://codingplans.dev/data/; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web · Desktop",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Metin üretme",
       "Kodlama desteği",
@@ -5618,6 +5834,9 @@
         "CodingPlans",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -5672,8 +5891,12 @@
     "platform": null,
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "PDF içeriği hakkında soru yanıtlama"
+    ],
+    "catalog_features_en": [
+      "Questions about PDF content"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -5769,6 +5992,9 @@
         "AIToolBuzz · Devadigax",
         "AGIPicks",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -5812,23 +6038,29 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Wikidata · ürün alanları"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/civitai"
+      "https://baipiaoji.com/en/tools/civitai",
+      "https://www.wikidata.org/entity/Q131416873"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://baipiaoji.com/en/tools/civitai",
     "platform": "web · api",
     "api_available": true,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": true,
+    "catalog_features_tr": [
+      "Görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Image generation"
+    ],
     "plans": [
       {
         "plan": "Bronze",
@@ -5967,6 +6199,12 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "eudk"
+      ],
+      "open_source": [
+        "Wikidata · ürün alanları"
       ]
     },
     "advantages_en": [
@@ -6011,7 +6249,8 @@
       "CodingPlans",
       "GeekInData",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -6021,14 +6260,15 @@
       "https://codingplans.dev/data/",
       "https://ai.geekindata.com/data",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://ai.geekindata.com/data; https://codingplans.dev/data/; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web · Desktop",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Long context (200K tokens)",
       "Belge analizi",
@@ -6277,6 +6517,9 @@
         "CodingPlans",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -6335,8 +6578,16 @@
     "platform": "CLI · Desktop",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Terminal-native agent that edits files and runs commands",
+      "EN · Codebase understanding across large repositories",
+      "EN · Test running and iterative fixing until tasks pass"
+    ],
+    "catalog_features_en": [
+      "Terminal-native agent that edits files and runs commands",
+      "Codebase understanding across large repositories",
+      "Test running and iterative fixing until tasks pass"
+    ],
     "plans": [
       {
         "plan": "Pro",
@@ -6490,6 +6741,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -6533,14 +6787,16 @@
       "OuterSpacee",
       "CodingPlans",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://codingplans.dev/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/cline/"
     ],
     "free_plan": null,
     "access_status": "software",
@@ -6548,8 +6804,16 @@
     "platform": "Desktop",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Autonomous file editing with human-in-the-loop approvals",
+      "EN · Terminal command execution and browser use",
+      "EN · Model Context Protocol support for custom tools"
+    ],
+    "catalog_features_en": [
+      "Autonomous file editing with human-in-the-loop approvals",
+      "Terminal command execution and browser use",
+      "Model Context Protocol support for custom tools"
+    ],
     "plans": [
       {
         "plan": "Cline Open Source",
@@ -6669,6 +6933,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -6723,8 +6990,14 @@
     "platform": null,
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Arka planı kaldırma",
+      "Çözünürlük yükseltme"
+    ],
+    "catalog_features_en": [
+      "Background removal",
+      "Upscaling"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -6827,6 +7100,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -6870,14 +7146,16 @@
       "AITrendTool",
       "AI Tool Compass",
       "CostKite",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://costkite.com/data",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://globalaiproductindex.com/products/coderabbit/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -6885,8 +7163,16 @@
     "platform": "web · extension · cli · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Automated pull-request reviews and summaries",
+      "EN · Line-by-line, context-aware suggestions",
+      "EN · GitHub and GitLab integration"
+    ],
+    "catalog_features_en": [
+      "Automated pull-request reviews and summaries",
+      "Line-by-line, context-aware suggestions",
+      "GitHub and GitLab integration"
+    ],
     "plans": [
       {
         "plan": "Essentials",
@@ -7032,6 +7318,9 @@
       ],
       "disadvantages": [
         "CostKite"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -7089,9 +7378,13 @@
     "access_evidence": "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": true,
+    "catalog_features_tr": [
+      "Yazılım geliştirme görevleri için kodlama ajanı"
+    ],
+    "catalog_features_en": [
+      "Coding agent for development tasks"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -7157,6 +7450,12 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "OuterSpacee"
+      ],
+      "open_source": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -7181,7 +7480,11 @@
       "AI-033": "category_and_task",
       "AI-241": "category_and_task",
       "AI-243": "category_and_task"
-    }
+    },
+    "open_source_scope": [
+      "Komut satırı istemcisi",
+      "CLI client"
+    ]
   },
   {
     "id": "AI-038",
@@ -7201,8 +7504,12 @@
       "https://aitoolcompass.net/data",
       "https://www.nature.com/articles/s44400-026-00126-3/tables/3"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Graph of related papers"
+    ],
+    "catalog_features_tr": [
+      "İlişkili yayınları grafik üzerinde gösterme"
+    ],
     "free_plan": false,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -7239,6 +7546,9 @@
       ],
       "limits": [
         "Roberts et al. · Literature Tools"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "logo": "assets/logos/AI-038-catalog.svg",
@@ -7535,8 +7845,12 @@
     "platform": "Desktop",
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Geliştirme ortamında kod yardımı"
+    ],
+    "catalog_features_en": [
+      "In-IDE coding assistance"
+    ],
     "plans": [
       {
         "plan": "Continue Open Source",
@@ -7617,6 +7931,9 @@
         "CodingPlans"
       ],
       "advantages": [
+        "OuterSpacee"
+      ],
+      "features": [
         "OuterSpacee"
       ]
     },
@@ -7929,8 +8246,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Çevrimiçi ders hazırlama"
+    ],
+    "catalog_features_en": [
+      "Online course creation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -8053,6 +8374,9 @@
       "advantages": [
         "AIToolBuzz · Devadigax",
         "AGIPicks"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -8297,7 +8621,8 @@
       "CodingPlans",
       "AITrendTool",
       "AI Tool Compass",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -8307,14 +8632,15 @@
       "https://codingplans.dev/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://codingplans.dev/data/; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Desktop",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "AI code generation",
       "Codebase context",
@@ -8606,6 +8932,9 @@
         "CodingPlans",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "api_conflict": false,
@@ -8794,11 +9123,13 @@
     "description_source": "https://aitoolcompass.net/data",
     "sources": [
       "AGIPicks",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/dataiku/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -8806,8 +9137,16 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Flow graphs connect datasets and transformation recipes",
+      "EN · Visual, SQL and Python recipes for data preparation",
+      "EN · Machine learning and generative AI tools in shared projects"
+    ],
+    "catalog_features_en": [
+      "Flow graphs connect datasets and transformation recipes",
+      "Visual, SQL and Python recipes for data preparation",
+      "Machine learning and generative AI tools in shared projects"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -8850,6 +9189,9 @@
       ],
       "advantages": [
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -9024,8 +9366,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Slayt düzenlerinden sunum oluşturma"
+    ],
+    "catalog_features_en": [
+      "Presentation creation from slide layouts"
+    ],
     "plans": [
       {
         "plan": "Pro",
@@ -9120,6 +9466,9 @@
       ],
       "advantages": [
         "UgliAI Hub"
+      ],
+      "features": [
+        "UgliAI Hub"
       ]
     },
     "advantages_en": [
@@ -9157,14 +9506,16 @@
       "AITrendTool",
       "AI Tool Compass",
       "AMPM-AIOPS 問問貓",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
-      "https://baipiaoji.com/en/tools/deepl"
+      "https://baipiaoji.com/en/tools/deepl",
+      "https://globalaiproductindex.com/products/deepl/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -9172,8 +9523,16 @@
     "platform": "web · desktop · mobile · api · extension",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · High-quality neural translation across 30+ languages",
+      "EN · Document translation preserving formatting",
+      "EN · DeepL Write for grammar and style improvement"
+    ],
+    "catalog_features_en": [
+      "High-quality neural translation across 30+ languages",
+      "Document translation preserving formatting",
+      "DeepL Write for grammar and style improvement"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -9198,7 +9557,10 @@
     "price_source": "https://aitoolcompass.net/data",
     "official_sources": [],
     "website": "https://www.deepl.com/translator",
-    "alternatives": [],
+    "alternatives": [
+      "AI-153",
+      "AI-129"
+    ],
     "statistics_id": "AI-049",
     "has_survey_statistics": false,
     "detail_level": "detailed",
@@ -9310,6 +9672,12 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "alternatives": [
+        "ComparEdge"
       ]
     },
     "advantages_en": [
@@ -9332,7 +9700,22 @@
       "tr": "Free · Reported 50,000 characters of text translation per month (AITrendTool, 2026-07-06)\nPro Individual · Reported 300,000 characters/month of text translation (AITrendTool, 2026-07-06)\nPro Team · Reported 1,000,000 characters per user per month (AITrendTool, 2026-07-06)",
       "en": "Free · Reported 50,000 characters of text translation per month (AITrendTool, 2026-07-06)\nPro Individual · Reported 300,000 characters/month of text translation (AITrendTool, 2026-07-06)\nPro Team · Reported 1,000,000 characters per user per month (AITrendTool, 2026-07-06)"
     },
-    "alternative_basis": {}
+    "alternative_basis": {
+      "AI-153": "task",
+      "AI-129": "task"
+    },
+    "alternative_evidence": {
+      "AI-153": {
+        "source": "ComparEdge",
+        "record_id": "AI-153",
+        "field": "features"
+      },
+      "AI-129": {
+        "source": "ComparEdge",
+        "record_id": "AI-129",
+        "field": "features"
+      }
+    }
   },
   {
     "name": "DeepSeek",
@@ -9526,7 +9909,8 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "Activepieces · Descript"
+      "Activepieces · Descript",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -9535,14 +9919,15 @@
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://github.com/activepieces/activepieces/blob/main/packages/pieces/community/descript/src/i18n/translation.json"
+      "https://github.com/activepieces/activepieces/blob/main/packages/pieces/community/descript/src/i18n/translation.json",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Desktop",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Text-based editing",
       "Overdub voice cloning",
@@ -9749,6 +10134,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "api_conflict": false,
@@ -9793,12 +10181,14 @@
     "sources": [
       "AGIPicks",
       "AIToolBuzz · Devadigax",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "AutoVenture"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://github.com/autoventure-projects/ai-tools-dataset"
     ],
     "free_plan": false,
     "access_status": null,
@@ -9806,8 +10196,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Logo, video ve reklam bandı tasarımı"
+    ],
+    "catalog_features_en": [
+      "Logo, video and banner design"
+    ],
     "plans": [
       {
         "plan": "Go",
@@ -9918,6 +10312,9 @@
       ],
       "advantages": [
         "AIToolBuzz · Devadigax"
+      ],
+      "features": [
+        "AutoVenture"
       ]
     },
     "advantages_en": [
@@ -10257,8 +10654,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Dil modeli uygulamaları geliştirme"
+    ],
+    "catalog_features_en": [
+      "LLM application development"
+    ],
     "plans": [
       {
         "plan": "Sandbox",
@@ -10389,6 +10790,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -10439,8 +10843,12 @@
     "platform": "Web",
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Gizlilik odaklı sohbet"
+    ],
+    "catalog_features_en": [
+      "Privacy-focused chat"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -10487,6 +10895,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -10529,8 +10940,12 @@
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
       "https://aitoolcompass.net/data"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Personalized language lessons"
+    ],
+    "catalog_features_tr": [
+      "Kişiselleştirilmiş dil dersleri"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -10586,6 +11001,9 @@
       ],
       "disadvantages": [
         "AI Tool Compass"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "logo": "assets/logos/AI-056.svg",
@@ -10648,8 +11066,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Image generation"
+    ],
     "plans": [
       {
         "plan": "Beginner",
@@ -10804,6 +11226,9 @@
       ],
       "advantages": [
         "AIToolBuzz · Devadigax"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -10840,7 +11265,8 @@
       "AITrendTool",
       "AI Tool Compass",
       "Kuponaut",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -10850,14 +11276,15 @@
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://github.com/kuponaut/awesome-ai-tool-pricing",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Voice cloning",
       "29 languages",
@@ -11131,6 +11558,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -11426,14 +11856,24 @@
     "description_en": "Helps learners practice English pronunciation.",
     "sources": [
       "AIToolBuzz · Devadigax",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/elsa-speak/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Practice spoken English with personalized AI feedback",
+      "Rehearse real-world role-play conversations",
+      "Track progress across skills with an adaptive learning path"
+    ],
+    "catalog_features_tr": [
+      "EN · Practice spoken English with personalized AI feedback",
+      "EN · Rehearse real-world role-play conversations",
+      "EN · Track progress across skills with an adaptive learning path"
+    ],
     "free_plan": false,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -11471,6 +11911,9 @@
       "advantages": [
         "AIToolBuzz · Devadigax",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "logo": "assets/logos/AI-060-catalog.svg",
@@ -11537,8 +11980,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Web araması"
+    ],
+    "catalog_features_en": [
+      "Web search"
+    ],
     "plans": [
       {
         "plan": "Starter",
@@ -11690,6 +12137,9 @@
         "AGIPicks",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -11731,21 +12181,27 @@
     "sources": [
       "AGIPicks",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Wikidata · ürün alanları"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/figma"
+      "https://baipiaoji.com/en/tools/figma",
+      "https://www.wikidata.org/entity/Q96186334"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://aitoolcompass.net/data",
-    "platform": null,
+    "platform": "Android, Linux, Microsoft Windows, macOS",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Ekip tasarım dosyaları ve kişisel taslaklar"
+    ],
+    "catalog_features_en": [
+      "Team design files and personal drafts"
+    ],
     "plans": [
       {
         "plan": "Starter",
@@ -11872,6 +12328,12 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "Baipiaoji"
+      ],
+      "platform": [
+        "Wikidata · ürün alanları"
       ]
     },
     "advantages_en": [
@@ -12192,8 +12654,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Sürükle-bırak düzenleme"
+    ],
+    "catalog_features_en": [
+      "Drag-and-drop editing"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -12338,6 +12804,9 @@
       ],
       "disadvantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -12393,7 +12862,7 @@
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
     "platform": "web · api",
     "api_available": true,
-    "open_source": null,
+    "open_source": true,
     "catalog_features_tr": [
       "State-of-art image quality",
       "Open-source (Schnell)",
@@ -12505,6 +12974,9 @@
         "ComparEdge",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "ComparEdge"
       ]
     },
     "advantages_en": [
@@ -12529,7 +13001,11 @@
       "AI-137": "category_and_task",
       "AI-142": "category_and_task",
       "AI-003": "category_and_task"
-    }
+    },
+    "open_source_scope": [
+      "Schnell sürümü",
+      "Schnell edition"
+    ]
   },
   {
     "name": "Framer",
@@ -12559,8 +13035,12 @@
     "platform": "web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Web sitesi oluşturma"
+    ],
+    "catalog_features_en": [
+      "Website building"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -12725,6 +13205,9 @@
         "AITrendTool",
         "AGIPicks",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -12775,10 +13258,16 @@
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/",
     "platform": null,
-    "api_available": null,
+    "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görsel üretimi",
+      "Çözünürlük yükseltme"
+    ],
+    "catalog_features_en": [
+      "Image generation",
+      "Upscaling"
+    ],
     "plans": [
       {
         "plan": "Premium",
@@ -12877,6 +13366,13 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "api": [
+        "AI Tool Compass",
+        "Global AI Product Index"
       ]
     },
     "relation_tr": "AGIPicks bu aracı “Magnific (formerly Freepik AI)” adıyla kaydediyor.",
@@ -12921,7 +13417,8 @@
       "OuterSpacee",
       "AITrendTool",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -12929,14 +13426,15 @@
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/gamma"
+      "https://baipiaoji.com/en/tools/gamma",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://baipiaoji.com/en/tools/gamma",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "AI presentations",
       "One-prompt generation",
@@ -13138,6 +13636,9 @@
         "ComparEdge",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -13180,8 +13681,12 @@
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
       "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Homework assistance"
+    ],
+    "catalog_features_tr": [
+      "Ödev sorularında yardım"
+    ],
     "free_plan": true,
     "access_status": "catalog_free",
     "access_evidence": "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290",
@@ -13211,6 +13716,9 @@
         "AIToolBuzz · Devadigax"
       ],
       "advantages": [
+        "AIToolBuzz · Devadigax"
+      ],
+      "features": [
         "AIToolBuzz · Devadigax"
       ]
     },
@@ -13258,7 +13766,8 @@
       "OuterSpacee",
       "GeekInData",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -13266,14 +13775,15 @@
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://ai.geekindata.com/data",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/gemini"
+      "https://baipiaoji.com/en/tools/gemini",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://ai.geekindata.com/data; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Multimodal AI",
       "Google Search integration",
@@ -13480,6 +13990,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -13524,12 +14037,16 @@
       "https://aitoolcompass.net/data",
       "https://github.com/kritagyadubey/awesome-tools"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "In-IDE completions (historical individual edition)"
+    ],
+    "catalog_features_tr": [
+      "IDE içinde kod tamamlama (bireysel sürüm geçmiş kaydı)"
+    ],
     "free_plan": null,
     "access_status": "inactive",
     "access_evidence": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals",
-    "platform": null,
+    "platform": "VS Code",
     "api_available": null,
     "open_source": null,
     "plans": [],
@@ -13559,6 +14076,12 @@
         "Awesome Tools"
       ],
       "disadvantages": [
+        "Awesome Tools"
+      ],
+      "features": [
+        "Awesome Tools"
+      ],
+      "platform": [
         "Awesome Tools"
       ]
     },
@@ -13614,12 +14137,14 @@
     "sources": [
       "AGIPicks",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/getimg-ai/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -13627,8 +14152,14 @@
     "platform": "web · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Metinden görsel üretimi",
+      "Görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Text-to-image generation",
+      "Image generation"
+    ],
     "plans": [
       {
         "plan": "Entry",
@@ -13786,6 +14317,10 @@
       "advantages": [
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AITrendTool",
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -13828,7 +14363,8 @@
       "OuterSpacee",
       "eudk",
       "CodingPlans",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -13836,14 +14372,15 @@
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://codingplans.dev/data/",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://codingplans.dev/data/",
     "platform": "Desktop",
-    "api_available": null,
-    "open_source": null,
+    "api_available": true,
+    "open_source": false,
     "catalog_features_tr": [
       "Code completion",
       "Chat in IDE",
@@ -14149,6 +14686,12 @@
         "AGIPicks",
         "OuterSpacee",
         "CodingPlans"
+      ],
+      "api": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -14193,8 +14736,12 @@
       "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
       "https://baipiaoji.com/en/tools/google-flow"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "AI-assisted filmmaking"
+    ],
+    "catalog_features_tr": [
+      "Yapay zekâ ile film üretimi"
+    ],
     "free_plan": null,
     "access_status": "flow_quota",
     "access_evidence": "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
@@ -14231,6 +14778,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "Wikidata"
       ]
     },
     "logo": "assets/logos/AI-075-catalog.svg",
@@ -14446,7 +14996,8 @@
       "AITrendTool",
       "AI Tool Compass",
       "Baipiaoji",
-      "Global AI Product Index"
+      "Global AI Product Index",
+      "Wikidata · ürün alanları"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -14456,14 +15007,15 @@
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://baipiaoji.com/en/tools/grok",
-      "https://globalaiproductindex.com/products/grok/"
+      "https://globalaiproductindex.com/products/grok/",
+      "https://www.wikidata.org/entity/Q123361035"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://baipiaoji.com/en/tools/grok",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Real-time X/Twitter data",
       "Görsel üretme",
@@ -14683,6 +15235,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "open_source": [
+        "Wikidata · ürün alanları"
       ]
     },
     "advantages_en": [
@@ -14723,13 +15278,15 @@
       "AGIPicks",
       "AITrendTool",
       "AI Tool Compass",
-      "CostKite"
+      "CostKite",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://costkite.com/data"
+      "https://costkite.com/data",
+      "https://globalaiproductindex.com/products/gumloop/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -14737,8 +15294,16 @@
     "platform": "web · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Build and share agents with connected business tools",
+      "EN · Reuse skills for account research, outbound drafts and CRM work",
+      "EN · Monitor agent adoption and AI spending across a team"
+    ],
+    "catalog_features_en": [
+      "Build and share agents with connected business tools",
+      "Reuse skills for account research, outbound drafts and CRM work",
+      "Monitor agent adoption and AI spending across a team"
+    ],
     "plans": [
       {
         "plan": "Pro",
@@ -14853,6 +15418,9 @@
       ],
       "disadvantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -14889,14 +15457,24 @@
     "description_en": "Provides tools for predictive and generative AI.",
     "sources": [
       "AIToolBuzz · Devadigax",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/h2o-ai/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Driverless AI automates feature engineering and model building",
+      "Tools for deploying and monitoring machine learning models",
+      "Generative AI services alongside open-source H2O components"
+    ],
+    "catalog_features_tr": [
+      "EN · Driverless AI automates feature engineering and model building",
+      "EN · Tools for deploying and monitoring machine learning models",
+      "EN · Generative AI services alongside open-source H2O components"
+    ],
     "free_plan": false,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -14934,6 +15512,9 @@
       "advantages": [
         "AIToolBuzz · Devadigax",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "logo": "assets/logos/AI-079-catalog.svg",
@@ -14996,8 +15577,16 @@
     "platform": "Web",
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · AI agents for generating SQL and analysis steps",
+      "EN · Notebooks combining SQL, Python, and no-code cells",
+      "EN · Publishable interactive data apps and reports"
+    ],
+    "catalog_features_en": [
+      "AI agents for generating SQL and analysis steps",
+      "Notebooks combining SQL, Python, and no-code cells",
+      "Publishable interactive data apps and reports"
+    ],
     "plans": [
       {
         "plan": "Community",
@@ -15112,6 +15701,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -15151,7 +15743,8 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -15160,14 +15753,15 @@
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Talking photo",
       "Avatar creation",
@@ -15401,6 +15995,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -15445,8 +16042,12 @@
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
       "https://aitoolcompass.net/data"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Customer data enrichment inside the CRM"
+    ],
+    "catalog_features_tr": [
+      "CRM içinde müşteri verilerini zenginleştirme"
+    ],
     "free_plan": null,
     "access_status": "breeze_feature",
     "access_evidence": "https://aitoolcompass.net/data",
@@ -15476,6 +16077,9 @@
         "AIToolBuzz · Devadigax"
       ],
       "advantages": [
+        "AIToolBuzz · Devadigax"
+      ],
+      "features": [
         "AIToolBuzz · Devadigax"
       ]
     },
@@ -15519,20 +16123,26 @@
     "description_source": "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
     "sources": [
       "OuterSpacee",
-      "Global AI Product Index"
+      "Global AI Product Index",
+      "Awesome Tools"
     ],
     "source_links": [
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
-      "https://globalaiproductindex.com/products/huggingchat/"
+      "https://globalaiproductindex.com/products/huggingchat/",
+      "https://github.com/kritagyadubey/awesome-tools"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
     "platform": "Web",
     "api_available": null,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": true,
+    "catalog_features_tr": [
+      "Web araması"
+    ],
+    "catalog_features_en": [
+      "Web search"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -15579,6 +16189,12 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "open_source": [
+        "Awesome Tools"
       ]
     },
     "advantages_en": [
@@ -15618,12 +16234,14 @@
     "sources": [
       "AGIPicks",
       "AIToolBuzz · Devadigax",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/humata/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -15631,8 +16249,16 @@
     "platform": null,
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Answers cite relevant sections of uploaded documents.",
+      "EN · Compare documents and request revised summaries.",
+      "EN · Embed the document assistant in a webpage."
+    ],
+    "catalog_features_en": [
+      "Answers cite relevant sections of uploaded documents.",
+      "Compare documents and request revised summaries.",
+      "Embed the document assistant in a webpage."
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -15760,6 +16386,9 @@
         "AIToolBuzz · Devadigax",
         "AGIPicks",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -15816,8 +16445,16 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Receive contextual sentence completions with TypeAhead",
+      "EN · Rewrite drafts and create custom writing tools",
+      "EN · Search scholarly material and draft with citations"
+    ],
+    "catalog_features_en": [
+      "Receive contextual sentence completions with TypeAhead",
+      "Rewrite drafts and create custom writing tools",
+      "Search scholarly material and draft with citations"
+    ],
     "plans": [
       {
         "plan": "Premium",
@@ -15909,6 +16546,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -15949,13 +16589,15 @@
       "AGIPicks",
       "AIToolBuzz · Devadigax",
       "AI Tool Compass",
-      "ArtificialIntelligences.com"
+      "ArtificialIntelligences.com",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
       "https://aitoolcompass.net/data",
-      "https://artificialintelligences.com/tools/hypotenuse-ai"
+      "https://artificialintelligences.com/tools/hypotenuse-ai",
+      "https://globalaiproductindex.com/products/hypotenuse-ai/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -15963,8 +16605,16 @@
     "platform": null,
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Enrich missing product attributes from web and specification sources",
+      "EN · Generate product titles and descriptions in a brand voice",
+      "EN · Standardize catalog images and organize product taxonomy"
+    ],
+    "catalog_features_en": [
+      "Enrich missing product attributes from web and specification sources",
+      "Generate product titles and descriptions in a brand voice",
+      "Standardize catalog images and organize product taxonomy"
+    ],
     "plans": [
       {
         "plan": "Basic",
@@ -16051,6 +16701,9 @@
       ],
       "limits": [
         "ArtificialIntelligences.com"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -16094,7 +16747,8 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -16103,14 +16757,15 @@
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/ideogram"
+      "https://baipiaoji.com/en/tools/ideogram",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Text rendering in images",
       "Realistic images",
@@ -16276,6 +16931,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -16896,19 +17554,31 @@
     "description_tr": "JetBrains geliştirme ortamlarında sohbet ve satır içi kod tamamlama sunar. Erişim ve krediler JetBrains AI planına bağlıdır.",
     "description_en": "JetBrains AI plans include in-IDE chat and inline code completion.",
     "sources": [
-      "AITrendTool"
+      "AITrendTool",
+      "Tarek Masryo · GenAI Tools",
+      "Global AI Product Index"
     ],
     "source_links": [
-      "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843"
+      "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data",
+      "https://globalaiproductindex.com/products/jetbrains-ai/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Deep integration across JetBrains IDEs",
+      "Context-aware completion, chat, and refactoring",
+      "Junie agent for multi-step coding tasks"
+    ],
+    "catalog_features_tr": [
+      "EN · Deep integration across JetBrains IDEs",
+      "EN · Context-aware completion, chat, and refactoring",
+      "EN · Junie agent for multi-step coding tasks"
+    ],
     "free_plan": true,
     "access_status": "catalog_free",
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-    "platform": null,
-    "api_available": null,
-    "open_source": null,
+    "platform": "desktop, cli",
+    "api_available": true,
+    "open_source": false,
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -16980,6 +17650,18 @@
       ],
       "advantages": [
         "AITrendTool"
+      ],
+      "api": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "platform": [
+        "AITrendTool"
       ]
     },
     "logo": "assets/logos/AI-091.svg",
@@ -17046,8 +17728,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Veri analizi ve görselleştirme"
+    ],
+    "catalog_features_en": [
+      "Data analysis and visualization"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -17203,6 +17889,9 @@
         "OuterSpacee",
         "AGIPicks",
         "AITrendTool"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -17245,8 +17934,12 @@
     "source_links": [
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Search-assisted chat"
+    ],
+    "catalog_features_tr": [
+      "Arama ile desteklenen sohbet"
+    ],
     "free_plan": null,
     "access_status": "trial",
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
@@ -17282,6 +17975,9 @@
         "AITrendTool"
       ],
       "disadvantages": [
+        "AITrendTool"
+      ],
+      "features": [
         "AITrendTool"
       ]
     },
@@ -17347,8 +18043,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Öğretmenler için sınav sorusu hazırlama"
+    ],
+    "catalog_features_en": [
+      "Quiz generation for teachers"
+    ],
     "plans": [
       {
         "plan": "For Teachers",
@@ -17462,6 +18162,9 @@
       ],
       "disadvantages": [
         "Awesome Tools"
+      ],
+      "features": [
+        "Awesome Tools"
       ]
     },
     "advantages_en": [
@@ -17506,12 +18209,16 @@
       "https://aitoolcompass.net/data",
       "https://github.com/kritagyadubey/awesome-tools"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Working with colour palettes"
+    ],
+    "catalog_features_tr": [
+      "Renk paletleriyle çalışma"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
-    "platform": null,
+    "platform": "Web",
     "api_available": null,
     "open_source": null,
     "plans": [
@@ -17559,6 +18266,15 @@
       ],
       "limits": [
         "Awesome Tools"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
+      ],
+      "alternatives": [
+        "Awesome Tools"
+      ],
+      "platform": [
+        "Awesome Tools"
       ]
     },
     "logo": "assets/logos/AI-095-catalog.svg",
@@ -17589,7 +18305,16 @@
     "usage_limits": {
       "tr": "Tarayıcı sürümünde oluşturulabilecek özel renk paleti sayısını katalog sınırsız olarak listeliyor.",
       "en": "The directory lists unlimited custom palette generation in the browser."
-    }
+    },
+    "external_alternatives": [
+      {
+        "name": "Coolors",
+        "url": "https://coolors.co/",
+        "evidence": "https://github.com/kritagyadubey/awesome-tools",
+        "task_tr": "Renk paleti oluşturma",
+        "task_en": "Colour palette generation"
+      }
+    ]
   },
   {
     "name": "Kimi",
@@ -17605,22 +18330,28 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Wikidata · ürün alanları"
     ],
     "source_links": [
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/kimi"
+      "https://baipiaoji.com/en/tools/kimi",
+      "https://www.wikidata.org/entity/Q131993396"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://baipiaoji.com/en/tools/kimi",
     "platform": "web · desktop · mobile · api",
     "api_available": true,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": false,
+    "catalog_features_tr": [
+      "Ajanla kodlama"
+    ],
+    "catalog_features_en": [
+      "Agentic coding"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -17671,6 +18402,12 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "AITrendTool"
+      ],
+      "open_source": [
+        "Wikidata · ürün alanları"
       ]
     },
     "advantages_en": [
@@ -17715,8 +18452,16 @@
       "https://aitoolcompass.net/data",
       "https://globalaiproductindex.com/products/kits-ai/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Custom voice models from supplied recordings",
+      "Voice blending and voice-to-voice conversion",
+      "Separation of vocals and instrument stems"
+    ],
+    "catalog_features_tr": [
+      "EN · Custom voice models from supplied recordings",
+      "EN · Voice blending and voice-to-voice conversion",
+      "EN · Separation of vocals and instrument stems"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -17822,6 +18567,9 @@
         "Global AI Product Index"
       ],
       "disadvantages": [
+        "Global AI Product Index"
+      ],
+      "features": [
         "Global AI Product Index"
       ]
     },
@@ -18101,8 +18849,12 @@
       "https://aitoolcompass.net/data",
       "https://github.com/kritagyadubey/awesome-tools"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Study flashcards"
+    ],
+    "catalog_features_tr": [
+      "Çalışma kartları"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -18184,6 +18936,9 @@
       ],
       "disadvantages": [
         "Awesome Tools"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "logo": "assets/logos/AI-099-catalog.svg",
@@ -18236,22 +18991,28 @@
       "AGIPicks",
       "OuterSpacee",
       "AITrendTool",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://baipiaoji.com/en/tools/krea"
+      "https://baipiaoji.com/en/tools/krea",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
     "platform": "Web",
     "api_available": false,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": false,
+    "catalog_features_tr": [
+      "Görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Image generation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -18423,6 +19184,12 @@
         "OuterSpacee",
         "AGIPicks",
         "AITrendTool"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -18477,8 +19244,12 @@
     "platform": "desktop · web · mobile · extension · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Arka plan gürültüsünü azaltma"
+    ],
+    "catalog_features_en": [
+      "Background noise reduction"
+    ],
     "plans": [
       {
         "plan": "Free Trial",
@@ -18661,6 +19432,9 @@
       "advantages": [
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -18713,8 +19487,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Sürükle-bırak düzenleme"
+    ],
+    "catalog_features_en": [
+      "Drag-and-drop editing"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -18782,6 +19560,9 @@
       ],
       "disadvantages": [
         "Awesome Tools"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -18816,22 +19597,34 @@
       "AIToolBuzz · Devadigax",
       "AI Tool Compass",
       "AMPM-AIOPS 問問貓",
-      "Global AI Product Index"
+      "Global AI Product Index",
+      "Awesome Tools",
+      "Wikidata · ürün alanları"
     ],
     "source_links": [
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
       "https://aitoolcompass.net/data",
       "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
-      "https://globalaiproductindex.com/products/languagetool/"
+      "https://globalaiproductindex.com/products/languagetool/",
+      "https://github.com/kritagyadubey/awesome-tools",
+      "https://www.wikidata.org/entity/Q15991270"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Check grammar and tone while drafting text",
+      "Paraphrase sentences with selectable wording",
+      "Use browser and office add-ons in existing writing tools"
+    ],
+    "catalog_features_tr": [
+      "EN · Check grammar and tone while drafting text",
+      "EN · Paraphrase sentences with selectable wording",
+      "EN · Use browser and office add-ons in existing writing tools"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
-    "platform": null,
+    "platform": "Android, Linux, Microsoft Windows, macOS",
     "api_available": true,
-    "open_source": null,
+    "open_source": true,
     "plans": [
       {
         "plan": "Free",
@@ -18897,6 +19690,15 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "open_source": [
+        "Awesome Tools"
+      ],
+      "platform": [
+        "Wikidata · ürün alanları"
       ]
     },
     "logo": "assets/logos/AI-103.svg",
@@ -18965,8 +19767,12 @@
     "platform": "Web",
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Web araması"
+    ],
+    "catalog_features_en": [
+      "Web search"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -19010,6 +19816,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -19049,7 +19858,8 @@
       "AITrendTool",
       "AI Tool Compass",
       "AMPM-AIOPS 問問貓",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026",
@@ -19058,14 +19868,15 @@
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
-      "https://baipiaoji.com/en/tools/leonardo"
+      "https://baipiaoji.com/en/tools/leonardo",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Text-to-image",
       "Image-to-image",
@@ -19198,6 +20009,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -19240,13 +20054,15 @@
       "AGIPicks",
       "OuterSpacee",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/lex/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -19254,8 +20070,16 @@
     "platform": "Web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Ask AI to critique, brainstorm or rewrite a draft",
+      "EN · Collaborate through document comments",
+      "EN · Keep alternate wording using document versions"
+    ],
+    "catalog_features_en": [
+      "Ask AI to critique, brainstorm or rewrite a draft",
+      "Collaborate through document comments",
+      "Keep alternate wording using document versions"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -19343,6 +20167,9 @@
       ],
       "advantages": [
         "OuterSpacee"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -19397,8 +20224,16 @@
     "platform": "web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · No-code agent builder with natural-language setup",
+      "EN · Integrations with thousands of apps and APIs",
+      "EN · Email triage, meeting scheduling, and CRM automation"
+    ],
+    "catalog_features_en": [
+      "No-code agent builder with natural-language setup",
+      "Integrations with thousands of apps and APIs",
+      "Email triage, meeting scheduling, and CRM automation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -19552,6 +20387,9 @@
       ],
       "advantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "api_conflict": false,
@@ -19616,8 +20454,12 @@
       "https://aitoolcompass.net/data",
       "https://github.com/kuponaut/awesome-ai-tool-pricing"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Citation mapping"
+    ],
+    "catalog_features_tr": [
+      "Atıf haritalama"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -19701,6 +20543,9 @@
       ],
       "disadvantages": [
         "Kuponaut"
+      ],
+      "features": [
+        "Michaela Liegertová · AI Tools for Scientific Research"
       ]
     },
     "logo": "assets/logos/AI-108-catalog.svg",
@@ -19767,8 +20612,12 @@
     "platform": "web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Logo tasarlama"
+    ],
+    "catalog_features_en": [
+      "Logo design"
+    ],
     "plans": [
       {
         "plan": "Brand Kit Subscription",
@@ -19907,6 +20756,9 @@
       ],
       "advantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -19949,7 +20801,8 @@
       "AITrendTool",
       "AI Tool Compass",
       "CostKite",
-      "Official MCP Registry"
+      "Official MCP Registry",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -19958,7 +20811,8 @@
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://costkite.com/data",
-      "https://registry.modelcontextprotocol.io/v0.1/servers/dev.lovable%2Fmcp/versions/0.1.3"
+      "https://registry.modelcontextprotocol.io/v0.1/servers/dev.lovable%2Fmcp/versions/0.1.3",
+      "https://globalaiproductindex.com/products/lovable/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -19966,8 +20820,16 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Prompt-to-app generation of full-stack web applications",
+      "EN · Real, exportable React code with GitHub sync",
+      "EN · Built-in integrations such as Supabase for data and auth"
+    ],
+    "catalog_features_en": [
+      "Prompt-to-app generation of full-stack web applications",
+      "Real, exportable React code with GitHub sync",
+      "Built-in integrations such as Supabase for data and auth"
+    ],
     "plans": [
       {
         "plan": "Lovable Free",
@@ -20160,6 +21022,9 @@
         "CodingPlans",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "api_conflict": false,
@@ -20205,8 +21070,12 @@
     "source_links": [
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Voice cloning"
+    ],
+    "catalog_features_tr": [
+      "Ses klonlama"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
@@ -20257,6 +21126,9 @@
         "AITrendTool"
       ],
       "disadvantages": [
+        "AITrendTool"
+      ],
+      "features": [
         "AITrendTool"
       ]
     },
@@ -20541,8 +21413,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Raina eğitim sohbet asistanı"
+    ],
+    "catalog_features_en": [
+      "Raina educational chatbot"
+    ],
     "plans": [
       {
         "plan": "FREE",
@@ -20634,6 +21510,9 @@
       "advantages": [
         "AIToolBuzz · Devadigax",
         "AGIPicks"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -20916,8 +21795,12 @@
       "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f",
       "https://doi.org/10.1515/edu-2025-0122"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Algebra and calculus problem solving"
+    ],
+    "catalog_features_tr": [
+      "Cebir ve analiz sorularını çözme"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f",
@@ -20954,6 +21837,9 @@
       ],
       "disadvantages": [
         "Guerrero et al. · Eğitim yazılımları"
+      ],
+      "features": [
+        "kbmjj123 · AI Findr"
       ]
     },
     "logo": "assets/logos/AI-117-catalog.svg",
@@ -21001,15 +21887,23 @@
     "sources": [
       "AITrendTool",
       "AI Tool Compass",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://globalaiproductindex.com/products/meshy/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Text-to-3D generation",
+      "Image-to-3D generation"
+    ],
+    "catalog_features_tr": [
+      "Metinden 3B model oluşturma",
+      "Görselden 3B model oluşturma"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
@@ -21130,6 +22024,12 @@
       "advantages": [
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "alternatives": [
+        "Global AI Product Index"
       ]
     },
     "logo": "assets/logos/AI-118-mark.svg",
@@ -21166,7 +22066,16 @@
     "detail_level": "detailed",
     "recommendation_eligible": true,
     "alternative_basis": {},
-    "has_survey_statistics": false
+    "has_survey_statistics": false,
+    "external_alternatives": [
+      {
+        "name": "Tripo AI",
+        "url": "https://www.tripo3d.ai",
+        "evidence": "https://globalaiproductindex.com/products/tripo/",
+        "task_tr": "Metin veya görselden 3B model üretimi",
+        "task_en": "Text or image to 3D"
+      }
+    ]
   },
   {
     "name": "Meta AI",
@@ -21181,19 +22090,21 @@
     "sources": [
       "ComparEdge",
       "eudk",
-      "AITrendTool"
+      "AITrendTool",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
-      "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843"
+      "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
     "platform": "web · mobile",
     "api_available": false,
-    "open_source": null,
+    "open_source": true,
     "catalog_features_tr": [
       "WhatsApp/Instagram integration",
       "Görsel üretme",
@@ -21271,6 +22182,9 @@
       ],
       "limits": [
         "AITrendTool"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -21564,8 +22478,12 @@
     "platform": "Web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Image generation"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -21624,6 +22542,9 @@
       ],
       "advantages": [
         "OuterSpacee"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -21663,21 +22584,23 @@
       "OuterSpacee",
       "eudk",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": false,
     "access_status": null,
     "access_evidence": "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": false,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Text-to-image generation",
       "Multiple art styles",
@@ -21800,6 +22723,9 @@
       ],
       "advantages": [
         "ComparEdge"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -21844,8 +22770,16 @@
       "https://aitoolcompass.net/data",
       "https://globalaiproductindex.com/products/moises/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Separation of vocals and instrument stems",
+      "Real-time collaborative multitrack browser sessions",
+      "Session exports including MIDI and DAWproject"
+    ],
+    "catalog_features_tr": [
+      "EN · Separation of vocals and instrument stems",
+      "EN · Real-time collaborative multitrack browser sessions",
+      "EN · Session exports including MIDI and DAWproject"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -21903,6 +22837,9 @@
         "Global AI Product Index"
       ],
       "disadvantages": [
+        "Global AI Product Index"
+      ],
+      "features": [
         "Global AI Product Index"
       ]
     },
@@ -22542,8 +23479,12 @@
     "platform": "web · desktop · mobile",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Yazılı metinden akış şeması üretimi"
+    ],
+    "catalog_features_en": [
+      "Flowcharts from text"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -22684,6 +23625,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "api_conflict": false,
@@ -22739,8 +23683,12 @@
     "platform": "web · mobile",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Birden fazla modelle görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Multi-model image generation"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -22833,6 +23781,9 @@
       "advantages": [
         "AITrendTool",
         "AGIPicks"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -22889,8 +23840,12 @@
     "platform": "Web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Kaynak belgelere dayalı yanıtlama"
+    ],
+    "catalog_features_en": [
+      "Source-grounded answers"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -22964,6 +23919,9 @@
         "AITrendTool"
       ],
       "advantages": [
+        "OuterSpacee"
+      ],
+      "features": [
         "OuterSpacee"
       ]
     },
@@ -23167,8 +24125,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Hikâye yazımı"
+    ],
+    "catalog_features_en": [
+      "Story generation"
+    ],
     "plans": [
       {
         "plan": "From",
@@ -23231,6 +24193,9 @@
       ],
       "limits": [
         "ArtificialIntelligences.com"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -23275,7 +24240,7 @@
     "access_status": "listed",
     "access_evidence": "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026",
     "platform": "Web",
-    "api_available": null,
+    "api_available": true,
     "open_source": null,
     "catalog_features_tr": [
       "No-code ML models",
@@ -23351,6 +24316,9 @@
       ],
       "advantages": [
         "ComparEdge"
+      ],
+      "api": [
+        "ComparEdge"
       ]
     },
     "advantages_en": [
@@ -23367,7 +24335,11 @@
       "AI-047": "task"
     },
     "comparison_note_tr": "Zams adresindeki kayıtta Starter, Professional ve Enterprise planları listeleniyor. Ücretsiz etiketi eski obviously.ai adresine ait.",
-    "comparison_note_en": "Starter, Professional and Enterprise are listed at the Zams address. The free tag belongs to the older obviously.ai address."
+    "comparison_note_en": "Starter, Professional and Enterprise are listed at the Zams address. The free tag belongs to the older obviously.ai address.",
+    "api_scope": [
+      "REST API",
+      "REST API"
+    ]
   },
   {
     "name": "Ocoya",
@@ -23395,8 +24367,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Sosyal medya gönderilerini zamanlama"
+    ],
+    "catalog_features_en": [
+      "Social post scheduling"
+    ],
     "plans": [
       {
         "plan": "Starter",
@@ -23492,6 +24468,9 @@
       ],
       "limits": [
         "ArtificialIntelligences.com"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -23530,14 +24509,16 @@
       "AITrendTool",
       "AI Tool Compass",
       "Kuponaut",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://github.com/kuponaut/awesome-ai-tool-pricing",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://globalaiproductindex.com/products/opusclip/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -23545,8 +24526,16 @@
     "platform": "web · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Automatic highlight detection from long videos",
+      "EN · Virality scoring of generated clips",
+      "EN · Active-speaker reframing to vertical formats"
+    ],
+    "catalog_features_en": [
+      "Automatic highlight detection from long videos",
+      "Virality scoring of generated clips",
+      "Active-speaker reframing to vertical formats"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -23705,6 +24694,9 @@
         "AITrendTool",
         "AGIPicks",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -23988,7 +24980,8 @@
       "AITrendTool",
       "AI Tool Compass",
       "AMPM-AIOPS 問問貓",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026",
@@ -23997,14 +24990,15 @@
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
-      "https://baipiaoji.com/en/tools/perplexity"
+      "https://baipiaoji.com/en/tools/perplexity",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Real-time web search",
       "Source citations",
@@ -24130,6 +25124,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -24169,21 +25166,27 @@
     "sources": [
       "Wikidata",
       "kbmjj123 · AI Findr",
-      "Guerrero et al. · Eğitim yazılımları"
+      "Guerrero et al. · Eğitim yazılımları",
+      "Wikidata · ürün alanları"
     ],
     "source_links": [
       "https://www.wikidata.org/wiki/Wikidata:Licensing",
       "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f",
-      "https://doi.org/10.1515/edu-2025-0122"
+      "https://doi.org/10.1515/edu-2025-0122",
+      "https://www.wikidata.org/entity/Q29364554"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Math problem scanning using the camera"
+    ],
+    "catalog_features_tr": [
+      "Kamerayla matematik sorusu tarama"
+    ],
     "free_plan": true,
     "access_status": "catalog_free",
     "access_evidence": "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f",
     "platform": null,
     "api_available": null,
-    "open_source": null,
+    "open_source": false,
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -24211,6 +25214,12 @@
       ],
       "disadvantages": [
         "Guerrero et al. · Eğitim yazılımları"
+      ],
+      "features": [
+        "Wikidata"
+      ],
+      "open_source": [
+        "Wikidata · ürün alanları"
       ]
     },
     "logo": "assets/logos/AI-136-catalog.svg",
@@ -24273,8 +25282,12 @@
     "platform": "web · mobile · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Arka planı kaldırma"
+    ],
+    "catalog_features_en": [
+      "Background removal"
+    ],
     "plans": [
       {
         "plan": "Pro",
@@ -24413,6 +25426,9 @@
       "advantages": [
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -24450,20 +25466,30 @@
     "sources": [
       "AI Tool Compass",
       "UgliAI Hub",
-      "Awesome Tools"
+      "Awesome Tools",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://aitoolcompass.net/data",
       "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290",
-      "https://github.com/kritagyadubey/awesome-tools"
+      "https://github.com/kritagyadubey/awesome-tools",
+      "https://globalaiproductindex.com/products/pi/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Conversational assistant tuned for a supportive tone",
+      "Natural voice conversations",
+      "Available on web, iOS, and Android"
+    ],
+    "catalog_features_tr": [
+      "EN · Conversational assistant tuned for a supportive tone",
+      "EN · Natural voice conversations",
+      "EN · Available on web, iOS, and Android"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
-    "platform": null,
-    "api_available": null,
+    "platform": "iOS, Android",
+    "api_available": false,
     "open_source": null,
     "plans": [
       {
@@ -24517,6 +25543,15 @@
       ],
       "limits": [
         "Awesome Tools"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "platform": [
+        "Awesome Tools"
+      ],
+      "api": [
+        "Awesome Tools"
       ]
     },
     "logo": "assets/logos/AI-138-catalog.svg",
@@ -24555,7 +25590,11 @@
     "usage_limits": {
       "tr": "Katalog ücretsiz erişimi kişisel kullanımla sınırlandırıyor.",
       "en": "The directory describes free access as personal use."
-    }
+    },
+    "api_scope": [
+      "Kişisel uygulamanın genel API’si",
+      "Public API of the consumer application"
+    ]
   },
   {
     "name": "Pictory",
@@ -24571,13 +25610,15 @@
       "AGIPicks",
       "eudk",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/pictory/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -24585,8 +25626,14 @@
     "platform": "web · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Altyazı araçları",
+      "Video düzenleme"
+    ],
+    "catalog_features_en": [
+      "Subtitle tools",
+      "Video editing"
+    ],
     "plans": [
       {
         "plan": "Starter",
@@ -24737,6 +25784,10 @@
         "eudk",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index",
+        "eudk"
       ]
     },
     "advantages_en": [
@@ -24780,7 +25831,8 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -24789,14 +25841,15 @@
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Text to video",
       "Image to video",
@@ -25054,6 +26107,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -25095,12 +26151,14 @@
     "sources": [
       "AGIPicks",
       "AMPM-AIOPS 問問貓",
-      "kbmjj123 · AI Findr"
+      "kbmjj123 · AI Findr",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
-      "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f"
+      "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f",
+      "https://globalaiproductindex.com/products/pitch/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -25108,8 +26166,16 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · AI-assisted slide and deck creation with an AI credit allowance",
+      "EN · Real-time collaboration, including live video calls inside presentations",
+      "EN · Templates, custom templates, and brand controls for teams"
+    ],
+    "catalog_features_en": [
+      "AI-assisted slide and deck creation with an AI credit allowance",
+      "Real-time collaboration, including live video calls inside presentations",
+      "Templates, custom templates, and brand controls for teams"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -25233,6 +26299,9 @@
       "advantages": [
         "kbmjj123 · AI Findr",
         "AGIPicks"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -25289,8 +26358,16 @@
     "platform": "web · desktop · mobile · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Metinden görsel üretimi",
+      "Görsel üretimi",
+      "Arka planı kaldırma"
+    ],
+    "catalog_features_en": [
+      "Text-to-image generation",
+      "Image generation",
+      "Background removal"
+    ],
     "plans": [
       {
         "plan": "Plus",
@@ -25451,6 +26528,9 @@
       "advantages": [
         "eudk",
         "AITrendTool"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -25503,8 +26583,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Afiş ve sosyal medya görseli tasarımı"
+    ],
+    "catalog_features_en": [
+      "Posters and social graphics"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -25602,6 +26686,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "UgliAI Hub"
       ]
     },
     "advantages_en": [
@@ -25652,8 +26739,12 @@
     "platform": null,
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Metinden sunum hazırlama"
+    ],
+    "catalog_features_en": [
+      "Presentation creation from text"
+    ],
     "plans": [
       {
         "plan": "Basic",
@@ -25768,6 +26859,9 @@
       ],
       "advantages": [
         "AI Tool Compass"
+      ],
+      "features": [
+        "AI Tool Compass"
       ]
     },
     "advantages_en": [
@@ -25802,13 +26896,15 @@
       "OuterSpacee",
       "AITrendTool",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/poe"
+      "https://baipiaoji.com/en/tools/poe",
+      "https://globalaiproductindex.com/products/poe/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -25816,8 +26912,16 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · One interface for many frontier and open models",
+      "EN · Custom bots built on top of available models",
+      "EN · Cross-model chat with shared history"
+    ],
+    "catalog_features_en": [
+      "One interface for many frontier and open models",
+      "Custom bots built on top of available models",
+      "Cross-model chat with shared history"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -25909,6 +27013,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -25953,8 +27060,12 @@
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
       "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Business data analysis"
+    ],
+    "catalog_features_tr": [
+      "İş verilerini analiz etme"
+    ],
     "free_plan": true,
     "access_status": "catalog_free",
     "access_evidence": "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f",
@@ -25984,6 +27095,9 @@
         "AIToolBuzz · Devadigax"
       ],
       "advantages": [
+        "AIToolBuzz · Devadigax"
+      ],
+      "features": [
         "AIToolBuzz · Devadigax"
       ]
     },
@@ -26025,14 +27139,24 @@
     "description_en": "Automated 1-1 tutorship with generative AI Avatar Tutors",
     "sources": [
       "AIToolBuzz · Devadigax",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/praktika/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Build a personal language study plan with an AI tutor",
+      "Get pronunciation, grammar and word-choice corrections",
+      "Practice free conversation and workplace scenarios"
+    ],
+    "catalog_features_tr": [
+      "EN · Build a personal language study plan with an AI tutor",
+      "EN · Get pronunciation, grammar and word-choice corrections",
+      "EN · Practice free conversation and workplace scenarios"
+    ],
     "free_plan": false,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -26066,6 +27190,9 @@
       ],
       "advantages": [
         "AIToolBuzz · Devadigax"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "logo": "assets/logos/AI-147-catalog.svg",
@@ -26128,8 +27255,12 @@
     "platform": null,
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Sosyal medya için reklam ve gönderi hazırlama"
+    ],
+    "catalog_features_en": [
+      "Ad and social post creation"
+    ],
     "plans": [
       {
         "plan": "Core",
@@ -26232,6 +27363,9 @@
       ],
       "limits": [
         "ArtificialIntelligences.com"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -26274,8 +27408,12 @@
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
       "https://aitoolcompass.net/data"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Slide decks from ideas"
+    ],
+    "catalog_features_tr": [
+      "Fikirden sunum taslağı oluşturma"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -26369,6 +27507,9 @@
       ],
       "disadvantages": [
         "AI Tool Compass"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "logo": "assets/logos/AI-149-catalog.svg",
@@ -26435,8 +27576,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Sunum oluşturma"
+    ],
+    "catalog_features_en": [
+      "Presentation creation"
+    ],
     "plans": [
       {
         "plan": "Standard",
@@ -26530,6 +27675,9 @@
       ],
       "advantages": [
         "AIToolBuzz · Devadigax"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "relation_tr": "Plan bilgileri Prezi ürün ailesi için verilmiştir.",
@@ -26565,12 +27713,14 @@
     "sources": [
       "AGIPicks",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/qodo/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -26578,8 +27728,16 @@
     "platform": "extension · web · cli",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · AI test generation from existing code",
+      "EN · Automated pull-request review (Qodo Merge)",
+      "EN · IDE assistant for quality-first suggestions"
+    ],
+    "catalog_features_en": [
+      "AI test generation from existing code",
+      "Automated pull-request review (Qodo Merge)",
+      "IDE assistant for quality-first suggestions"
+    ],
     "plans": [
       {
         "plan": "Pro Team",
@@ -26687,6 +27845,9 @@
       ],
       "advantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "api_conflict": false,
@@ -26747,8 +27908,12 @@
       "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
       "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Homework question answering"
+    ],
+    "catalog_features_tr": [
+      "Ödev sorularını yanıtlama"
+    ],
     "free_plan": true,
     "access_status": "catalog_free",
     "access_evidence": "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290",
@@ -26778,6 +27943,9 @@
         "AIToolBuzz · Devadigax"
       ],
       "advantages": [
+        "AIToolBuzz · Devadigax"
+      ],
+      "features": [
         "AIToolBuzz · Devadigax"
       ]
     },
@@ -27031,8 +28199,12 @@
       "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290",
       "https://github.com/kritagyadubey/awesome-tools"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Study flashcards and practice tests"
+    ],
+    "catalog_features_tr": [
+      "Çalışma kartları ve deneme sınavları"
+    ],
     "free_plan": true,
     "access_status": "catalog_free",
     "access_evidence": "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290",
@@ -27066,6 +28238,9 @@
         "Awesome Tools"
       ],
       "disadvantages": [
+        "Awesome Tools"
+      ],
+      "features": [
         "Awesome Tools"
       ]
     },
@@ -27129,8 +28304,12 @@
     "platform": "Web",
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Çok dilli sohbet"
+    ],
+    "catalog_features_en": [
+      "Multilingual chat"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -27177,6 +28356,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -27235,8 +28417,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Image generation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -27401,6 +28587,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -27626,22 +28815,32 @@
       "AGIPicks",
       "AI Tool Compass",
       "AMPM-AIOPS 問問貓",
-      "AITrendTool"
+      "AITrendTool",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://aitoolcompass.net/data",
       "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
-      "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843"
+      "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
+      "https://globalaiproductindex.com/products/relume/"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://aitoolcompass.net/data",
-    "platform": null,
-    "api_available": null,
+    "platform": "web",
+    "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Brief-to-sitemap and wireframe generation",
+      "EN · Sites assembled from a component library, not freeform codegen",
+      "EN · Export to Figma, Webflow, and React"
+    ],
+    "catalog_features_en": [
+      "Brief-to-sitemap and wireframe generation",
+      "Sites assembled from a component library, not freeform codegen",
+      "Export to Figma, Webflow, and React"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -27799,6 +28998,15 @@
         "AITrendTool",
         "AGIPicks",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "platform": [
+        "AITrendTool"
+      ],
+      "api": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -27840,14 +29048,16 @@
       "eudk",
       "CodingPlans",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://codingplans.dev/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/replit/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -27855,8 +29065,16 @@
     "platform": "web · mobile",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Replit Agent that scaffolds and edits full applications from prompts",
+      "EN · Zero-setup cloud IDE supporting many languages",
+      "EN · Built-in hosting, databases, and deployments"
+    ],
+    "catalog_features_en": [
+      "Replit Agent that scaffolds and edits full applications from prompts",
+      "Zero-setup cloud IDE supporting many languages",
+      "Built-in hosting, databases, and deployments"
+    ],
     "plans": [
       {
         "plan": "Replit Starter",
@@ -28012,6 +29230,9 @@
         "CodingPlans",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -28058,8 +29279,12 @@
       "https://aitoolcompass.net/data",
       "https://www.nature.com/articles/s44400-026-00126-3/tables/3"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Citation mapping"
+    ],
+    "catalog_features_tr": [
+      "Atıf haritalama"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -28134,6 +29359,9 @@
       ],
       "disadvantages": [
         "Roberts et al. · Literature Tools"
+      ],
+      "features": [
+        "Michaela Liegertová · AI Tools for Scientific Research"
       ]
     },
     "logo": "assets/logos/AI-160-catalog.svg",
@@ -28188,14 +29416,18 @@
     "source_links": [
       "https://costkite.com/data"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Coding assistance in VS Code (historical)"
+    ],
+    "catalog_features_tr": [
+      "VS Code içinde kodlama yardımı (eski sürüm)"
+    ],
     "free_plan": null,
     "access_status": "inactive",
     "access_evidence": "",
-    "platform": null,
+    "platform": "Linux, VS Code, Windows, macOS",
     "api_available": null,
-    "open_source": null,
+    "open_source": true,
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -28226,6 +29458,15 @@
         "CostKite"
       ],
       "limits": [
+        "CostKite"
+      ],
+      "features": [
+        "CostKite"
+      ],
+      "platform": [
+        "CostKite"
+      ],
+      "open_source": [
         "CostKite"
       ]
     },
@@ -28265,7 +29506,11 @@
     "usage_limits": {
       "tr": "Kaynakta kayıtlı kendi altyapında çalışan sürümde kullanıcı sayısı sınırsız. Barındırma ve model kullanımı kullanıcıya ait.",
       "en": "No user cap or license fee; you pay your own hosting, sandbox and inference costs."
-    }
+    },
+    "open_source_scope": [
+      "Kendi sunucunda çalışan sürüm",
+      "Self-hosted edition"
+    ]
   },
   {
     "name": "Rows AI",
@@ -28293,8 +29538,12 @@
     "platform": null,
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Elektronik tablo verilerini özetleme"
+    ],
+    "catalog_features_en": [
+      "Spreadsheet data summaries"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -28407,6 +29656,9 @@
         "AIToolBuzz · Devadigax",
         "AGIPicks",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "relation_tr": "Katalogdaki planlar Rows ürününe aittir.",
@@ -28892,12 +30144,14 @@
     "sources": [
       "AGIPicks",
       "AITrendTool",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://baipiaoji.com/en/tools/scispace"
+      "https://baipiaoji.com/en/tools/scispace",
+      "https://globalaiproductindex.com/products/scispace/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -28905,8 +30159,16 @@
     "platform": "web · extension",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · PDF answers cite specific sections of the uploaded paper.",
+      "EN · Explain highlighted text and produce section-wise summaries.",
+      "EN · Literature search supports comparing papers in a table."
+    ],
+    "catalog_features_en": [
+      "PDF answers cite specific sections of the uploaded paper.",
+      "Explain highlighted text and produce section-wise summaries.",
+      "Literature search supports comparing papers in a table."
+    ],
     "plans": [
       {
         "plan": "Premium",
@@ -29034,6 +30296,9 @@
       ],
       "advantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -29072,13 +30337,15 @@
       "AGIPicks",
       "Michaela Liegertová · AI Tools for Scientific Research",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/MichaLie/ai-tools-for-research/tree/084b1b29d1a77791b83303addd8e6655ff25a7ca",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/scite/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -29086,8 +30353,16 @@
     "platform": "web · api · extension",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Smart Citations distinguish supporting, contrasting and mentioning citation contexts.",
+      "EN · An AI assistant links research answers to source material.",
+      "EN · Collections organize papers for monitoring and review."
+    ],
+    "catalog_features_en": [
+      "Smart Citations distinguish supporting, contrasting and mentioning citation contexts.",
+      "An AI assistant links research answers to source material.",
+      "Collections organize papers for monitoring and review."
+    ],
     "plans": [
       {
         "plan": "Basic",
@@ -29222,6 +30497,9 @@
         "Michaela Liegertová · AI Tools for Scientific Research",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -29271,11 +30549,15 @@
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/",
-    "platform": null,
+    "platform": "Web",
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Sunum slaytları oluşturma"
+    ],
+    "catalog_features_en": [
+      "Presentation slide generation"
+    ],
     "plans": [
       {
         "plan": "Basic",
@@ -29373,6 +30655,12 @@
       ],
       "disadvantages": [
         "Awesome Tools"
+      ],
+      "platform": [
+        "Awesome Tools"
+      ],
+      "features": [
+        "AIToolBuzz · Devadigax"
       ]
     },
     "advantages_en": [
@@ -29580,8 +30868,12 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Müzik üretimi"
+    ],
+    "catalog_features_en": [
+      "Music generation"
+    ],
     "plans": [
       {
         "plan": "Creator",
@@ -29738,6 +31030,9 @@
       ],
       "advantages": [
         "eudk"
+      ],
+      "features": [
+        "eudk"
       ]
     },
     "advantages_en": [
@@ -29773,21 +31068,27 @@
     "sources": [
       "AI Tool Compass",
       "UgliAI Hub",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://aitoolcompass.net/data",
       "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290",
-      "https://baipiaoji.com/en/tools/cody"
+      "https://baipiaoji.com/en/tools/cody",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Codebase-aware assistance"
+    ],
+    "catalog_features_tr": [
+      "Kod tabanını bağlam olarak kullanma"
+    ],
     "free_plan": false,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
     "platform": null,
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -29821,6 +31122,12 @@
       ],
       "limits": [
         "Baipiaoji"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "features": [
+        "UgliAI Hub"
       ]
     },
     "logo": "assets/logos/AI-175-catalog.svg",
@@ -29872,11 +31179,13 @@
     "description_source": "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
     "sources": [
       "AGIPicks",
-      "AIToolBuzz · Devadigax"
+      "AIToolBuzz · Devadigax",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
-      "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc"
+      "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
+      "https://globalaiproductindex.com/products/speak/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -29884,8 +31193,16 @@
     "platform": null,
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Learn native-useful phrases through structured lessons",
+      "EN · Repeat speaking patterns in varied situations",
+      "EN · Practice back-and-forth conversations with an AI tutor and feedback"
+    ],
+    "catalog_features_en": [
+      "Learn native-useful phrases through structured lessons",
+      "Repeat speaking patterns in varied situations",
+      "Practice back-and-forth conversations with an AI tutor and feedback"
+    ],
     "plans": [
       {
         "plan": "Premium",
@@ -29963,6 +31280,9 @@
       ],
       "advantages": [
         "AIToolBuzz · Devadigax"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -30635,7 +31955,8 @@
       "OuterSpacee",
       "eudk",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -30643,14 +31964,15 @@
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": false,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "Text to song",
       "Lyrics generation",
@@ -30817,6 +32139,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -31036,7 +32361,8 @@
       "AITrendTool",
       "AI Tool Compass",
       "Kuponaut",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -31046,14 +32372,15 @@
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
       "https://github.com/kuponaut/awesome-ai-tool-pricing",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "AI avatars",
       "120+ languages",
@@ -31263,6 +32590,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -31306,21 +32636,23 @@
       "eudk",
       "CodingPlans",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://codingplans.dev/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": false,
     "access_status": "listed",
     "access_evidence": "https://codingplans.dev/data/",
     "platform": "extension · cli",
     "api_available": false,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "AI code completion",
       "Chat assistant",
@@ -31467,6 +32799,9 @@
       ],
       "advantages": [
         "ComparEdge"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -31513,8 +32848,16 @@
       "https://aitoolcompass.net/data",
       "https://globalaiproductindex.com/products/talkpal/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Practice speaking and writing in many target languages",
+      "Receive pronunciation and grammar feedback",
+      "Follow personalized learning and track progress"
+    ],
+    "catalog_features_tr": [
+      "EN · Practice speaking and writing in many target languages",
+      "EN · Receive pronunciation and grammar feedback",
+      "EN · Follow personalized learning and track progress"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://aitoolcompass.net/data",
@@ -31589,6 +32932,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "logo": "assets/logos/AI-186-catalog.svg",
@@ -31643,8 +32989,12 @@
     "source_links": [
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Conversational customer support"
+    ],
+    "catalog_features_tr": [
+      "Müşteri sorularını sohbetle yanıtlama"
+    ],
     "free_plan": null,
     "access_status": "lyro_intro",
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
@@ -31680,6 +33030,9 @@
         "AITrendTool"
       ],
       "disadvantages": [
+        "AITrendTool"
+      ],
+      "features": [
         "AITrendTool"
       ]
     },
@@ -31729,14 +33082,22 @@
     "description_en": "ByteDance's free, VS Code-based AI code editor with an autonomous SOLO mode that scaffolds and builds full-stack projects from a prompt",
     "sources": [
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/trae/"
     ],
-    "catalog_features_en": [],
-    "catalog_features_tr": [],
+    "catalog_features_en": [
+      "Code completion",
+      "Code generation"
+    ],
+    "catalog_features_tr": [
+      "Kod tamamlama",
+      "Kod üretimi"
+    ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
@@ -31867,6 +33228,9 @@
       "advantages": [
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "logo": "assets/logos/AI-188-mark.svg",
@@ -31924,7 +33288,8 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "AMPM-AIOPS 問問貓"
+      "AMPM-AIOPS 問問貓",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -31933,14 +33298,15 @@
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing"
+      "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Web",
     "api_available": false,
-    "open_source": null,
+    "open_source": false,
     "catalog_features_tr": [
       "AI music generation",
       "Custom lyrics",
@@ -32135,6 +33501,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
       ]
     },
     "advantages_en": [
@@ -32175,13 +33544,15 @@
       "AGIPicks",
       "OuterSpacee",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/uizard/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -32189,8 +33560,12 @@
     "platform": "Web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Sürükle-bırak düzenleme"
+    ],
+    "catalog_features_en": [
+      "Drag-and-drop editing"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -32348,6 +33723,9 @@
         "AGIPicks",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -32647,8 +34025,18 @@
     "platform": "web · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görselden video üretimi",
+      "Arka plan gürültüsünü azaltma",
+      "Altyazı araçları",
+      "Video düzenleme"
+    ],
+    "catalog_features_en": [
+      "Image-to-video generation",
+      "Background noise reduction",
+      "Subtitle tools",
+      "Video editing"
+    ],
     "plans": [
       {
         "plan": "Creator",
@@ -32805,6 +34193,9 @@
         "AITrendTool",
         "AGIPicks",
         "AI Tool Compass"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -33201,8 +34592,12 @@
     "platform": null,
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Hesaplama yoluyla soru yanıtlama"
+    ],
+    "catalog_features_en": [
+      "Computational question answering"
+    ],
     "plans": [
       {
         "plan": "Pro",
@@ -33284,6 +34679,9 @@
       ],
       "disadvantages": [
         "AI Tool Compass"
+      ],
+      "features": [
+        "eudk"
       ]
     },
     "advantages_en": [
@@ -33547,12 +34945,14 @@
     "sources": [
       "AGIPicks",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/writer/"
     ],
     "free_plan": false,
     "access_status": null,
@@ -33560,8 +34960,12 @@
     "platform": "web · api",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "İş akışı otomasyonu"
+    ],
+    "catalog_features_en": [
+      "Workflow automation"
+    ],
     "plans": [
       {
         "plan": "Starter",
@@ -33670,6 +35074,9 @@
       "advantages": [
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -34158,8 +35565,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "İş akışı otomasyonu"
+    ],
+    "catalog_features_en": [
+      "Workflow automation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -34294,6 +35705,9 @@
         "AGIPicks",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -34350,8 +35764,16 @@
     "platform": "Desktop",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · One-click download and run of open models",
+      "EN · Fully offline chat with local files staying private",
+      "EN · OpenAI-compatible local API server"
+    ],
+    "catalog_features_en": [
+      "One-click download and run of open models",
+      "Fully offline chat with local files staying private",
+      "OpenAI-compatible local API server"
+    ],
     "plans": [
       {
         "plan": "Open Source",
@@ -34427,6 +35849,9 @@
       ],
       "limits": [
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -34481,8 +35906,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Kendi sunucunda çok modelli sohbet"
+    ],
+    "catalog_features_en": [
+      "Self-hosted chat with multiple models"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -34550,6 +35979,9 @@
       ],
       "disadvantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -34760,8 +36192,12 @@
     "platform": "Desktop",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Dil modellerini yerel bilgisayarda çalıştırma"
+    ],
+    "catalog_features_en": [
+      "Local language model inference"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -34837,6 +36273,9 @@
       ],
       "disadvantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -34880,23 +36319,35 @@
       "eudk",
       "AITrendTool",
       "AI Tool Compass",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Tarek Masryo · GenAI Tools",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://baipiaoji.com/en/tools/lm-studio"
+      "https://baipiaoji.com/en/tools/lm-studio",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data",
+      "https://globalaiproductindex.com/products/lm-studio/"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843; https://aitoolcompass.net/data",
     "platform": "Desktop",
     "api_available": true,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": false,
+    "catalog_features_tr": [
+      "EN · Model catalog with one-click local downloads",
+      "EN · Chat UI with local documents (RAG)",
+      "EN · OpenAI-compatible local API server"
+    ],
+    "catalog_features_en": [
+      "Model catalog with one-click local downloads",
+      "Chat UI with local documents (RAG)",
+      "OpenAI-compatible local API server"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -35013,6 +36464,12 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -35071,8 +36528,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Ses kanallarını ayırma"
+    ],
+    "catalog_features_en": [
+      "Audio stem separation"
+    ],
     "plans": [
       {
         "plan": "Starter",
@@ -35216,6 +36677,9 @@
         "AGIPicks",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -35268,10 +36732,18 @@
     "access_status": null,
     "access_evidence": "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
     "platform": null,
-    "api_available": null,
+    "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Open-source ASR under the MIT license",
+      "EN · Transcription across dozens of languages",
+      "EN · Speech-to-English translation"
+    ],
+    "catalog_features_en": [
+      "Open-source ASR under the MIT license",
+      "Transcription across dozens of languages",
+      "Speech-to-English translation"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -35315,6 +36787,12 @@
       ],
       "limits": [
         "LocalModel.run"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "api": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -35339,7 +36817,11 @@
     "usage_limits": {
       "tr": "Yerel large-v3 modelini faster-whisper ile int8 çalıştırmak için katalog yaklaşık 2,5 GB ekran kartı belleği öneriyor.",
       "en": "For local large-v3 using faster-whisper int8 the catalog recommends about 2.5 GB of GPU memory."
-    }
+    },
+    "api_scope": [
+      "Barındırılan transkripsiyon API’si",
+      "Hosted transcription API"
+    ]
   },
   {
     "name": "Deepgram",
@@ -35356,23 +36838,31 @@
       "OuterSpacee",
       "AITrendTool",
       "AI Tool Compass",
-      "Global AI Product Index"
+      "Global AI Product Index",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://globalaiproductindex.com/products/deepgram/"
+      "https://globalaiproductindex.com/products/deepgram/",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": null,
     "access_status": "intro",
     "access_evidence": "https://globalaiproductindex.com/products/deepgram/",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": false,
+    "catalog_features_tr": [
+      "Metni seslendirme",
+      "Konuşmayı yazıya dökme"
+    ],
+    "catalog_features_en": [
+      "Text to speech",
+      "Speech to text"
+    ],
     "plans": [
       {
         "plan": "Growth",
@@ -35487,6 +36977,13 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "features": [
+        "AITrendTool",
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -35530,23 +37027,29 @@
       "OuterSpacee",
       "eudk",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Tarek Masryo · GenAI Tools"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://huggingface.co/datasets/tarekmasryo/genai-tools-platforms-data"
     ],
     "free_plan": null,
     "access_status": "intro",
     "access_evidence": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
     "platform": "Web",
     "api_available": true,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": false,
+    "catalog_features_tr": [
+      "Konuşmayı yazıya dökme"
+    ],
+    "catalog_features_en": [
+      "Speech to text"
+    ],
     "plans": [
       {
         "plan": "Free tier",
@@ -35709,6 +37212,12 @@
       ],
       "disadvantages": [
         "AITrendTool"
+      ],
+      "open_source": [
+        "Tarek Masryo · GenAI Tools"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -35759,8 +37268,12 @@
     "platform": null,
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Metni seslendirme"
+    ],
+    "catalog_features_en": [
+      "Text to speech"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -35804,6 +37317,9 @@
       ],
       "disadvantages": [
         "LocalModel.run"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -35854,8 +37370,12 @@
     "platform": null,
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Metni seslendirme"
+    ],
+    "catalog_features_en": [
+      "Text to speech"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -35899,6 +37419,9 @@
       ],
       "disadvantages": [
         "LocalModel.run"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -35951,8 +37474,12 @@
     "platform": null,
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Müzik üretimi"
+    ],
+    "catalog_features_en": [
+      "Music generation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -36019,6 +37546,9 @@
       ],
       "limits": [
         "LocalModel.run"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -36069,8 +37599,12 @@
     "platform": "Desktop",
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Image generation"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -36117,6 +37651,9 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -36391,7 +37928,8 @@
       "eudk",
       "AI Tool Compass",
       "AMPM-AIOPS 問問貓",
-      "Baipiaoji"
+      "Baipiaoji",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -36399,12 +37937,13 @@
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://aitoolcompass.net/data",
       "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
-      "https://baipiaoji.com/en/tools/removebg"
+      "https://baipiaoji.com/en/tools/removebg",
+      "https://globalaiproductindex.com/products/remove-bg/"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026; https://aitoolcompass.net/data",
-    "platform": null,
+    "platform": "windows, linux, android",
     "api_available": true,
     "open_source": null,
     "catalog_features_tr": [
@@ -36500,6 +38039,9 @@
       ],
       "disadvantages": [
         "Baipiaoji"
+      ],
+      "platform": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -36541,12 +38083,14 @@
     "sources": [
       "OuterSpacee",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/jenni-ai/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -36554,8 +38098,16 @@
     "platform": "Web",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Read, write and cite research in one workspace",
+      "EN · Upload PDFs and manage a research source library",
+      "EN · Use AI autocomplete and editing alongside citation export"
+    ],
+    "catalog_features_en": [
+      "Read, write and cite research in one workspace",
+      "Upload PDFs and manage a research source library",
+      "Use AI autocomplete and editing alongside citation export"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -36687,6 +38239,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -36739,8 +38294,12 @@
     "platform": "Web",
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Okunabilirlik analizi"
+    ],
+    "catalog_features_en": [
+      "Readability analysis"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -36807,6 +38366,9 @@
       ],
       "disadvantages": [
         "Awesome Tools"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -37061,7 +38623,7 @@
     "access_status": null,
     "access_evidence": "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026",
     "platform": null,
-    "api_available": null,
+    "api_available": true,
     "open_source": null,
     "catalog_features_tr": [
       "Product descriptions",
@@ -37137,6 +38699,9 @@
       ],
       "advantages": [
         "ComparEdge"
+      ],
+      "api": [
+        "ComparEdge"
       ]
     },
     "advantages_en": [
@@ -37155,7 +38720,11 @@
       "AI-106": "category_and_task",
       "AI-164": "category_and_task",
       "AI-196": "category_and_task"
-    }
+    },
+    "api_scope": [
+      "Katalogda API erişimi listeleniyor",
+      "API access listed in the dataset"
+    ]
   },
   {
     "name": "Phind",
@@ -37321,8 +38890,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Ajanlar için arama API’si"
+    ],
+    "catalog_features_en": [
+      "Search API for agents"
+    ],
     "plans": [
       {
         "plan": "Researcher",
@@ -37432,6 +39005,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -37482,8 +39058,12 @@
     "platform": "Web",
     "api_available": null,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Gizlilik odaklı arama"
+    ],
+    "catalog_features_en": [
+      "Privacy-focused search"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -37523,6 +39103,9 @@
         "OuterSpacee"
       ],
       "advantages": [
+        "OuterSpacee"
+      ],
+      "features": [
         "OuterSpacee"
       ]
     },
@@ -37564,8 +39147,12 @@
     "platform": "Web",
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Birden çok kaynaktan arama"
+    ],
+    "catalog_features_en": [
+      "Metasearch across sources"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -37611,6 +39198,9 @@
         "OuterSpacee"
       ],
       "disadvantages": [
+        "OuterSpacee"
+      ],
+      "features": [
         "OuterSpacee"
       ]
     },
@@ -37664,8 +39254,12 @@
     "platform": "Desktop",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görsel üretimi için düğüm tabanlı iş akışları"
+    ],
+    "catalog_features_en": [
+      "Node-based workflows for image generation"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -37774,6 +39368,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -37826,8 +39423,12 @@
     "platform": "Desktop",
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Stable Diffusion ile görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Stable Diffusion image generation"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -37871,6 +39472,9 @@
       ],
       "disadvantages": [
         "Awesome Tools"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -37905,11 +39509,13 @@
     "description_source": "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
     "sources": [
       "OuterSpacee",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Awesome Tools"
     ],
     "source_links": [
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://github.com/kritagyadubey/awesome-tools"
     ],
     "free_plan": true,
     "access_status": null,
@@ -37917,8 +39523,12 @@
     "platform": "Desktop",
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Düğüm tabanlı tuvalde görsel üretimi"
+    ],
+    "catalog_features_en": [
+      "Image generation on a node-based canvas"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -37982,6 +39592,9 @@
       "advantages": [
         "OuterSpacee",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Awesome Tools"
       ]
     },
     "advantages_en": [
@@ -38022,8 +39635,12 @@
     "platform": "Web",
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Stable Diffusion için web arayüzü"
+    ],
+    "catalog_features_en": [
+      "Web interface for Stable Diffusion"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -38063,6 +39680,9 @@
         "OuterSpacee"
       ],
       "advantages": [
+        "OuterSpacee"
+      ],
+      "features": [
         "OuterSpacee"
       ]
     },
@@ -38108,8 +39728,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Görselden video üretimi"
+    ],
+    "catalog_features_en": [
+      "Image-to-video generation"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -38193,6 +39817,9 @@
       "advantages": [
         "OuterSpacee",
         "AITrendTool"
+      ],
+      "features": [
+        "AITrendTool"
       ]
     },
     "advantages_en": [
@@ -38243,8 +39870,12 @@
     "platform": null,
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Videoyla ses üretimi"
+    ],
+    "catalog_features_en": [
+      "Video and audio generation"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -38288,6 +39919,9 @@
       ],
       "disadvantages": [
         "LocalModel.run"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -38336,8 +39970,12 @@
     "platform": null,
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Metin veya görsel girdiden video üretimi"
+    ],
+    "catalog_features_en": [
+      "Video generation from text or images"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -38374,6 +40012,9 @@
         "OuterSpacee"
       ],
       "advantages": [
+        "OuterSpacee"
+      ],
+      "features": [
         "OuterSpacee"
       ]
     },
@@ -38421,8 +40062,12 @@
     "platform": "Web",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Yazılım görevlerini ajanla yürütme"
+    ],
+    "catalog_features_en": [
+      "Agent-driven software engineering"
+    ],
     "plans": [
       {
         "plan": "Open Source",
@@ -38548,6 +40193,9 @@
         "OuterSpacee",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -38598,10 +40246,18 @@
     "access_status": null,
     "access_evidence": "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
     "platform": "CLI",
-    "api_available": null,
+    "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Native desktop app, CLI, and embeddable API",
+      "EN · Works with 15+ model providers, including local models via Ollama",
+      "EN · 70+ extensions through the Model Context Protocol"
+    ],
+    "catalog_features_en": [
+      "Native desktop app, CLI, and embeddable API",
+      "Works with 15+ model providers, including local models via Ollama",
+      "70+ extensions through the Model Context Protocol"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -38645,6 +40301,12 @@
       ],
       "disadvantages": [
         "Global AI Product Index"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "api": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -38665,7 +40327,11 @@
       "AI-017": "category_and_task",
       "AI-237": "category_and_task",
       "AI-043": "category_and_task"
-    }
+    },
+    "api_scope": [
+      "Yerel uygulamalara gömülebilen API",
+      "Embeddable API"
+    ]
   },
   {
     "name": "LangChain",
@@ -38681,13 +40347,15 @@
       "AGIPicks",
       "OuterSpacee",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/langchain/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -38695,8 +40363,16 @@
     "platform": "web · api · cli",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · LangChain, LangGraph, and deepagents open-source frameworks",
+      "EN · LangSmith platform for evaluation, observability, and deployment",
+      "EN · Sandboxes and governance for agent-generated code and sensitive actions"
+    ],
+    "catalog_features_en": [
+      "LangChain, LangGraph, and deepagents open-source frameworks",
+      "LangSmith platform for evaluation, observability, and deployment",
+      "Sandboxes and governance for agent-generated code and sensitive actions"
+    ],
     "plans": [
       {
         "plan": "Developer",
@@ -38823,6 +40499,9 @@
         "AGIPicks",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -38873,8 +40552,12 @@
     "platform": null,
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Durumu koruyan çok ajanlı iş akışları"
+    ],
+    "catalog_features_en": [
+      "Stateful multi-agent workflows"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -38911,6 +40594,9 @@
         "OuterSpacee"
       ],
       "advantages": [
+        "OuterSpacee"
+      ],
+      "features": [
         "OuterSpacee"
       ]
     },
@@ -38952,8 +40638,12 @@
     "platform": null,
     "api_available": null,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Birden çok ajan arasında konuşma"
+    ],
+    "catalog_features_en": [
+      "Multi-agent conversations"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -38990,6 +40680,9 @@
         "OuterSpacee"
       ],
       "advantages": [
+        "OuterSpacee"
+      ],
+      "features": [
         "OuterSpacee"
       ]
     },
@@ -39035,8 +40728,12 @@
     "platform": "api · web",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Ajanla tarayıcı otomasyonu"
+    ],
+    "catalog_features_en": [
+      "Agent-controlled browser automation"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -39096,6 +40793,9 @@
       ],
       "disadvantages": [
         "AITrendTool"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -39137,14 +40837,16 @@
       "OuterSpacee",
       "eudk",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/eudk/awesome-ai-tools/blob/626be08c52c330c8aadf000e7ad3046d16481904/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/llamaindex/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -39152,8 +40854,16 @@
     "platform": "web · api · cli",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Open-source framework with Workflows and LiteParse for local parsing",
+      "EN · LlamaCloud with LlamaParse, Extract, and Index services",
+      "EN · Parsing for 50+ unstructured file types, including charts and tables"
+    ],
+    "catalog_features_en": [
+      "Open-source framework with Workflows and LiteParse for local parsing",
+      "LlamaCloud with LlamaParse, Extract, and Index services",
+      "Parsing for 50+ unstructured file types, including charts and tables"
+    ],
     "plans": [
       {
         "plan": "Pay-as-you-go",
@@ -39277,6 +40987,9 @@
         "AGIPicks",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -39329,8 +41042,12 @@
     "platform": null,
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "Dil modeli tabanlı uygulama geliştirme"
+    ],
+    "catalog_features_en": [
+      "Language-model application development"
+    ],
     "plans": [
       {
         "plan": "Free",
@@ -39395,6 +41112,9 @@
       ],
       "disadvantages": [
         "Awesome Tools"
+      ],
+      "features": [
+        "OuterSpacee"
       ]
     },
     "advantages_en": [
@@ -39433,7 +41153,8 @@
       "CodingPlans",
       "AITrendTool",
       "AI Tool Compass",
-      "CostKite"
+      "CostKite",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://agipicks.com/data/",
@@ -39441,7 +41162,8 @@
       "https://codingplans.dev/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
       "https://aitoolcompass.net/data",
-      "https://costkite.com/data"
+      "https://costkite.com/data",
+      "https://globalaiproductindex.com/products/zed/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -39449,8 +41171,16 @@
     "platform": "Desktop",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Rust-based editor engineered for speed and low latency",
+      "EN · Built-in AI assistant for code edits and chat",
+      "EN · Real-time collaborative editing and screen sharing"
+    ],
+    "catalog_features_en": [
+      "Rust-based editor engineered for speed and low latency",
+      "Built-in AI assistant for code edits and chat",
+      "Real-time collaborative editing and screen sharing"
+    ],
     "plans": [
       {
         "plan": "Zed Personal",
@@ -39638,6 +41368,9 @@
         "CodingPlans",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "api_conflict": false,
@@ -39698,13 +41431,15 @@
       "OuterSpacee",
       "CodingPlans",
       "AITrendTool",
-      "AI Tool Compass"
+      "AI Tool Compass",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://codingplans.dev/data/",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://aitoolcompass.net/data"
+      "https://aitoolcompass.net/data",
+      "https://globalaiproductindex.com/products/kiro/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -39712,8 +41447,16 @@
     "platform": "Desktop",
     "api_available": false,
     "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Spec-driven development from prompt to tasks",
+      "EN · Autonomous agents with steering rules",
+      "EN · Event-driven hooks for automated checks"
+    ],
+    "catalog_features_en": [
+      "Spec-driven development from prompt to tasks",
+      "Autonomous agents with steering rules",
+      "Event-driven hooks for automated checks"
+    ],
     "plans": [
       {
         "plan": "Kiro Free",
@@ -39964,6 +41707,9 @@
         "CodingPlans",
         "AITrendTool",
         "AI Tool Compass"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [
@@ -40006,22 +41752,34 @@
       "AGIPicks",
       "OuterSpacee",
       "CodingPlans",
-      "AITrendTool"
+      "AITrendTool",
+      "Global AI Product Index",
+      "Wikidata · ürün alanları"
     ],
     "source_links": [
       "https://agipicks.com/data/",
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://codingplans.dev/data/",
-      "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843"
+      "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
+      "https://globalaiproductindex.com/products/warp/",
+      "https://www.wikidata.org/entity/Q123757936"
     ],
     "free_plan": true,
     "access_status": null,
     "access_evidence": "https://agipicks.com/data/; https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md; https://codingplans.dev/data/; https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
     "platform": "Desktop",
     "api_available": false,
-    "open_source": null,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "open_source": true,
+    "catalog_features_tr": [
+      "EN · Block-based terminal with modern editing and navigation",
+      "EN · Built-in AI agents for coding and command assistance",
+      "EN · Orchestration of external coding agents in one environment"
+    ],
+    "catalog_features_en": [
+      "Block-based terminal with modern editing and navigation",
+      "Built-in AI agents for coding and command assistance",
+      "Orchestration of external coding agents in one environment"
+    ],
     "plans": [
       {
         "plan": "Warp Free",
@@ -40205,6 +41963,12 @@
         "AGIPicks",
         "CodingPlans",
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
+      ],
+      "open_source": [
+        "Wikidata · ürün alanları"
       ]
     },
     "advantages_en": [
@@ -40246,12 +42010,14 @@
     "sources": [
       "OuterSpacee",
       "AITrendTool",
-      "CodingPlans"
+      "CodingPlans",
+      "Global AI Product Index"
     ],
     "source_links": [
       "https://github.com/OuterSpacee/awesome-ai-tools/blob/cc1de22994e324e98dfff4c349d6d4006ae95cf3/README.md",
       "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
-      "https://codingplans.dev/data/"
+      "https://codingplans.dev/data/",
+      "https://globalaiproductindex.com/products/opencode/"
     ],
     "free_plan": true,
     "access_status": null,
@@ -40259,8 +42025,16 @@
     "platform": "CLI",
     "api_available": true,
     "open_source": true,
-    "catalog_features_tr": [],
-    "catalog_features_en": [],
+    "catalog_features_tr": [
+      "EN · Terminal, desktop and web entry points for coding tasks",
+      "EN · Provider configuration for hosted models and local runtimes",
+      "EN · Separate planning and implementation agent roles"
+    ],
+    "catalog_features_en": [
+      "Terminal, desktop and web entry points for coding tasks",
+      "Provider configuration for hosted models and local runtimes",
+      "Separate planning and implementation agent roles"
+    ],
     "plans": [],
     "dataset_plans": [],
     "verified_plans": [],
@@ -40415,6 +42189,9 @@
       "advantages": [
         "OuterSpacee",
         "AITrendTool"
+      ],
+      "features": [
+        "Global AI Product Index"
       ]
     },
     "advantages_en": [

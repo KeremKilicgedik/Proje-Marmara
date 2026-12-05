@@ -23,7 +23,7 @@
     <text x="576" y="304" font-size="16">F4 · Kullandığı araca ücretsiz alternatif bulmak</text>
     <line x1="115" y1="355" x2="271" y2="368" stroke="#617585" stroke-width="1.4"/>
     <ellipse cx="576" cy="368" rx="305" ry="26" stroke="#42647c" fill="white"/>
-    <text x="576" y="373" font-size="16">F5 · İki ila dört aracı yan yana karşılaştırmak</text>
+    <text x="576" y="373" font-size="16">F5 · En az iki aracı yan yana karşılaştırmak</text>
     <line x1="115" y1="355" x2="271" y2="437" stroke="#617585" stroke-width="1.4"/>
     <ellipse cx="576" cy="437" rx="305" ry="26" stroke="#42647c" fill="white"/>
     <text x="576" y="442" font-size="16">F6 · Kullanım rehberini okumak ve resmî siteye gitmek</text>

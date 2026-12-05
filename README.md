@@ -1,6 +1,6 @@
 # Kullanım Atlası — Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi
 
-Marmara Üniversitesi — Yazılım Mühendisliği Temelleri dersi kapsamında geliştirilen; hazır anket ve kullanım veri seti analizine dayalı, kullanıcıdan hiçbir kişisel veri toplamadan çalışan etkileşimli yapay zekâ araç öneri ve karşılaştırma platformudur.
+Marmara Üniversitesi Yazılım Mühendisliği Temelleri dersi için geliştirdiğimiz AI Compass, 233 yapay zekâ aracını kullanım amacına ve ücret tercihine göre incelemeyi sağlar. Araç kartları açık lisanslı kataloglardan hazırlanır. Anket sonuçları ayrı istatistik bölümünde yer alır. Favoriler, puanlar ve notlar kullanıcının tarayıcısında saklanır.
 
 **Güncel AI Compass kataloğu** · [233 araçlık uygulama](AI_Compass/index.html) · [Çevrimdışı önizleme](AI_Compass/ONIZLEME.html) · [Veri kaynakları ve lisansları](AI_Compass/DATA_SOURCES.md) · [Kapsam raporu](AI_Compass/KAPSAM_RAPORU.txt). Çevrimdışı önizlemeyi indirip tarayıcıda açabilirsiniz.
 
@@ -23,13 +23,13 @@ Yapay zekâ araçlarının sayısının hızla artmasıyla birlikte kullanıcıl
 ### Kapsam İçi Özellikler
 1. **Doğrulanmış Araç Kataloğu:** Veri setindeki yapay zekâ araçlarını logoları, kullanım amaçları ve özet bilgileriyle listeleme.
 2. **Kapsam İçi Arama ve Filtreleme:** Yalnızca doğrulanmış veri seti içinde arama yapma; kullanım amacı, mevcut kullanılan araç ve ücret/kota durumuna göre filtreleme.
-3. **Maliyet ve Kota Şeffaflığı:** *Tamamen Ücretsiz*, *Belirli Kota/Token Sonrası Ücretli* ve *Ücretli* belirteçleriyle kullanım sınırlarını gösterme.
+3. **Ücret ve kota bilgileri:** Önerilerde kalıcı ücretsiz plan veya deneme erişimi seçilebilir. Kartlar kaynaktaki plan ve kullanım sınırlarını gösterir. Kaynakta sınır belirtilmemişse bu alan açıkça işaretlenir.
 4. **Ücretsiz Alternatif Önerisi:** Ücretli veya kota sınırlı araçlar için ücretsiz alternatifleri ve bu alternatiflerin bilinen dezavantajlarını sunma.
-5. **Çoklu Araç Karşılaştırma:** Seçilen 2 ila 4 aracı kullanım alanları, maliyet/kota koşulları, avantaj/dezavantajları ve ücretsiz alternatifleriyle yan yana kıyaslama.
-6. **Kullanım Rehberi ve Yerel Etkileşim:** Araç kartı açıldığında adım adım kullanım rehberi, resmî site bağlantısı ve yalnızca kullanıcının kendi tarayıcısında (`localStorage`) tutulan favori/puanlama sistemi.
+5. **Çoklu Araç Karşılaştırma:** Seçilen en az iki aracı kullanım alanları, maliyet/kota koşulları, avantaj/dezavantajları ve ücretsiz alternatifleriyle yan yana kıyaslama.
+6. **Kullanım Rehberi ve Yerel Etkileşim:** Araç kartı açıldığında kaynaklı özellikler, kullanım koşulları, ürün bağlantısı ve yalnızca kullanıcının kendi tarayıcısında (`localStorage`) tutulan favori/puanlama sistemi.
 
 ### Fonksiyonel Olmayan Gereksinimler
-* **Gizlilik:** Uygulama sunucu tarafında hiçbir kişisel veri, IP adresi veya kullanıcı yanıtı toplamaz ve saklamaz; tüm tercihler yalnızca kullanıcının tarayıcısında (`localStorage`) tutulur.
+* **Kişisel puanlar:** Her cihaz ve tarayıcı kendi puanlarını, ölçütlerini, notlarını ve favorilerini tutar. Kaydetme ve silme işlemleri sunucuya gönderilmez.
 * **Erişilebilirlik ve Uyumluluk:** Açılışta seçilebilen açık/koyu tema, Türkçe/İngilizce (TR/EN) dil desteği ve mobil/masaüstü uyumlu (responsive) arayüz sunar.
 
 ### Kapsam Dışı
@@ -39,13 +39,13 @@ Yapay zekâ araçlarının sayısının hızla artmasıyla birlikte kullanıcıl
 
 ### Varsayımlar
 * Kullanıcıların tarayıcılarında JavaScript ve yerel depolama (`localStorage`) özellikleri aktiftir.
-* Araçların ücret ve kota bilgileri, veri setinin güncellendiği tarihteki resmî kaynaklara dayanmaktadır.
+* Ücret ve kota bilgileri, kartta atıf yapılan veri setinin kayıt tarihini yansıtır. Sağlayıcıların hizmet durumu hakkındaki duyuruları ayrıca belirtilir.
 
 ---
 
 ## Literatür Özeti ve Yöntem Gerekçesi
 * **Literatür Özeti:** Mevcut yapay zekâ dizinleri (ör. *There's An AI For That*, *Futurepedia*) araçları genellikle yalnızca statik kategoriler altında listelemekte; ücretsiz/kota sınırlarını ve ücretsiz alternatiflerin dezavantajlarını karşılaştırmalı olarak sunmamaktadır.
-* **Yöntem Gerekçesi:** Ders kuralları gereği yeni kullanıcı verisi toplanamadığından, hazır ve doğrulanmış anket verilerine (Mendeley Data) dayalı **kural tabanlı öneri ve filtreleme** yöntemi seçilmiştir. Bu sayede sonuçlar şeffaf, açıklanabilir ve tamamen gizlilik odaklıdır.
+* **Yöntem Gerekçesi:** Ders kuralları gereği yeni kullanıcı verisi toplanamadığından, araç kataloğundaki amaç ve ücret alanları **kural tabanlı öneri ve filtreleme** için kullanılır. Mendeley anketi ayrı istatistik bölümünde gösterilir. Bu sayede sonuçlar şeffaf, açıklanabilir ve tamamen gizlilik odaklıdır.
 
 ---
 
@@ -64,12 +64,13 @@ Yapay zekâ araçlarının sayısının hızla artmasıyla birlikte kullanıcıl
 
 | Dosya / Klasör | Açıklama |
 | :--- | :--- |
-| `index.html`, `assets/style.css` | Uygulamanın sayfa yapısı, açık/koyu tema ve mobil uyumlu görünümü. |
-| `src/app.js`, `src/engine.js` | Arama, filtreleme, karşılaştırma, doğrulama ve `localStorage` yönetim mantığı. |
-| `data/reference.js` | Hazır veri setinden üretilen toplu istatistikler ve araç verileri (yeni yanıtlar eklenmez). |
+| `index.html`, `AI_Compass/index.html`, `AI_Compass/style.css` | Katalog giriş sayfası, açık/koyu tema ve mobil görünüm. |
+| `AI_Compass/app.js` | Arama, öneri, karşılaştırma, favoriler ve kişisel puanlar. |
+| `AI_Compass/data.json`, `AI_Compass/KAYNAK_SATIRLARI.json` | Araç kartları ve bu kartları destekleyen veri seti kayıtları. |
+| `kullanim-atlasi-prototip.html`, `src/`, `data/reference.js` | Önceki anket prototipi, hesaplama kodu ve toplu referans sayımları. |
 | `demo.html` | İnternet veya sunucu gerektirmeden çift tıklanarak açılabilen tek dosyalık sürüm. |
 | `scripts/` | Veri hazırlama (`prepare_data.py`) ve tek dosyalık demo üretme (`build_standalone.py`) betikleri. |
-| `tests/` | Hesaplama, filtreleme ve yerel veri temizleme davranışlarını doğrulayan Node.js testleri. |
+| `tests/`, `AI_Compass/tests/` | Prototipin Node.js testleri ve final kataloğunun tarayıcı testleri. |
 | `docs/` | Gereksinim analizi, UML diyagramları, veri/yöntem raporu ve sunum rehberi. |
 | `.github/` | Görev ve değişiklik şablonları. |
 
@@ -80,7 +81,10 @@ Yapay zekâ araçlarının sayısının hızla artmasıyla birlikte kullanıcıl
 ### 1. Tek Dosyalık Demo (Sunum İçin)
 Depodaki `demo.html` dosyasını indirip doğrudan tarayıcıda açabilirsiniz.
 
+**Final uygulamasının testleri:** Depo kökünde `npm ci`, `npx playwright install chromium` ve `npm run test:catalog`. Eski anket motoru testleri ayrıca `npm run test:prototype` ile çalışır.
+
 ### 2. Yerel Sunucu ile Geliştirme
 Proje klasöründe aşağıdaki komutu çalıştırıp tarayıcıdan `http://127.0.0.1:8000` adresine gidin:
 ```bash
 python -m http.server 8000 --bind 127.0.0.1
+```
