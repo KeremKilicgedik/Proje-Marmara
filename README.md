@@ -1,8 +1,10 @@
-# Kullanım Atlası — Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi
+# AI Compass — Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi
 
 Marmara Üniversitesi Yazılım Mühendisliği Temelleri dersi için geliştirdiğimiz AI Compass, 233 yapay zekâ aracını kullanım amacına ve ücret tercihine göre incelemeyi sağlar. Araç kartları açık lisanslı kataloglardan hazırlanır. Anket sonuçları ayrı istatistik bölümünde yer alır. Favoriler, puanlar ve notlar kullanıcının tarayıcısında saklanır.
 
 **Güncel AI Compass kataloğu** · [233 araçlık uygulama](AI_Compass/index.html) · [Çevrimdışı önizleme](AI_Compass/ONIZLEME.html) · [Veri kaynakları ve lisansları](AI_Compass/DATA_SOURCES.md) · [Kapsam raporu](AI_Compass/KAPSAM_RAPORU.txt). Çevrimdışı önizlemeyi indirip tarayıcıda açabilirsiniz.
+
+[Proje belgeleri](docs/README.md) · [Final işleri ve test sonuçları](docs/final-takip.md) · [Kanban panosu](https://github.com/users/KeremKilicgedik/projects/1)
 
 * **GitHub Deposu:** https://github.com/KeremKilicgedik/Proje-Marmara
 * **Hızlı Sunum (Demo):** Depodaki `demo.html` dosyasını indirip çift tıklayarak sunucu veya internet bağlantısı olmadan çalıştırabilirsiniz.
@@ -21,8 +23,8 @@ Yapay zekâ araçlarının sayısının hızla artmasıyla birlikte kullanıcıl
 ## Kapsam ve Gereksinimler
 
 ### Kapsam İçi Özellikler
-1. **Doğrulanmış Araç Kataloğu:** Veri setindeki yapay zekâ araçlarını logoları, kullanım amaçları ve özet bilgileriyle listeleme.
-2. **Kapsam İçi Arama ve Filtreleme:** Yalnızca doğrulanmış veri seti içinde arama yapma; kullanım amacı, mevcut kullanılan araç ve ücret/kota durumuna göre filtreleme.
+1. **Araç kataloğu:** 233 aracı logoları, kullanım alanları, kaynakları ve kayıtlarda bulunan özellikleriyle listeleme.
+2. **Arama ve filtreleme:** Katalogda ad, kategori ve erişim durumuyla arama. Öneri ekranında amaç ve ücret tercihini seçme, hâlihazırda kullanılan aracı sonuçlardan çıkarma.
 3. **Ücret ve kota bilgileri:** Önerilerde kalıcı ücretsiz plan veya deneme erişimi seçilebilir. Kartlar kaynaktaki plan ve kullanım sınırlarını gösterir. Kaynakta sınır belirtilmemişse bu alan açıkça işaretlenir.
 4. **Ücretsiz Alternatif Önerisi:** Ücretli veya kota sınırlı araçlar için ücretsiz alternatifleri ve bu alternatiflerin bilinen dezavantajlarını sunma.
 5. **Çoklu Araç Karşılaştırma:** Seçilen en az iki aracı kullanım alanları, maliyet/kota koşulları, avantaj/dezavantajları ve ücretsiz alternatifleriyle yan yana kıyaslama.

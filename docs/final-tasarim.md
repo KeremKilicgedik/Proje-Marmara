@@ -1,6 +1,6 @@
 # Araç kataloğu ve öneri sisteminin tasarımı
 
-Üç diyagramda, kullanıcının yapabileceği işlemleri, bir önerinin ekrana nasıl geleceğini ve araç bilgilerinin birbiriyle ilişkisini gösteriyoruz. Aktivite ve sınıf diyagramlarını final kodu depoya geldiğinde yeniden gözden geçireceğiz. [Final gereksinimleri](gereksinim-analizi.md)
+Üç diyagramda, kullanıcının yapabileceği işlemleri, bir önerinin ekrana nasıl geleceğini ve araç bilgilerinin birbiriyle ilişkisini gösteriyoruz. Öneri kuralları ve karşılaştırma tablosu [uygulama kodunda](../AI_Compass/app.js) bulunur. Sınıf diyagramı uygulamanın kavramsal modelidir. [Final gereksinimleri](gereksinim-analizi.md)
 
 ## Kullanım senaryosu diyagramı
 
@@ -31,7 +31,7 @@ flowchart TD
     N --> O
 ```
 
-Kullanıcı tercihlerini seçtiğinde uygulama bu koşullara uyan araçları arar. Eşleşme varsa gerekçesini gösterir, yoksa seçimleri ekranda tutar ve kullanıcının yeniden denemesine izin verir. Karşılaştırma iki araçla açılır ve sabit bir üst sınır uygulanmaz.
+Kullanıcı tercihlerini seçtiğinde uygulama bu koşullara uyan araçları arar. Güncel önerilerden geçmiş hizmet kayıtlarını, etkin olmayan hizmetleri ve kullanıcının seçtiği mevcut aracı çıkarır. Ana kategori ve ek kullanım alanları üzerinden eşleşme arar. Eşleşme varsa gerekçesini gösterir, yoksa seçimleri ekranda tutar ve kullanıcının yeniden denemesine izin verir. Karşılaştırma iki araçla açılır ve sabit bir üst sınır uygulanmaz.
 
 ## Sınıf diyagramı
 

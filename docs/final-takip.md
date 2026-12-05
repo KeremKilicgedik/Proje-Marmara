@@ -2,15 +2,16 @@
 
 Final sürümü 233 araç içeriyor. Aşağıdaki tablo ekipteki iş dağılımını gösteriyor. Çalıştırılan testlerin sonuçları sayfanın sonunda yer alıyor. [Final gereksinimleri](gereksinim-analizi.md)
 
-| Sorumlu | İş | Tamamlandığını nasıl anlayacağız? |
+[GitHub Kanban panosu](https://github.com/users/KeremKilicgedik/projects/1)
+
+| İş | 5 Aralık itibarıyla durum | Kontrol veya sonraki adım |
 |---|---|---|
-| Suhayb Alalwohs | Araç kataloğunu depoya eklemek | Bir kayıttan aracın kimliğine, kullanım amacına, ücretine, kotasına, rehberine ve resmî sitesine ulaşabiliyoruz. Kataloğun kaynağı, sürümü, erişim tarihi ve lisansı belgede yazıyor. |
-| Seyfettin Ökmen | Arayüzü ve sunum demosunu hazırlamak | Katalogdan bir araç kartını açabiliyoruz. Türkçe ve İngilizce arasında geçiş yapabiliyor, açık veya koyu temayı seçebiliyoruz. Arama ve karşılaştırmayı telefonda ve yalnızca klavye kullanarak tamamlayabiliyoruz. |
-| Umut Yaş | Katalogdaki araçlarla arama, öneri ve karşılaştırmayı çalıştırmak | Öneriler amaç ve ücret tercihlerine uyuyor. Eşleşme yoksa ekranda uygun araç bulunamadığı yazıyor. Karşılaştırma en az iki araçla çalışıyor. Favoriler ve kişisel puanlar sayfayı yenileyince son hâliyle geliyor. |
-| Kerem Kılıçgedik | Üç UML diyagramını uygulamayla karşılaştırmak | Diyagramlardaki işlemler, veri yapıları ve her şeklin altındaki açıklama final sürümüyle uyuşuyor. |
-| Kerem Kılıçgedik | README’yi ve yayın bağlantısını kontrol etmek | README’deki adımları izleyerek uygulamayı açabiliyoruz. Yayın bağlantısı hem telefonda hem bilgisayarda çalışıyor. |
-| Ekip | Final sürümünü denemek | Test kaydında tarih, sürüm, ortam, beklenen sonuç ve ekranda görülen sonuç yer alıyor. Hangi testlerin geçtiği ve hangilerinde sorun çıktığı kayıttan anlaşılabiliyor. |
-| Kerem Kılıçgedik | Raporu ve teslim dosyalarını hazırlamak | IEEE Conference A4 PDF, LaTeX kaynakları, görseller ve Overleaf görüntüleme bağlantısı hazır. Kaynak ve lisans bilgileri kullanılan dosyalarla, katkı ve yapay zekâ beyanları yapılan işle örtüşüyor. |
+| Kataloğu siteye bağlama | Tamamlandı | 233 araç iki dilde açıldı. [Kaynağı eksik alanlar](../AI_Compass/KAPSAM_RAPORU.txt) ayrıca izleniyor. |
+| Öneri, karşılaştırma ve kişisel puanlar | Temel akışlar test edildi | Aşağıdaki kayıt ücret tercihlerini, altılı karşılaştırmayı ve kişisel puanları kapsıyor. |
+| Arayüz ve final demosu | Dar ekran kontrolü tamamlandı | Gerçek telefonda ve yalnızca klavyeyle arama, seçim ve karşılaştırma provası kaydedilecek. |
+| UML ve rapor | Üç diyagram ve test bulguları belgelerde | Numaralandırılmış şekiller, metin içi atıflar, ekip katkıları ve raporun PDF çıktısı kontrol edilecek. |
+| Yayın | Depoda çevrimdışı demo var | Standart GitHub Pages adresi kontrolde 404 döndürdü. Ekip teslim adresini belirleyip telefon ve bilgisayardan açılışı doğrulayacak. |
+| Teslim | LaTeX taslağı hazır | IEEE Conference A4 PDF, kaynak dosyaları, görseller ve Overleaf görüntüleme bağlantısı bir araya getirilecek. |
 
 [Tasarım ve UML](final-tasarim.md) · [LaTeX rapor taslağı](final-rapor-taslagi.tex)
 

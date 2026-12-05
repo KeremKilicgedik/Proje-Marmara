@@ -12,8 +12,7 @@
 \maketitle
 
 \begin{abstract}
-Bir yapay zekâ aracını seçerken aracın hangi işleri desteklediği kadar, bu işlerin ücretsiz planda yapılıp yapılamadığı da önem taşır. Bu projede kullanıcının amacına, kullandığı araca ve ücret tercihine göre katalogda arama yapabileceği bir web uygulaması tasarlıyoruz. Kullanıcı en az iki aracı aynı tabloda inceleyebilecek, her önerinin neden gösterildiğini görebilecek ve kendi değerlendirmelerini tarayıcısında saklayabilecek. Bu taslak, uygulamanın gereksinimlerini ve tasarımını açıklamaktadır.
-% Final özetini gerçek test sonuçlarıyla 150--250 kelimeye tamamlayın.
+Bir yapay zekâ aracını seçerken kullanıcının yapmak istediği iş, erişim koşulları ve hâlihazırda kullandığı araç birlikte değerlendirilmelidir. Bu çalışmada bu üç tercihi kullanarak bir katalogda arama, öneri ve karşılaştırma yapmaya olanak veren AI Compass adlı web uygulamasını geliştirdik. Katalog, açık lisanslı veri kümelerinden derlenen 233 araç kaydı içerir. Kartlardaki bilgilerin hangi kayıtlardan geldiği araç kimliği üzerinden izlenebilir. Öneriler kullanım alanına ve ücret tercihine göre oluşturulur. Kullanıcı seçtiği araçların özelliklerini aynı tabloda inceleyebilir ve kişisel değerlendirmelerini tarayıcısında saklayabilir. Uygulamayı hem yerel sunucu üzerinden hem de çevrimdışı bir dosya olarak denedik. Her iki ortamda altı aracın karşılaştırılması, bir puanın kaydedilmesi ve silinmesi tamamlandı. Çevrimdışı denemede tüm araçların Türkçe ve İngilizce ayrıntı görünümleri açıldı. Her araç için en az bir özellik ve alternatif bulunmasına karşın, kullanılan veri kümeleri 45 aracın kullanım sınırını ve 17 aracın dezavantajını belirlemeye yeterli olmadı. Bu alanlar kullanıcıya eksik olarak gösterilir. Çalışmanın bulguları uygulama davranışını ve veri kapsamını açıklar. Önerilerin kullanıcı memnuniyetine etkisi bu çalışmada ölçülmemiştir.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -29,8 +28,8 @@ Kumar'ın anketi, katılımcıların hangi yapay zekâ araçlarını hangi amaç
 
 \section{Yöntem}
 \subsection{Kullanıcı tercihleri ve uygulamanın yapısı}
-Final uygulamasını HTML, CSS ve JavaScript ile tasarlıyoruz. Kullanıcı amacını ve ücret tercihini seçer. Kullandığı bir araç varsa onu da belirtebilir. Karşılaştırma tablosunda her satır aynı özelliği gösterir. Favoriler ve kişisel kriter puanları kullanıcının tarayıcısında tutulur.
-% Çalışan sürümün bileşenleri ve bağımlılık sürümleri burada belirtilecek.
+Final uygulamasını HTML, CSS ve JavaScript ile geliştirdik. Kullanıcı amacını ve ücret tercihini seçer. Kullandığı bir araç varsa onu da belirtebilir. Karşılaştırma tablosunda her satır aynı özelliği gösterir. Favoriler ve kişisel kriter puanları kullanıcının tarayıcısında tutulur.
+Çevrimdışı sürümde katalog, görseller ve arayüz kodu tek HTML dosyasına gömülür. Tarayıcı testlerinde Playwright 1.62.1 kullanılır.
 
 \subsection{Anket verisi ve araç kataloğu}
 İlk prototipte Mendeley Data'daki anketin 1.481 kaydından elde edilen toplu sayımları kullandık \cite{kumar}. Final kataloğunda ise her kayıt bir aracı tanımlar. Ücret, kota, kullanım adımları ve resmî bağlantı bu kayda aittir.
@@ -42,20 +41,20 @@ Kullanım senaryosu diyagramında tek aktör kullanıcıdır. Dokuz kullanım se
 % Son diyagramları ekleyin. Her şekli metinde numarasıyla anın, 2--3 cümleyle açıklayın ve kaynağını belirtin.
 
 \subsection{Öneriler nasıl seçiliyor?}
-Tasarıma göre önce kullanım amacına ve ücret tercihine uyan araçlar seçilir. Bir aracın hangi nedenle önerildiği sonuçla birlikte gösterilir. Uygun kayıt yoksa uygulama bunu bildirir ve kullanıcının tercihlerini korur.
+Öneri ekranında önce kullanım amacına ve ücret tercihine uyan araçlar seçilir. Bir aracın hangi nedenle önerildiği sonuçla birlikte gösterilir. Uygun kayıt yoksa uygulama bunu bildirir ve kullanıcının tercihlerini korur.
 % Sıralama, mevcut aracı ele alma ve eksik bilgi kurallarını final koduyla karşılaştırın.
 
 \section{Bulgular}
-Final sürümünün test sonuçları henüz bu taslağa eklenmemiştir.
+5 Aralık 2026 tarihinde, \texttt{88ac5a3} sürümüne ait test kaydında, Windows ve Chromium üzerinde hem yerel sunucuda hem çevrimdışı önizlemede altı aracın aynı tabloda açıldığı görüldü. Puan ve not sayfa yenilendiğinde korundu, silme işlemi formu temizledi. Kişisel değerlendirmeler için sunucuya istek gönderilmedi. Çevrimdışı denemede 233 logo yüklendi ve iki dilde toplam 466 kart görünümü açıldı. Depo kökündeki 22 Node.js testi geçti.
 % Her denemede kullanılan sürümü, tarihi, ortamı, senaryoyu, beklenen ve gözlenen sonucu kaydedin.
 % Ölçüm tablolarına ve ekran görüntülerine metin içinde numaralarıyla atıf verin.
 
 \section{Sonuç ve Sınırlılıklar}
-Öneriler katalogdaki araçlarla sınırlıdır. Bir sağlayıcı ücretini ya da kotasını değiştirdiğinde katalogdaki bilgi güncelliğini yitirebilir. Bu nedenle raporda ücret ve kota bilgilerinin son kontrol tarihine yer verilmesi gerekir.
+233 kartın 68’inde platform, 66’sında API erişimi, 155’inde ise açık kaynak durumu veri kümelerinden belirlenemedi. Bir sağlayıcı ücretini ya da kotasını değiştirdiğinde katalogdaki bilgi güncelliğini yitirebilir. Bu nedenle raporda ücret ve kota bilgilerinin son kontrol tarihine yer verilmesi gerekir.
 % Testten sonra hangi işlevlerin doğrulandığını ve hangi sorunların sürdüğünü yazın.
 
 \section*{Ekip Katkıları ve Yapay Zekâ Kullanımı}
-UML taslakları ve bu raporun ilk metni hazırlanırken Codex kullanıldı. Codex ayrıca proje belgelerinin başlık ve açıklamalarının Türkçe düzenlemesine yardımcı oldu.
+UML taslakları ve bu raporun ilk metni hazırlanırken Codex kullanıldı. Codex ayrıca katalog kayıtlarının işlenmesinde, uygulama ve test kodunun hazırlanmasında, belgelerin Türkçe düzenlenmesinde ve test kayıtlarının rapora aktarılmasında kullanıldı.
 % Teslimden önce ekip üyelerinin tamamladığı işleri sürüm geçmişi ve teslim dosyalarıyla doğrulayın.
 % Diğer yapay zekâ kullanımlarını içerik üretimi ve dil düzenlemesi ayrımını koruyarak belirtin.
 

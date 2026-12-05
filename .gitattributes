@@ -6,3 +6,5 @@
 *.py text eol=lf
 *.yml text eol=lf
 *.svg text eol=lf
+# Preserve the exact bytes used for dataset checksums on every platform.
+AI_Compass/veri_kaynaklari/** -text

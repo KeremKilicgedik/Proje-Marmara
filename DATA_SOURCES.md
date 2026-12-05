@@ -1,4 +1,6 @@
 # Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi
+Bu belge kökteki 1 Aralık tarihli 200 araçlık veri teslimini açıklar. Sitede kullanılan 233 araçlık katalog için [AI Compass veri kaynaklarına](AI_Compass/DATA_SOURCES.md) bakın.
+
 ## Veri kaynakları, lisanslar ve yöntem / Data sources, licences and methodology
 
 **İnceleme tarihi / Review date:** 1 Aralık 2026 / 1 December 2026  
