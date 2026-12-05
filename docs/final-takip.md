@@ -4,14 +4,14 @@ Final sürümü 233 araç içeriyor. Aşağıdaki tablo ekipteki iş dağılım�
 
 [GitHub Kanban panosu](https://github.com/users/KeremKilicgedik/projects/1)
 
-5 Aralık tarihli pano kontrolünde beş eski görev kapalıydı. Final için yedi kart eklendi. Katalog teslimi ve temel tarayıcı testleri tamamlandı. Rapor ve UML çalışması sürüyor. Sıradaki iş yayın adresini doğrulamak. Telefon ve klavye provası, eksik veri alanlarının takibi ve son teslim paketi panoda ayrı kartlarda izleniyor.
+5 Aralık tarihli pano kontrolünde beş eski görev kapalıydı. Final için yedi kart eklendi. Katalog teslimi ve temel tarayıcı testleri tamamlandı. Üç UML şekli raporda. Kaynakça ve ekip beyanlarının kontrolü sürüyor. Sıradaki iş yayın adresini doğrulamak. Telefon ve klavye provası, eksik veri alanlarının takibi ve son teslim paketi panoda ayrı kartlarda izleniyor.
 
 | İş | 5 Aralık itibarıyla durum | Kontrol veya sonraki adım |
 |---|---|---|
 | Kataloğu siteye bağlama | Tamamlandı | 233 araç iki dilde açıldı. [Kaynağı eksik alanlar](../AI_Compass/KAPSAM_RAPORU.txt) ayrıca izleniyor. |
 | Öneri, karşılaştırma ve kişisel puanlar | Temel akışlar test edildi | Aşağıdaki kayıt ücret tercihlerini, altılı karşılaştırmayı ve kişisel puanları kapsıyor. |
 | Arayüz ve final demosu | Dar ekran kontrolü tamamlandı | Gerçek telefonda ve yalnızca klavyeyle arama, seçim ve karşılaştırma provası kaydedilecek. |
-| UML ve rapor | Üç diyagram ve test bulguları belgelerde | Numaralandırılmış şekiller, metin içi atıflar, ekip katkıları ve raporun PDF çıktısı kontrol edilecek. |
+| UML ve rapor | Üç UML şekli numaraları, açıklamaları ve kaynaklarıyla [rapor PDF’inde](final-rapor-taslagi.pdf) | Kaynakça, ekip katkıları ve yapay zekâ beyanı son teslimden önce ekiple kontrol edilecek. |
 | Yayın | Depoda çevrimdışı demo var | Standart GitHub Pages adresi kontrolde 404 döndürdü. Ekip teslim adresini belirleyip telefon ve bilgisayardan açılışı doğrulayacak. |
 | Teslim | LaTeX taslağı hazır | IEEE Conference A4 PDF, kaynak dosyaları, görseller ve Overleaf görüntüleme bağlantısı bir araya getirilecek. |
 

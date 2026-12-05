@@ -15,9 +15,11 @@
 \usepackage[hidelinks]{hyperref}
 
 \begin{document}
+\shorthandoff{=}
 \title{Yapay Zekâ Araç Öneri ve Karşılaştırma Sistemi}
 \author{\IEEEauthorblockN{Kerem Kılıçgedik, Seyfettin Ökmen, Suhayb Alalwohs, Umut Yaş}
 \IEEEauthorblockA{Marmara Üniversitesi\\Yazılım Mühendisliği Temelleri}}
+\renewcommand{\figurename}{Şekil}
 \maketitle
 
 \begin{abstract}
@@ -45,9 +47,32 @@ Final uygulamasını HTML, CSS ve JavaScript ile geliştirdik. Kullanıcı amac�
 % Katalog için doğrulanan kaynak adı, sürüm, URL, erişim tarihi ve lisansı ekleyin.
 
 \subsection{Kullanım senaryosu, aktivite ve sınıf diyagramları}
-Kullanım senaryosu diyagramında tek aktör kullanıcıdır. Dokuz kullanım senaryosu, gereksinimlerdeki F1--F9 kodlarını taşır. Örneğin F4, kullanılan araca ücretsiz bir alternatif bulmayı, F5 ise seçilen araçları yan yana karşılaştırmayı anlatır. Aktivite diyagramı öneri isteğini izler ve eşleşme bulunamadığında kullanıcının tercihlerine nasıl döndüğünü açıklar. Sınıf diyagramında katalog, araç ve tercihler arasındaki ilişkiler ile kişisel kayıtların araç kimliğine nasıl bağlandığı görülür.
-% Kaynaklar: final-tasarim.md ve final-use-case.svg.
-% Son diyagramları ekleyin. Her şekli metinde numarasıyla anın, 2--3 cümleyle açıklayın ve kaynağını belirtin.
+Şekil~\ref{uml:kullanim-senaryosu}’deki kullanım senaryosu diyagramında kullanıcı F1–F9 ile gösterilen dokuz işlemi başlatabilir. Kullanıcı bir aracın ücretsiz alternatifini inceleyebilir veya seçtiği iki ya da daha fazla aracı aynı ölçütlerle karşılaştırabilir.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\columnwidth]{uml/kullanim-senaryosu.pdf}
+\caption{Kullanım senaryoları. Proje tasarımı, gereksinimler, F1–F9 \cite{compass}.}
+\label{uml:kullanim-senaryosu}
+\end{figure}
+
+Şekil~\ref{uml:aktivite}’deki aktivite diyagramı tek bir öneri isteğini izler. Uygulama mevcut aracı, geçmiş kayıtları ve etkin olmayan araçları eler, ardından kullanım alanı ve ücret koşulunu uygular. Eşleşme yoksa kullanıcı tercihlerini değiştirebilir.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\columnwidth]{uml/aktivite.pdf}
+\caption{Öneri isteğinin işlenmesi. Proje tasarımı, öneri kuralları \cite{compass}.}
+\label{uml:aktivite}
+\end{figure}
+
+Şekil~\ref{uml:sinif}’teki sınıf diyagramında katalog araç kayıtlarını içerir, öneri motoru ise kataloğu ve kullanıcı tercihlerini okur. Karşılaştırma seçilen araçların kimliklerini kullanır. Favoriler, puanlar ve notlar aynı kimliklerle tarayıcıda saklanır.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\columnwidth]{uml/sinif.pdf}
+\caption{Katalog ve kişisel kayıtların kavramsal sınıf modeli. Proje tasarımı, katalog ve yerel kayıt işlemleri \cite{compass}.}
+\label{uml:sinif}
+\end{figure}
 
 \subsection{Öneriler nasıl seçiliyor?}
 Öneri ekranında önce kullanım amacına ve ücret tercihine uyan araçlar seçilir. Bir aracın hangi nedenle önerildiği sonuçla birlikte gösterilir. Uygun kayıt yoksa uygulama bunu bildirir ve kullanıcının tercihlerini korur.
@@ -71,5 +96,7 @@ UML taslakları ve bu raporun ilk metni hazırlanırken Codex kullanıldı. Code
 \bibitem{kumar}
 A. Kumar, \emph{AI Tools and Technology Trends}, Mendeley Data, v1.
 DOI \href{https://doi.org/10.17632/wphjf9t7bv.1}{10.17632/wphjf9t7bv.1}.
+\bibitem{compass}
+AI Compass proje ekibi, \emph{Final gereksinimleri ve uygulama kodu}, 5 Aralık 2026, sürüm \texttt{f2f8620}. \href{https://github.com/KeremKilicgedik/Proje-Marmara/tree/f2f8620}{Proje deposu}.
 \end{thebibliography}
 \end{document}
