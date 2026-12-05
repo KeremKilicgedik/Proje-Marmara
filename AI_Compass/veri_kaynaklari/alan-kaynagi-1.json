@@ -1,0 +1,18 @@
+{
+  "source": "Happy Valley",
+  "attribution": "Happy Valley",
+  "url": "https://happyvalley.dev/data",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "records": {
+    "AI-088": {
+      "tool": "intercom-fin",
+      "plan": "Fin AI Agent",
+      "price": "$0.99",
+      "period": "outcome",
+      "note": "With any helpdesk: $49/mo minimum incl. 50 outcomes",
+      "price_checked_on": "2026-10-20",
+      "pricing_url": "https://fin.ai/pricing"
+    }
+  }
+}

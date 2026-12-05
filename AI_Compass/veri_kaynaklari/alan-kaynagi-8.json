@@ -1,0 +1,74 @@
+{
+  "source": "ArtificialIntelligences.com",
+  "attribution": "ArtificialIntelligences.com (https://artificialintelligences.com/data)",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "records": {
+    "AI-132": {
+      "tool": "ocoya",
+      "tool_name": "Ocoya",
+      "category": "marketing",
+      "plan": "Starter",
+      "plan_order": 1,
+      "price_usd": 29,
+      "billing": "mo",
+      "seats": null,
+      "basis": "billed monthly; 1 user, 5 social profiles, 300 credits/mo",
+      "price_label": null,
+      "free_trial_days": 7,
+      "verified": "2026-10-25",
+      "source_url": "https://www.ocoya.com/pricing",
+      "page": "https://artificialintelligences.com/tools/ocoya"
+    },
+    "AI-130": {
+      "tool": "novelai",
+      "tool_name": "NovelAI",
+      "category": "writing",
+      "plan": "Tablet",
+      "plan_order": 2,
+      "price_usd": 10,
+      "billing": "mo",
+      "seats": null,
+      "basis": "1,000 Anlas/mo",
+      "price_label": null,
+      "free_trial_days": null,
+      "verified": "2026-10-25",
+      "source_url": "https://docs.novelai.net/en/subscription/",
+      "page": "https://artificialintelligences.com/tools/novelai"
+    },
+    "AI-086": {
+      "tool": "hypotenuse-ai",
+      "tool_name": "Hypotenuse AI",
+      "category": "writing",
+      "plan": "Basic",
+      "plan_order": 1,
+      "price_usd": null,
+      "billing": "custom",
+      "seats": null,
+      "basis": "1 seat, free trial available",
+      "price_label": null,
+      "free_trial_days": null,
+      "verified": "2026-10-25",
+      "source_url": "https://www.hypotenuse.ai/pricing",
+      "page": "https://artificialintelligences.com/tools/hypotenuse-ai"
+    },
+    "AI-148": {
+      "tool": "predis-ai",
+      "tool_name": "Predis.ai",
+      "category": "marketing",
+      "plan": "Core",
+      "plan_order": 1,
+      "price_usd": 19,
+      "billing": "mo",
+      "seats": null,
+      "basis": "billed annually ($230/yr); 1,300 credits/mo, 1 brand",
+      "price_label": null,
+      "free_trial_days": 3,
+      "verified": "2026-10-25",
+      "source_url": "https://predis.ai/pricing",
+      "page": "https://artificialintelligences.com/tools/predis-ai"
+    }
+  }
+}

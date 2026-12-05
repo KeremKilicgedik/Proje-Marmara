@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Yapay zekâ araçlarını amacınıza, ücretsiz kota sınırlarına ve alternatiflerine göre karşılaştıran Marmara Üniversitesi projesi." />
+  <title>Kullanım Atlası · Yapay Zekâ Araç Rehberi</title>
+  <style>
+    :root {
+      --bg: #07131d;
+      --surface: #0e2233;
+      --surface-alt: #16324a;
+      --text: #f0f9ff;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.22);
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+    }
+
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-soft: rgba(2, 132, 199, 0.1);
+      --shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem; }
+
+    /* Üst Bar */
+    .topbar {
+      position: sticky; top: 0; z-index: 30;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.75rem; padding: 0.8rem 0; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 800; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--accent); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .brand small { display: block; font-size: 0.74rem; color: var(--muted); font-weight: 500; }
+
+    .controls-bar { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .chip-group { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    .chip-btn {
+      background: transparent; color: var(--muted); border: none;
+      padding: 0.35rem 0.65rem; font-size: 0.8rem; font-weight: 700; cursor: pointer;
+    }
+    .chip-btn.active { background: var(--accent); color: #fff; }
+
+    .btn {
+      background: var(--accent); color: #fff; border: 1px solid transparent;
+      border-radius: 8px; padding: 0.48rem 0.9rem; font-size: 0.85rem; font-weight: 600;
+      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn-outline { background: transparent; color: var(--text); border-color: var(--border); }
+    .btn-outline:hover { background: var(--surface-alt); }
+    .btn-sm { padding: 0.36rem 0.7rem; font-size: 0.8rem; }
+
+    /* Hero & Filtreler */
+    .hero { padding: 2rem 0 1.25rem; }
+    .hero h1 { font-size: clamp(1.6rem, 3.5vw, 2.3rem); margin-bottom: 0.45rem; }
+    .hero p { color: var(--muted); max-width: 720px; margin-bottom: 1.25rem; }
+
+    .panel {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 1.25rem; box-shadow: var(--shadow); margin-bottom: 1.5rem;
+    }
+    .filters-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.85rem;
+    }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field label { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+    input[type="search"], select {
+      width: 100%; padding: 0.58rem 0.75rem; border: 1px solid var(--border);
+      border-radius: 9px; background: var(--bg); color: var(--text); font-size: 0.9rem;
+    }
+
+    .quick-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.75rem; margin-top: 1rem; padding-top: 0.9rem;
+      border-top: 1px solid var(--border); flex-wrap: wrap;
+    }
+    .local-note { font-size: 0.8rem; color: var(--muted); }
+
+    /* Öneri Kutusu */
+    .rec-banner {
+      background: var(--accent-soft); border: 1px solid var(--accent);
+      border-radius: 12px; padding: 1rem 1.2rem; margin-bottom: 1.5rem;
+    }
+    .rec-banner h3 { font-size: 0.98rem; margin-bottom: 0.35rem; color: var(--accent); }
+
+    /* Katalog Grid */
+    .section-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap;
+    }
+    .catalog-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem;
+    }
+    .tool-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 1.15rem; display: flex; flex-direction: column; justify-content: space-between;
+      gap: 0.85rem; box-shadow: var(--shadow);
+    }
+    .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.6rem; }
+    .tool-id { display: flex; align-items: center; gap: 0.75rem; cursor: pointer; }
+    .tool-logo {
+      width: 44px; height: 44px; border-radius: 10px; color: #fff;
+      font-weight: 800; font-size: 0.95rem; display: inline-flex;
+      align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .tool-title { font-size: 1.05rem; font-weight: 700; }
+    .muted { color: var(--muted); font-size: 0.86rem; }
+
+    .badge-row { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.55rem; }
+    .badge { font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 999px; }
+    .badge-free { background: #dcfce7; color: #166534; }
+    .badge-freemium { background: #fef3c7; color: #92400e; }
+    .badge-paid { background: #fee2e2; color: #991b1b; }
+    .badge-rating { background: var(--accent-soft); color: var(--accent); }
+
+    .fav-btn {
+      background: var(--surface-alt); border: 1px solid var(--border); color: var(--muted);
+      width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 1.05rem;
+    }
+    .fav-btn.is-fav { color: #ef4444; border-color: #ef4444; }
+
+    .alt-box {
+      background: var(--bg); border: 1px dashed var(--border);
+      border-radius: 9px; padding: 0.6rem 0.75rem; font-size: 0.82rem;
+    }
+
+    .card-footer {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.5rem; padding-top: 0.75rem; border-top: 1px solid var(--border); flex-wrap: wrap;
+    }
+    .compare-check { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.82rem; cursor: pointer; }
+
+    /* Karşılaştırma Tablosu */
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { border: 1px solid var(--border); padding: 0.75rem; text-align: left; vertical-align: top; }
+    th { background: var(--surface-alt); width: 170px; }
+
+    /* Modal */
+    .modal {
+      position: fixed; inset: 0; background: rgba(2, 6, 23, 0.75);
+      display: flex; align-items: center; justify-content: center; padding: 1rem; z-index: 60;
+    }
+    .modal-content {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      border-radius: 16px; width: 100%; max-width: 650px; padding: 1.5rem;
+      position: relative; max-height: 90vh; overflow-y: auto;
+    }
+    .close-btn {
+      position: absolute; top: 0.8rem; right: 1rem; background: none; border: none;
+      font-size: 1.6rem; color: var(--muted); cursor: pointer;
+    }
+    .modal-section { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+    .modal-section h4 { margin-bottom: 0.45rem; font-size: 0.95rem; color: var(--accent); }
+    .modal-section ul, .modal-section ol { padding-left: 1.25rem; font-size: 0.88rem; color: var(--muted); }
+
+    .criterion-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.5rem; padding: 0.45rem 0; flex-wrap: wrap;
+    }
+    .star-btn {
+      background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--muted);
+    }
+    .star-btn.active { color: #f59e0b; }
+    .star-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+    .hidden { display: none !important; }
+    footer {
+      border-top: 1px solid var(--border); padding: 1.75rem 0; margin-top: 2.5rem;
+      color: var(--muted); font-size: 0.84rem; text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">KA</span>
+        <div>
+          <span data-i18n="siteTitle">Kullanım Atlası</span>
+          <small data-i18n="privacyBadge">🔒 Kişisel veri toplanmaz · v1.0</small>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="chip-group">
+          <button type="button" class="chip-btn active" data-lang-switch="tr">TR</button>
+          <button type="button" class="chip-btn" data-lang-switch="en">EN</button>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="theme-toggle-btn">☀️ Aydınlık Mod</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 data-i18n="heroTitle">İhtiyacına En Uygun Yapay Zekâ Aracını Keşfet</h1>
+      <p data-i18n="heroSub">
+        Doğrulanmış veri setimizdeki yapay zekâ araçlarını arayın, ücret/kota sınırlarını inceleyin, yan yana karşılaştırın ve ücretsiz alternatifleri görün.
+      </p>
+
+      <div class="panel">
+        <div class="filters-grid">
+          <div class="field">
+            <label for="search-input" data-i18n="searchLabel">Veri Setinde Ara</label>
+            <input type="search" id="search-input" placeholder="ChatGPT, kodlama, görsel..." data-i18n-placeholder="searchPh" />
+          </div>
+          <div class="field">
+            <label for="purpose-select" data-i18n="purposeLabel">Kullanım Amacı</label>
+            <select id="purpose-select">
+              <option value="all" data-i18n="purposeAll">Tüm Amaçlar</option>
+              <option value="text" data-i18n="purposeText">Metin ve İçerik Üretimi</option>
+              <option value="coding" data-i18n="purposeCoding">Kodlama ve Yazılım</option>
+              <option value="research" data-i18n="purposeResearch">Akademik ve Web Araştırması</option>
+              <option value="image" data-i18n="purposeImage">Görsel Üretimi</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pricing-select" data-i18n="pricingLabel">Ücret / Kota Durumu</label>
+            <select id="pricing-select">
+              <option value="all" data-i18n="pricingAll">Tümü</option>
+              <option value="free" data-i18n="pricingFree">Tamamen Ücretsiz</option>
+              <option value="freemium" data-i18n="pricingFreemium">Kota / Token Sınırlı</option>
+              <option value="paid" data-i18n="pricingPaid">Ücretli</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="quick-bar">
+          <div style="display:flex;gap:0.5rem;">
+            <button type="button" class="btn btn-sm" id="tab-all" data-i18n="tabAll">Tüm Araçlar</button>
+            <button type="button" class="btn btn-outline btn-sm" id="tab-favs">
+              <span data-i18n="tabFavs">Favorilerim</span> (<span id="fav-count">0</span>)
+            </button>
+          </div>
+          <span class="local-note" data-i18n="localNote">Favoriler ve puanlar yalnızca tarayıcınızda (localStorage) saklanır.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="rec-banner" class="rec-banner hidden"></section>
+
+    <section>
+      <div class="section-head">
+        <h2 data-i18n="catalogTitle">Yapay Zekâ Araç Kataloğu</h2>
+        <span id="result-count" class="muted"></span>
+      </div>
+      <div id="catalog-grid" class="catalog-grid"></div>
+    </section>
+
+    <section id="compare-section" class="panel hidden" style="margin-top:2rem;">
+      <div class="section-head">
+        <h2 data-i18n="compareTitle">Yan Yana Karşılaştırma</h2>
+        <button type="button" class="btn btn-outline btn-sm" id="clear-compare-btn" data-i18n="clearCompare">Seçimi Temizle</button>
+      </div>
+      <div id="compare-wrapper" class="table-scroll"></div>
+    </section>
+  </main>
+
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button type="button" class="close-btn" id="close-modal">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="container">
+    <p>Marmara Üniversitesi · Yazılım Mühendisliği Temelleri · Veri: Mendeley Data (N = 1.481, CC BY 4.0)</p>
+  </footer>
+
+  <script>
+    const TOOLS = [
+      {
+        id: "chatgpt", name: "ChatGPT", logoText: "CG", logoColor: "#10a37f",
+        pricingType: "freemium", purposes: ["text", "coding", "research", "image"],
+        officialUrl: "https://chatgpt.com", freeAlternativeId: "gemini",
+        tr: {
+          pricingBadge: "Kota Sonrası Ücretli",
+          pricingDetail: "Ücretsiz planda gelişmiş modeller sınırlı mesajla kullanılır; Plus: 20 USD/ay.",
+          whatItDoes: "Genel amaçlı sohbet, metin üretimi, kod yazma ve görsel oluşturma sağlar.",
+          advantages: ["Çok yönlü araç desteği", "Hızlı ve akıcı yanıtlar"],
+          disadvantages: ["Ücretsiz planda gelişmiş model kotası sınırlıdır"],
+          howToUse: ["chatgpt.com adresinden ücretsiz hesap açın.", "İsteminizi rol ve format belirterek yazın."],
+          altNote: "Gemini ücretsiz planda daha geniş bağlam penceresi sunar."
+        },
+        en: {
+          pricingBadge: "Freemium (Quota Limited)",
+          pricingDetail: "Free tier limits advanced models; Plus costs $20/month.",
+          whatItDoes: "General-purpose chat, writing, coding, and image generation.",
+          advantages: ["Versatile toolset", "Fast responses"],
+          disadvantages: ["Strict quota on advanced models in free tier"],
+          howToUse: ["Create a free account at chatgpt.com.", "Write your prompt with clear context."],
+          altNote: "Gemini offers a larger free context window."
+        }
+      },
+      {
+        id: "gemini", name: "Gemini", logoText: "GM", logoColor: "#1d4ed8",
+        pricingType: "freemium", purposes: ["text", "coding", "research", "image"],
+        officialUrl: "https://gemini.google.com", freeAlternativeId: "perplexity",
+        tr: {
+          pricingBadge: "Kota Sonrası Ücretli",
+          pricingDetail: "Temel kullanım ücretsizdir; yüksek kapasite için Google AI Pro gerekir.",
+          whatItDoes: "Metin üretimi, araştırma, kod yardımı ve görsel oluşturmayı tek arayüzde sunar.",
+          advantages: ["Geniş bağlam penceresi", "Google ekosistemi ile uyum"],
+          disadvantages: ["Gelişmiş modellerde günlük kullanım sınırı vardır"],
+          howToUse: ["gemini.google.com adresine Google hesabınızla girin.", "İhtiyacınız olan modu seçip sorunuzu yazın."],
+          altNote: "Perplexity kaynak gösteriminde daha hızlıdır ancak görsel üretmez."
+        },
+        en: {
+          pricingBadge: "Freemium (Quota Limited)",
+          pricingDetail: "Core tier is free; Google AI Pro unlocks higher limits.",
+          whatItDoes: "Text generation, research, coding help, and image creation in one place.",
+          advantages: ["Large context window", "Google ecosystem integration"],
+          disadvantages: ["Daily limits on advanced reasoning models"],
+          howToUse: ["Sign in at gemini.google.com.", "Pick a mode and enter your prompt."],
+          altNote: "Perplexity is faster for citations but does not generate images."
+        }
+      },
+      {
+        id: "claude", name: "Claude", logoText: "CL", logoColor: "#d97706",
+        pricingType: "freemium", purposes: ["text", "coding", "research"],
+        officialUrl: "https://claude.ai", freeAlternativeId: "gemini",
+        tr: {
+          pricingBadge: "Mesaj Sonrası Ücretli",
+          pricingDetail: "Ücretsiz planda günlük mesaj sınırı vardır; Pro: 20 USD/ay.",
+          whatItDoes: "Uzun belgeleri özetleme, tutarlı metin yazma ve kapsamlı kod analizi için kullanılır.",
+          advantages: ["Uzun kod ve metinlerde yüksek tutarlılık", "Doğal anlatım"],
+          disadvantages: ["Yerleşik görsel üretimi yoktur"],
+          howToUse: ["claude.ai adresinden giriş yapın.", "Belge veya kodunuzu ekleyip talimat verin."],
+          altNote: "Gemini ücretsiz planda daha geniş günlük kullanım sunar."
+        },
+        en: {
+          pricingBadge: "Freemium (Message Limit)",
+          pricingDetail: "Free tier has daily message limits; Pro is $20/month.",
+          whatItDoes: "Summarizing long documents, coherent writing, and deep code analysis.",
+          advantages: ["High consistency on long texts/code", "Natural tone"],
+          disadvantages: ["No built-in image generation"],
+          howToUse: ["Log in at claude.ai.", "Attach your file or code and give instructions."],
+          altNote: "Gemini offers higher daily free usage."
+        }
+      },
+      {
+        id: "perplexity", name: "Perplexity", logoText: "PX", logoColor: "#0f766e",
+        pricingType: "freemium", purposes: ["research", "text"],
+        officialUrl: "https://www.perplexity.ai", freeAlternativeId: "huggingface-chat",
+        tr: {
+          pricingBadge: "Pro Arama Sınırlı",
+          pricingDetail: "Standart web aramaları ücretsizdir; Pro Search günlük sınırlıdır.",
+          whatItDoes: "İnternet ve akademik kaynakları tarayarak yanıtların yanına tıklanabilir kaynakça ekler.",
+          advantages: ["Her bilgiye doğrudan kaynak bağlantısı verir", "Hızlı doğrulama"],
+          disadvantages: ["Kapsamlı kod veya yaratıcı kurgu için tasarlanmamıştır"],
+          howToUse: ["perplexity.ai adresini açın.", "Sorunuzu yazın ve Academic odağını seçin."],
+          altNote: "HuggingChat tamamen ücretsizdir ancak canlı web kaynak atfı zayıftır."
+        },
+        en: {
+          pricingBadge: "Freemium (Pro Search Limit)",
+          pricingDetail: "Standard search is free; Pro Search is limited daily.",
+          whatItDoes: "Searches web and academic sources with clickable citations.",
+          advantages: ["Direct source links for claims", "Fast fact-checking"],
+          disadvantages: ["Not built for heavy coding or creative fiction"],
+          howToUse: ["Open perplexity.ai.", "Type your question and select Academic focus."],
+          altNote: "HuggingChat is completely free but lacks strong live web citations."
+        }
+      },
+      {
+        id: "midjourney", name: "Midjourney", logoText: "MJ", logoColor: "#4f46e5",
+        pricingType: "paid", purposes: ["image"],
+        officialUrl: "https://www.midjourney.com", freeAlternativeId: "leonardo",
+        tr: {
+          pricingBadge: "Ücretli",
+          pricingDetail: "Ücretsiz planı yoktur; aylık abonelik (Basic 10 USD/ay) gerektirir.",
+          whatItDoes: "Metin açıklamalarından yüksek estetik kalitede sanatsal ve fotorealistik görseller üretir.",
+          advantages: ["Üst düzey ışık, doku ve kompozisyon kalitesi"],
+          disadvantages: ["Ücretsiz kullanım seçeneği bulunmaz"],
+          howToUse: ["midjourney.com üzerinden abonelik başlatın.", "Create sekmesinde sahneyi betimleyin."],
+          altNote: "Leonardo AI günlük ücretsiz jeton verir."
+        },
+        en: {
+          pricingBadge: "Paid",
+          pricingDetail: "No free tier; requires monthly subscription (Basic $10/mo).",
+          whatItDoes: "Generates high-aesthetic artistic and photorealistic images from text.",
+          advantages: ["Top-tier lighting, texture, and composition"],
+          disadvantages: ["No free plan available"],
+          howToUse: ["Subscribe at midjourney.com.", "Describe your scene in the Create tab."],
+          altNote: "Leonardo AI provides daily free tokens."
+        }
+      },
+      {
+        id: "leonardo", name: "Leonardo AI", logoText: "LA", logoColor: "#9333ea",
+        pricingType: "freemium", purposes: ["image"],
+        officialUrl: "https://leonardo.ai", freeAlternativeId: "gemini",
+        tr: {
+          pricingBadge: "Günlük Token Ücretsiz",
+          pricingDetail: "Her gün yenilenen ücretsiz üretim jetonu verir; ekstra haklar ücretlidir.",
+          whatItDoes: "Oyun varlıkları, illüstrasyonlar ve konsept tasarımlar üretir.",
+          advantages: ["Günlük yenilenen ücretsiz jeton sistemi", "Hazır stil şablonları"],
+          disadvantages: ["Ücretsiz üretimler herkese açık galeride görünebilir"],
+          howToUse: ["leonardo.ai adresinden hesap açın.", "Bir stil modeli seçip isteminizi girin."],
+          altNote: "Gemini daha sade bir arayüz sunar."
+        },
+        en: {
+          pricingBadge: "Free Daily Tokens",
+          pricingDetail: "Refreshes free generation tokens daily; extra capacity is paid.",
+          whatItDoes: "Creates game assets, illustrations, and concept art.",
+          advantages: ["Daily free token refresh", "Preset style models"],
+          disadvantages: ["Free generations may be public"],
+          howToUse: ["Sign up at leonardo.ai.", "Pick a style model and enter your prompt."],
+          altNote: "Gemini offers a simpler interface."
+        }
+      },
+      {
+        id: "huggingface-chat", name: "HuggingChat", logoText: "HF", logoColor: "#0284c7",
+        pricingType: "free", purposes: ["text", "coding"],
+        officialUrl: "https://huggingface.co/chat", freeAlternativeId: null,
+        tr: {
+          pricingBadge: "Tamamen Ücretsiz",
+          pricingDetail: "Açık kaynaklı dil modellerini abonelik ücreti olmadan kullanma imkânı sunar.",
+          whatItDoes: "Llama, Qwen gibi açık kaynaklı modelleri ücretsiz test etmenizi sağlar.",
+          advantages: ["Tamamen ücretsiz erişim", "Açık kaynak model çeşitliliği"],
+          disadvantages: ["Yoğun saatlerde yanıt hızı düşebilir"],
+          howToUse: ["huggingface.co/chat adresine girin.", "İstediğiniz açık kaynak modeli seçip sohbete başlayın."],
+          altNote: ""
+        },
+        en: {
+          pricingBadge: "Completely Free",
+          pricingDetail: "Access open-source language models without a subscription.",
+          whatItDoes: "Lets you test open-source models like Llama and Qwen for free.",
+          advantages: ["100% free access", "Open-source model variety"],
+          disadvantages: ["May slow down during peak hours"],
+          howToUse: ["Visit huggingface.co/chat.", "Select an open-source model and start chatting."],
+          altNote: ""
+        }
+      }
+    ];
+
+    const i18n = {
+      tr: {
+        siteTitle: "Kullanım Atlası",
+        privacyBadge: "🔒 Kişisel veri toplanmaz · v1.0",
+        heroTitle: "İhtiyacına En Uygun Yapay Zekâ Aracını Keşfet",
+        heroSub: "Doğrulanmış veri setimizdeki yapay zekâ araçlarını arayın, ücret/kota sınırlarını inceleyin, yan yana karşılaştırın ve ücretsiz alternatifleri görün.",
+        searchLabel: "Veri Setinde Ara",
+        searchPh: "ChatGPT, kodlama, görsel...",
+        purposeLabel: "Kullanım Amacı",
+        purposeAll: "Tüm Amaçlar",
+        purposeText: "Metin ve İçerik Üretimi",
+        purposeCoding: "Kodlama ve Yazılım",
+        purposeResearch: "Akademik ve Web Araştırması",
+        purposeImage: "Görsel Üretimi",
+        pricingLabel: "Ücret / Kota Durumu",
+        pricingAll: "Tümü",
+        pricingFree: "Tamamen Ücretsiz",
+        pricingFreemium: "Kota / Token Sınırlı",
+        pricingPaid: "Ücretli",
+        tabAll: "Tüm Araçlar",
+        tabFavs: "Favorilerim",
+        localNote: "Favoriler ve puanlar yalnızca tarayıcınızda (localStorage) saklanır.",
+        catalogTitle: "Yapay Zekâ Araç Kataloğu",
+        compareTitle: "Yan Yana Karşılaştırma",
+        clearCompare: "Seçimi Temizle",
+        detailsBtn: "Nasıl Kullanılır & Detay",
+        officialBtn: "Resmî Site ↗",
+        compareLabel: "Karşılaştır",
+        freeAlt: "Ücretsiz Alternatif:",
+        noResults: "Eşleşen araç bulunamadı.",
+        countText: (n) => `${n} araç listeleniyor`,
+        recTitle: (p) => `Seçilen Amaca Göre Öneriler (${p}):`,
+        maxCompare: "En fazla 4 aracı aynı anda karşılaştırabilirsiniz.",
+        lightBtn: "☀️ Aydınlık Mod",
+        darkBtn: "🌙 Karanlık Mod",
+        criteria: { ui: "Anlaşılır Arayüz", accuracy: "Çıktı Kalitesi", speed: "Hız", quota: "Kota Dengesi" },
+        saveRating: "Puanımı Kaydet",
+        savedMsg: "Tarayıcınıza kaydedildi.",
+        purposes: { text: "Metin", coding: "Kodlama", research: "Araştırma", image: "Görsel" }
+      },
+      en: {
+        siteTitle: "Usage Atlas",
+        privacyBadge: "🔒 No personal data collected · v1.0",
+        heroTitle: "Find the Right AI Tool for Your Goal",
+        heroSub: "Search our verified dataset, inspect pricing/quota limits, compare tools side by side, and view free alternatives.",
+        searchLabel: "Search Dataset",
+        searchPh: "ChatGPT, coding, image...",
+        purposeLabel: "Use Case",
+        purposeAll: "All Purposes",
+        purposeText: "Text & Content",
+        purposeCoding: "Coding & Software",
+        purposeResearch: "Academic & Web Research",
+        purposeImage: "Image Generation",
+        pricingLabel: "Pricing / Quota",
+        pricingAll: "All",
+        pricingFree: "Completely Free",
+        pricingFreemium: "Quota / Token Limited",
+        pricingPaid: "Paid",
+        tabAll: "All Tools",
+        tabFavs: "My Favorites",
+        localNote: "Favorites and ratings are stored locally in your browser (localStorage).",
+        catalogTitle: "AI Tools Catalog",
+        compareTitle: "Side-by-Side Comparison",
+        clearCompare: "Clear Selection",
+        detailsBtn: "How to Use & Details",
+        officialBtn: "Official Site ↗",
+        compareLabel: "Compare",
+        freeAlt: "Free Alternative:",
+        noResults: "No matching tools found.",
+        countText: (n) => `Showing ${n} tools`,
+        recTitle: (p) => `Recommended for (${p}):`,
+        maxCompare: "You can compare up to 4 tools at once.",
+        lightBtn: "☀️ Light Mode",
+        darkBtn: "🌙 Dark Mode",
+        criteria: { ui: "Clear UI", accuracy: "Output Quality", speed: "Speed", quota: "Quota Balance" },
+        saveRating: "Save Rating",
+        savedMsg: "Saved locally in your browser.",
+        purposes: { text: "Text", coding: "Coding", research: "Research", image: "Image" }
+      }
+    };
+
+    let lang = localStorage.getItem("ka_lang") || "tr";
+    let theme = localStorage.getItem("ka_theme") || "dark";
+    let activeTab = "all";
+    let favs = new Set(JSON.parse(localStorage.getItem("ka_favs") || "[]"));
+    let ratings = JSON.parse(localStorage.getItem("ka_ratings") || "{}");
+    let compareSet = new Set();
+
+    function applyTheme(t) {
+      theme = t;
+      document.documentElement.setAttribute("data-theme", t);
+      localStorage.setItem("ka_theme", t);
+      document.getElementById("theme-toggle-btn").textContent = t === "dark" ? i18n[lang].lightBtn : i18n[lang].darkBtn;
+    }
+
+    function applyLang(l) {
+      lang = l;
+      localStorage.setItem("ka_lang", l);
+      document.documentElement.lang = l;
+      document.querySelectorAll("[data-lang-switch]").forEach(b => b.classList.toggle("active", b.dataset.langSwitch === l));
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const k = el.dataset.i18n;
+        if (typeof i18n[l][k] === "string") el.textContent = i18n[l][k];
+      });
+      document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+        const k = el.dataset.i18nPlaceholder;
+        if (i18n[l][k]) el.placeholder = i18n[l][k];
+      });
+      applyTheme(theme);
+      renderAll();
+    }
+
+    function getAvg(id) {
+      const r = ratings[id];
+      if (!r) return null;
+      const vals = Object.values(r).filter(v => v > 0);
+      return vals.length ? (vals.reduce((a, b) => a + b, 0) / vals.length).toFixed(1) : null;
+    }
+
+    function toggleFav(id) {
+      if (favs.has(id)) favs.delete(id); else favs.add(id);
+      localStorage.setItem("ka_favs", JSON.stringify([...favs]));
+      renderCatalog();
+    }
+
+    function toggleCompare(id, checked) {
+      if (checked) {
+        if (compareSet.size >= 4) { alert(i18n[lang].maxCompare); renderCatalog(); return; }
+        compareSet.add(id);
+      } else {
+        compareSet.delete(id);
+      }
+      renderComparison();
+    }
+
+    function renderCatalog() {
+      const d = i18n[lang];
+      const q = document.getElementById("search-input").value.trim().toLowerCase();
+      const purp = document.getElementById("purpose-select").value;
+      const price = document.getElementById("pricing-select").value;
+      document.getElementById("fav-count").textContent = favs.size;
+
+      const filtered = TOOLS.filter(t => {
+        if (activeTab === "favs" && !favs.has(t.id)) return false;
+        if (purp !== "all" && !t.purposes.includes(purp)) return false;
+        if (price !== "all" && t.pricingType !== price) return false;
+        if (q && !t.name.toLowerCase().includes(q) && !t[lang].whatItDoes.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById("result-count").textContent = d.countText(filtered.length);
+      const grid = document.getElementById("catalog-grid");
+      if (!filtered.length) { grid.innerHTML = `<p class="muted">${d.noResults}</p>`; return; }
+
+      grid.innerHTML = filtered.map(t => {
+        const c = t[lang];
+        const bCls = t.pricingType === "free" ? "badge-free" : t.pricingType === "paid" ? "badge-paid" : "badge-freemium";
+        const avg = getAvg(t.id);
+        const alt = t.freeAlternativeId ? TOOLS.find(x => x.id === t.freeAlternativeId) : null;
+        return `
+          <article class="tool-card">
+            <div>
+              <div class="card-top">
+                <div class="tool-id" onclick="openModal('${t.id}')">
+                  <span class="tool-logo" style="background:${t.logoColor}">${t.logoText}</span>
+                  <div>
+                    <div class="tool-title">${t.name}</div>
+                    <small class="muted">${t.purposes.map(p => d.purposes[p]).join(" · ")}</small>
+                  </div>
+                </div>
+                <button type="button" class="fav-btn ${favs.has(t.id) ? "is-fav" : ""}" onclick="toggleFav('${t.id}')">${favs.has(t.id) ? "♥" : "♡"}</button>
+              </div>
+              <div class="badge-row">
+                <span class="badge ${bCls}">${c.pricingBadge}</span>
+                ${avg ? `<span class="badge badge-rating">${avg} ★</span>` : ""}
+              </div>
+              <p class="muted" style="margin-top:0.6rem;">${c.whatItDoes}</p>
+            </div>
+            ${alt && c.altNote ? `<div class="alt-box"><strong>${d.freeAlt} ${alt.name}</strong><br><span class="muted">${c.altNote}</span></div>` : ""}
+            <div class="card-footer">
+              <div style="display:flex;gap:0.4rem;">
+                <button type="button" class="btn btn-sm" onclick="openModal('${t.id}')">${d.detailsBtn}</button>
+                <a class="btn btn-outline btn-sm" href="${t.officialUrl}" target="_blank" rel="noopener noreferrer">${d.officialBtn}</a>
+              </div>
+              <label class="compare-check">
+                <input type="checkbox" ${compareSet.has(t.id) ? "checked" : ""} onchange="toggleCompare('${t.id}', this.checked)" />
+                ${d.compareLabel}
+              </label>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderRecBanner() {
+      const purp = document.getElementById("purpose-select").value;
+      const banner = document.getElementById("rec-banner");
+      if (purp === "all") { banner.classList.add("hidden"); return; }
+      const matched = TOOLS.filter(t => t.purposes.includes(purp));
+      banner.innerHTML = `<h3>${i18n[lang].recTitle(i18n[lang].purposes[purp])}</h3><p>${matched.map(t => `<strong>${t.name}</strong>`).join(" • ")}</p>`;
+      banner.classList.remove("hidden");
+    }
+
+    function renderComparison() {
+      const sec = document.getElementById("compare-section");
+      const wrap = document.getElementById("compare-wrapper");
+      if (compareSet.size < 2) { sec.classList.add("hidden"); return; }
+      const chosen = TOOLS.filter(t => compareSet.has(t.id));
+      wrap.innerHTML = `
+        <table>
+          <tr><th>Araç</th>${chosen.map(t => `<td><strong>${t.name}</strong></td>`).join("")}</tr>
+          <tr><th>Fiyat / Kota</th>${chosen.map(t => `<td>${t[lang].pricingBadge}<br><small class="muted">${t[lang].pricingDetail}</small></td>`).join("")}</tr>
+          <tr><th>Ne İşe Yarar?</th>${chosen.map(t => `<td>${t[lang].whatItDoes}</td>`).join("")}</tr>
+          <tr><th>Avantajlar</th>${chosen.map(t => `<td><ul>${t[lang].advantages.map(a => `<li>${a}</li>`).join("")}</ul></td>`).join("")}</tr>
+          <tr><th>Dezavantajlar</th>${chosen.map(t => `<td><ul>${t[lang].disadvantages.map(x => `<li>${x}</li>`).join("")}</ul></td>`).join("")}</tr>
+        </table>
+      `;
+      sec.classList.remove("hidden");
+    }
+
+    function openModal(id) {
+      const t = TOOLS.find(x => x.id === id);
+      if (!t) return;
+      const d = i18n[lang], c = t[lang], existing = ratings[id] || {};
+      const critHtml = Object.entries(d.criteria).map(([k, lbl]) => {
+        const sc = existing[k] || 0;
+        const stars = [1, 2, 3, 4, 5].map(n => `<button type="button" class="star-btn ${n <= sc ? "active" : ""}" data-crit="${k}" data-val="${n}" ${sc > 0 ? "" : "disabled"}>★</button>`).join("");
+        return `<div class="criterion-row"><label><input type="checkbox" class="crit-cb" data-crit="${k}" ${sc > 0 ? "checked" : ""}> ${lbl}</label><div class="stars" data-crit="${k}" data-score="${sc}">${stars}</div></div>`;
+      }).join("");
+
+      document.getElementById("modal-body").innerHTML = `
+        <div style="display:flex;align-items:center;gap:0.75rem;">
+          <span class="tool-logo" style="background:${t.logoColor}">${t.logoText}</span>
+          <div><h3>${t.name}</h3><span class="muted">${c.pricingBadge}</span></div>
+        </div>
+        <div class="modal-section"><h4>${c.whatItDoes}</h4><p class="muted">${c.pricingDetail}</p></div>
+        <div class="modal-section"><h4>${d.detailsBtn}</h4><ol>${c.howToUse.map(s => `<li>${s}</li>`).join("")}</ol></div>
+        <div class="modal-section"><h4>${d.saveRating}</h4>${critHtml}
+          <div style="margin-top:0.75rem;display:flex;gap:0.75rem;align-items:center;">
+            <button type="button" class="btn btn-sm" id="save-rate-btn">${d.saveRating}</button>
+            <span id="rate-msg" class="muted"></span>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll(".crit-cb").forEach(cb => {
+        cb.addEventListener("change", () => {
+          const wrap = document.querySelector(`.stars[data-crit="${cb.dataset.crit}"]`);
+          wrap.querySelectorAll(".star-btn").forEach(b => {
+            b.disabled = !cb.checked;
+            if (!cb.checked) b.classList.remove("active");
+          });
+          wrap.dataset.score = cb.checked ? (Number(wrap.dataset.score) || 4) : 0;
+          if (cb.checked) wrap.querySelectorAll(".star-btn").forEach(b => b.classList.toggle("active", Number(b.dataset.val) <= Number(wrap.dataset.score)));
+        });
+      });
+
+      document.querySelectorAll(".star-btn").forEach(b => {
+        b.addEventListener("click", () => {
+          const wrap = b.parentElement;
+          wrap.dataset.score = b.dataset.val;
+          wrap.querySelectorAll(".star-btn").forEach(x => x.classList.toggle("active", Number(x.dataset.val) <= Number(b.dataset.val)));
+        });
+      });
+
+      document.getElementById("save-rate-btn").addEventListener("click", () => {
+        const entry = {};
+        document.querySelectorAll(".stars").forEach(w => { if (Number(w.dataset.score) > 0) entry[w.dataset.crit] = Number(w.dataset.score); });
+        if (Object.keys(entry).length) ratings[id] = entry; else delete ratings[id];
+        localStorage.setItem("ka_ratings", JSON.stringify(ratings));
+        document.getElementById("rate-msg").textContent = d.savedMsg;
+        renderCatalog();
+      });
+
+      document.getElementById("detail-modal").classList.remove("hidden");
+    }
+
+    function renderAll() { renderRecBanner(); renderCatalog(); renderComparison(); }
+
+    document.getElementById("theme-toggle-btn").addEventListener("click", () => applyTheme(theme === "dark" ? "light" : "dark"));
+    document.querySelectorAll("[data-lang-switch]").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.langSwitch)));
+    document.getElementById("search-input").addEventListener("input", renderCatalog);
+    document.getElementById("purpose-select").addEventListener("change", renderAll);
+    document.getElementById("pricing-select").addEventListener("change", renderCatalog);
+    document.getElementById("clear-compare-btn").addEventListener("click", () => { compareSet.clear(); renderAll(); });
+    document.getElementById("tab-all").addEventListener("click", () => { activeTab = "all"; renderCatalog(); });
+    document.getElementById("tab-favs").addEventListener("click", () => { activeTab = "favs"; renderCatalog(); });
+    document.getElementById("close-modal").addEventListener("click", () => document.getElementById("detail-modal").classList.add("hidden"));
+
+    applyLang(lang);
+  </script>
+</body>
+</html>

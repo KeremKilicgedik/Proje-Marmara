@@ -1,0 +1,21 @@
+{
+  "source": "Guerrero et al. · Eğitim yazılımları",
+  "attribution": "Sara Cristina Guerrero, Carlos Andrés Marles Avila, Marco Antonio Gutiérrez Cárdenas",
+  "url": "https://doi.org/10.1515/edu-2025-0122",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "records": {
+    "AI-117": {
+      "table": 1,
+      "software": "Mathway",
+      "assessed_field": "evaluation, feedback and monitoring module",
+      "finding_paraphrased": "No formal assessment or progress-monitoring module."
+    },
+    "AI-136": {
+      "table": 1,
+      "software": "Photomath",
+      "assessed_field": "evaluation, feedback and monitoring module",
+      "finding_paraphrased": "Immediate feedback, without a formal assessment module."
+    }
+  }
+}

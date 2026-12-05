@@ -1,0 +1,28 @@
+﻿Yusuf için güncel katalog | 5 Aralık 2026
+233 araç · ONIZLEME.html ile açılır. Önceki kaynaklı ZIP → güncel ZIP.
+
+Avantajı eksik: 0 → 0
+Tamamlandı
+
+Dezavantajı eksik: 17 → 17
+Anara, Coursebox, Dzine, Gauth, HubSpot Breeze, Khroma, MagicSchool, Obviously AI, Polymer, Question.AI, Rows AI, Brave AI Search, InvokeAI, AUTOMATIC1111 WebUI, Open-Sora, LangGraph, AutoGen
+
+Kullanım limiti eksik: 49 → 45
+AI Fiesta, AISEO, Akkio, Alli AI, Anara, Brisk Teaching, Coursebox, Dataiku, DataRobot, Decktopus, Designs.ai, Duolingo Max, Dzine, ELSA Speak, Gauth, H2O.ai, Hex, HubSpot Breeze, Langflow, Le Chat, MagicSchool, Mathway, Obviously AI, Photomath, Plus AI, Polymer, Praktika, Prezi AI, Question.AI, Rows AI, Speak, Wolfram Alpha, Topaz Labs AI, Luminar Neo, Hemingway Editor, Copysmith, Brave AI Search, Fooocus, InvokeAI, AUTOMATIC1111 WebUI, Open-Sora, Goose, LangGraph, AutoGen, Haystack
+
+Ücretsiz erişim uyuşmazlığı: 0 → 0
+Tamamlandı
+
+API uyuşmazlığı: 5 → 0
+Tamamlandı
+
+Ürün bağlantısı eksik: 0 → 0
+Tamamlandı
+
+Yalnız kategorisi ortak alternatif: 0 → 0
+Tamamlandı
+
+Ortak görev alternatifi eksik: 3 → 3
+DeepL, Khroma, Meshy
+
+Ürün sürümü, plan kapsamı ve yerel model yapılandırması kartta belirtilir. Sayısal işlem kotası ve yerel donanım ihtiyacı farklı ölçülerdir. Ham kayıtlar KAYNAK_SATIRLARI.json içindedir.

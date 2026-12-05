@@ -1,0 +1,186 @@
+[
+  {
+    "name": "AITrendTool",
+    "url": "https://github.com/AITrendTool/ai-pricing-data/tree/ea96738dd89a3adf8521b7569a3770ba87c7d843",
+    "file": "trend.json",
+    "license": "CC BY 4.0",
+    "sha256": "2f10827485e941617631e9e79a1012ebb906fc1c838ff0b028ad6e9fab8fe76e",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "AI Tool Compass",
+    "url": "https://aitoolcompass.net/data",
+    "file": "comp.json",
+    "license": "CC BY 4.0",
+    "sha256": "be1aa7d9f4a02af7279bea5a17ab7e9bc5cceb545c8b98e38b821afd2326c4a4",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "CostKite",
+    "url": "https://costkite.com/data",
+    "file": "cost.json",
+    "license": "CC BY 4.0",
+    "sha256": "06ac69f76cc5aa0b0ffffc2c76626f3c9116aa6c62993a291507749b2b90fc3e",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "AIToolBuzz · Devadigax",
+    "url": "https://github.com/devadigax/aitoolbuzz-dataset/tree/61a7465b21d7dd7d138871988495019acb7129bc",
+    "file": "buzz.csv",
+    "license": "CC BY 4.0",
+    "sha256": "d0b038ab063916ed466d3aa4ff9afdcc6375899770a0ba26de209feb66a37ae2",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Kuponaut",
+    "url": "https://github.com/kuponaut/awesome-ai-tool-pricing",
+    "file": "kuponaut.json",
+    "license": "CC BY 4.0",
+    "sha256": "585aeeeec004d24bc384f89363cff9aaba1f7c710d1155adbd489aaf95794f7f",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "AMPM-AIOPS 問問貓",
+    "url": "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing",
+    "file": "ampm.json",
+    "license": "CC BY-SA 4.0",
+    "sha256": "18a6cc4cc83b67263900ab852953492af8c9d7bb7a170f7c6be3b9b89cf32aff",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Michaela Liegertová · AI Tools for Scientific Research",
+    "url": "https://github.com/MichaLie/ai-tools-for-research/tree/084b1b29d1a77791b83303addd8e6655ff25a7ca",
+    "file": "research.json",
+    "license": "MIT",
+    "sha256": "76a5c0afa046b45001e656b24d19d61bbfa3c2d55d17d19c6c95ab03eacc50cf",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "UgliAI Hub",
+    "url": "https://github.com/ugliai/awesome-ai-tools/tree/bd66e40f7aada5aeadf7314f2fd2cd44e627d290",
+    "file": "ugli.md",
+    "license": "CC BY 4.0",
+    "sha256": "03c18d46576c09425ffeccdcabeb464f0c9729d88ab12b2ad31ac033abd0f06b",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "kbmjj123 · AI Findr",
+    "url": "https://github.com/kbmjj123/awesome-ai-tools/tree/8ab8208a88bf5b9a1c7c17e21b6f450cc22e026f",
+    "file": "findr.md",
+    "license": "MIT",
+    "sha256": "f106a2413b8f3d650b57003ea9dae4e4c822051eb89b0d23b1738449403ad3a3",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "ai.robots.txt",
+    "url": "https://github.com/ai-robots-txt/ai.robots.txt/blob/main/table-of-bot-metrics.md",
+    "file": "bots.md",
+    "license": "MIT",
+    "sha256": "80a9f1a719ce75272eebfbd62f43d83bcbc839a0cb965d3f27ddeb0e62e612eb",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "file": "wd-three.json",
+    "license": "CC0 1.0",
+    "sha256": "b7308b7b0764ed0fe8378c79aba8b347d0e905257d4c6f537113184d7dbb7465",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Ali Ammari · Awesome AI Tools",
+    "url": "https://github.com/aliammari1/awesome-ai-tools/blob/455cc5d15e1aacb3a8441dcfe0570151879a4e15/catalog/tools/tableau.json",
+    "file": "tableau-record.json",
+    "license": "CC0 1.0",
+    "sha256": "b6b816b203cb0ce6161ba92b75a9233f033fe32af4c97b7617333726f6e999fd",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Baipiaoji",
+    "url": "https://baipiaoji.com/en/limits.json",
+    "file": "Baipiaoji.json",
+    "license": "CC BY 4.0",
+    "sha256": "4051f83e642ffe36ad632ee6716a8980edf1db7169a9e5e094784b2f49724934",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Global AI Product Index",
+    "url": "https://globalaiproductindex.com/dataset/globalaiproductindex-products.json",
+    "file": "Global-AI-Product-Index.json",
+    "license": "CC BY 4.0",
+    "sha256": "1202839ce498882b0416d3d63ffade6910192f7ce4340d1b58fcc2dd9b461893",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "AutoVenture",
+    "url": "https://github.com/autoventure-projects/ai-tools-dataset",
+    "file": "AutoVenture.json",
+    "license": "CC BY 4.0",
+    "sha256": "2ceb85a8c9cc852a5ff915b46b0b1ffee96b95616b7eadb53faaf287b61a5461",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Happy Valley",
+    "url": "https://happyvalley.dev/data",
+    "file": "alan-kaynagi-1.json",
+    "license": "CC BY 4.0",
+    "sha256": "257977aeb05e026be5a00b5da6b3d616c673ae79c5c18fafc0ba8d2c23999966",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "LocalModel.run",
+    "url": "https://github.com/ansumanshah/localmodel.run",
+    "file": "alan-kaynagi-2.json",
+    "license": "MIT",
+    "sha256": "5ca8662eb9b4b11ec529779ec4776657a092e57dc84f4bfddd9fcce6e66d50bd",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Roberts et al. · Literature Tools",
+    "url": "https://doi.org/10.1038/s44400-026-00126-3",
+    "file": "alan-kaynagi-3.json",
+    "license": "CC BY 4.0",
+    "sha256": "db967ab3873341453c1c8624d62f1bf4d27c60c36af738408c3143e74b9d7f8a",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Activepieces · Descript",
+    "url": "https://github.com/activepieces/activepieces/blob/main/packages/pieces/community/descript/src/i18n/translation.json",
+    "file": "alan-kaynagi-4.json",
+    "license": "MIT",
+    "sha256": "21cb153a764a51191b726ff402f654ee739f8777b8945f1651f9549829a1b5be",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Official MCP Registry",
+    "url": "https://modelcontextprotocol.io/registry/terms-of-service",
+    "file": "alan-kaynagi-5.json",
+    "license": "CC0 1.0",
+    "sha256": "387e02a8a710aa4c4506dd1c44a474980c189449e9aeb679a982ac7970ec490a",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Guerrero et al. · Eğitim yazılımları",
+    "url": "https://doi.org/10.1515/edu-2025-0122",
+    "file": "alan-kaynagi-6.json",
+    "license": "CC BY 4.0",
+    "sha256": "83277ea8dbf07b896fc7eba0f6bdaa5626cb726d152f9d2bc178db2b07b9c9a3",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "Awesome Tools",
+    "url": "https://github.com/kritagyadubey/awesome-tools",
+    "file": "alan-kaynagi-7.json",
+    "license": "MIT",
+    "sha256": "ba481387b6ae304faba8e70167be22cb53b96c50c38abca6da8e446ce68cedba",
+    "retrieved": "2026-12-05"
+  },
+  {
+    "name": "ArtificialIntelligences.com",
+    "url": "https://artificialintelligences.com/data/tool-pricing.json",
+    "file": "alan-kaynagi-8.json",
+    "license": "CC BY 4.0",
+    "sha256": "0bc0a697babdbd57d472622644ca728973186b4e9127ba22c880d7d61642489f",
+    "retrieved": "2026-12-05"
+  }
+]

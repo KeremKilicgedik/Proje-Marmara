@@ -1,0 +1,46 @@
+{
+  "source": "Awesome Tools",
+  "attribution": "Kritagya Dubey",
+  "url": "https://github.com/kritagyadubey/awesome-tools",
+  "license": "MIT",
+  "license_url": "https://opensource.org/license/mit",
+  "records": {
+    "AI-072": {
+      "record": "- [Gemini Code Assist](https://codeassist.google/) — Google's coding extension for VS Code and JetBrains with completions, chat and code review. **Free · Limited free (individual tier).**"
+    },
+    "AI-094": {
+      "record": "- [Khanmigo](https://www.khanmigo.ai) — Khan Academy's AI teaching assistant, 100% free for teachers worldwide, plus free quiz and report-comment generators. **Free · Teacher tools free (Microsoft-sponsored); learner tutoring is paid ($4/month, US).**"
+    },
+    "AI-095": {
+      "record": "- [Khroma](https://www.khroma.co) — AI colour tool that learns your preferences and generates unlimited custom palettes in the browser. **Free.**"
+    },
+    "AI-099": {
+      "record": "- [Knowt](https://knowt.com/) — Builds free AI flashcards, study guides, lecture notes and unlimited practice tests from your notes and PDFs. **Free · account required for AI generation.**"
+    },
+    "AI-102": {
+      "record": "- [Langflow](https://github.com/langflow-ai/langflow) — MIT drag-and-drop builder for wiring LLM prompts, RAG and agents into flows you can run locally. **Free · Open source · Hosted cloud tier paid; self-hosting free.**"
+    },
+    "AI-138": {
+      "record": "- [Pi](https://pi.ai/) — Inflection's free personal chatbot for friendly everyday conversation on web, iOS and Android. **Free · Free for personal use · Consumer app only; no public API.**"
+    },
+    "AI-154": {
+      "record": "- [Quizlet](https://quizlet.com/) — Create and study flashcard sets with AI-generated practice, quizzes and test prep. **Limited free · ads · Learn/Practice Tests and AI features capped.**"
+    },
+    "AI-170": {
+      "record": "- [SlidesAI](https://www.slidesai.io/) — Turns text, notes, docs or prompts into editable slides inside Google Slides, PowerPoint or its web app. **Free tier · 12 presentations/year.**"
+    },
+    "AI-218": {
+      "record": "- [Hemingway Editor](https://hemingwayapp.com/) — Highlights long sentences, passive voice and adverbs to make prose bolder and clearer. **Free web editor · desktop version paid.**"
+    },
+    "AI-221": {
+      "record": "- [Phind](https://www.phind.com/) — AI search aimed at developers that answers technical questions with code examples. **Free tier · daily question limit.**"
+    },
+    "AI-226": {
+      "record": "- [Fooocus](https://github.com/lllyasviel/Fooocus) — One-click image generator that prioritizes prompt-engineering-free quality on consumer GPUs. **Free · Open source · Local/offline · Infrequent updates; still usable offline.**"
+    },
+    "AI-239": {
+      "record": "- [Haystack](https://github.com/deepset-ai/haystack) — Production RAG framework from deepset for wiring any LLM, retriever and vector store together. **Free · Open source · deepset's hosted platform is a separate paid product.**"
+    }
+  },
+  "license_text": "MIT License\n\nCopyright (c) 2026 Kritagya Dubey\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

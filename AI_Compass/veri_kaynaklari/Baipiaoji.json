@@ -1,0 +1,1321 @@
+{
+  "title": "Verified free-tier limits",
+  "publisher": "Baipiaoji",
+  "url": "https://baipiaoji.com/en/limits.json",
+  "license": "CC BY 4.0 - Reuse permitted (incl. commercial) with attribution to \"Baipiaoji (baipiaoji.com)\" and a link back to the tool page.",
+  "generated": "2026-12-05",
+  "note": "Only entries traceable to an official source are included; absence means no official figure was found. Terms change - the checked date and the official page govern.",
+  "count": 131,
+  "tools": [
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "category": "chat",
+      "quota": "Chat on the web and in the app is free, with file uploads and long-context conversations; no message cap is published officially, and no membership or subscription tier appears on the consumer side. (Note: chat.deepseek.com now offers an Expert / Instant mode split; whether either mode carries its own allowance is not published.) What the official terms do spell out matters more: **inputs and outputs may be used for personal use, academic research, derivative product development and even for training other models — the terms name model distillation explicitly** — which is unusually permissive for a free chat product. The same terms also state that inputs and their outputs may be used for model training and service optimisation, with an in-product opt-out (\"data used to improve experience\").",
+      "wall": "There is no published wall on free chat — the company declines to fix a number and defers to the interface: free quotas are \"subject to the product pages and platform website announcements\". This round corrected where that sentence lives: it sits in the DeepSeek Open Platform Terms of Service (the developer-side top-up and billing terms), **not** the consumer chat terms, which carry no quota clause at all. The open-platform API is a separate prepaid track — do not confuse it with the free web tier.",
+      "source": "DeepSeek official user agreement (cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html) and the Open Platform terms of service (verified from search-index quotes rather than by opening the pages — the egress proxy blocks vendor domains; this round's conclusions went through an adversarial re-check.)",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/deepseek"
+    },
+    {
+      "slug": "kimi",
+      "name": "Kimi (Moonshot AI)",
+      "category": "chat",
+      "quota": "The official help centre is explicit: the flagship chat model (currently K2.6) is free for every user and **consumes no membership quota**; single-turn context runs to roughly 128K tokens (officially about 50,000–60,000 Chinese characters). The free tier has an official name in Kimi's membership system — **Adagio** — above which sit Andante (¥49) and Moderato (¥99). Membership quota is a separate pool, and **every advanced feature draws on that one pool** (the Agent line, deep research, PPT, documents, spreadsheets, Kimi Code, Kimi Work, Kimi Claw and so on), metered by actual token consumption rather than allotted per feature.",
+      "wall": "Once the 128K context is full the model can't take in more content — for long-document work the wall is context, not message count. Value-added features (deep research, PPT, code) require membership quota, and since they share one pool, using any of them spends the same allowance. You can check what's left: avatar at bottom-left → Settings → Subscription shows the remaining balance as a percentage, the next refresh time, and your last 1,000 usage records — unusual transparency for a chat product that publishes no fixed message count.",
+      "source": "Kimi official help centre (membership overview, plan pricing and benefits comparison, benefit-update rules, Kimi Code billing, kimi.com/zh-cn/help/membership; verified via search-index quotes)",
+      "checked": "2026-08-12",
+      "page": "https://baipiaoji.com/en/tools/kimi"
+    },
+    {
+      "slug": "tongyi",
+      "name": "Tongyi Qianwen",
+      "category": "chat",
+      "quota": "On the developer side (Alibaba Cloud Model Studio) the official figure is explicit: newly onboarded accounts get **1 million free tokens per model** (input and output combined), and each model — indeed each snapshot version of a model — carries its own separate allowance that is never pooled, transferred or shared. For accounts first opened from 8 September 2025 11:00 onwards, the new-user free quota is **valid for 90 days** (accounts opened before that keep their existing validity, which may be shorter); once spent or expired it lapses automatically, and the vendor states plainly that it will not be reissued, extended or reset. Chat on the Qwen web app is free, but the **free-tier limits on turns, file size and image generation are still not stated in official documentation** — the queueing, file-size and image-count figures circulating online come from Alibaba Cloud developer-community posts and third-party reviews, not from the vendor, and are not accepted here. The vendor also reserves the right to change the form, amount and value of these entitlements, with the current page governing.",
+      "wall": "On the API side, pay-as-you-go begins once the free tokens are spent or the validity lapses; expired quota is void and the vendor states it will not be reissued, extended or reset. On the chat side, paid membership mainly buys priority scheduling plus larger files and more creation quota, with the current page governing. One directional signal worth watching: a Model Studio \"Token Plan (personal)\" and an entitlement date of 2026-08-05 have surfaced in the index, so the paid structure is moving — the next round should re-check whether that reaches the free tier.",
+      "source": "Alibaba Cloud Model Studio help centre (help.aliyun.com/zh/model-studio/new-free-quota and new-free-quota-validity-adjustment); the chat-side free-tier limits remain unstated in official documentation (verified from search-index quotes rather than by opening the pages — the egress proxy blocks vendor domains; this round's conclusions went through an adversarial re-check.)",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/tongyi"
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "category": "chat",
+      "quota": "**Announced 2026-08-06: the free tier's default model becomes GPT-5.6 Luna, and free users get unlimited everyday text chats plus a Think button for harder questions.** Read the timing carefully — OpenAI's wording is that Luna became the default for Free and Go users *this week*, while unlimited text chats and the Think button start *the following week*, so it may not have reached your account yet. \"Unlimited\" also carries two stated boundaries: it is **text only** — limits on file uploads, images and other tools still apply — and it is explicitly **subject to abuse guardrails**. The earlier position still holds for everything non-text: OpenAI's Help Center states plainly that free-tier model usage is limited without publishing a message count, and the official line is that ChatGPT tells you when you hit the cap and when it resets. Logged-out users can't reach the newest flagship model. Every \"X messages per Y hours\" figure circulating online has no official source.",
+      "wall": "On hitting the cap the interface shows the reset time or upgrade options; at busy times the free tier may also fall back to a smaller model. OpenAI also notes that the default model and available limits change over time — which is exactly why we don't pin a number, and the 2026-08-06 change is a footnote to that sentence. **The wall has moved rather than vanished**: OpenAI says the text-chat wall is gone, leaving the remaining walls on file uploads, images and tool calls — none of which it publishes figures for either. For contrast on the paid side: Plus and Pro users get the more reliable GPT-5.6 Sol and a slider for how much thinking goes into an answer, while Go (officially $8/month) gets Luna and unlimited text just like the free tier.",
+      "source": "OpenAI blog, \"Improving GPT-5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users\" (openai.com/index/improving-gpt-5-6-sol-in-chatgpt, 2026-08-06), the ChatGPT Go announcement (openai.com/index/introducing-chatgpt-go), plus the Help Center's ChatGPT Free Tier FAQ and model pages (help.openai.com, verified via search-index quotes; message counts not published officially)",
+      "checked": "2026-08-07",
+      "page": "https://baipiaoji.com/en/tools/chatgpt"
+    },
+    {
+      "slug": "gemini",
+      "name": "Google Gemini",
+      "category": "chat",
+      "quota": "The free tier is metered by compute, not a fixed prompt count: Google states usage depends on prompt length and complexity, the number and size of uploaded files, conversation length, and the models and features used. Limits refresh every 5 hours, with a weekly ceiling on top.",
+      "wall": "Once you hit the 5-hour or weekly limit you wait for the refresh; subscribers can keep going on a lighter model, free users cannot. Community reports of Pro allowances dropping from 100 to 25 prompts underline that the number floats — which is why we don't publish one.",
+      "source": "Google's official Gemini Apps Help Center pages on limits and upgrades (support.google.com, verified via search-index quotes; no fixed free-tier count is published)",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/gemini"
+    },
+    {
+      "slug": "github-copilot",
+      "name": "GitHub Copilot Free",
+      "category": "coding",
+      "quota": "Copilot Free grants 2,000 code completions plus 50 chat requests a month (chat, including Edits, counts as premium requests) — confirmed by both official docs and the official blog; no subscription needed, activated right inside VS Code.",
+      "wall": "Unused allowance doesn't roll over — it resets at the start of each month; at the cap, completions/chat pause until next month, or upgrade to Pro (free for students and maintainers of popular open-source projects).",
+      "source": "GitHub official docs and official blog (docs.github.com / github.blog, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/github-copilot"
+    },
+    {
+      "slug": "tongyi-lingma",
+      "name": "Tongyi Lingma",
+      "category": "coding",
+      "quota": "Rebranded as Qoder CN on 2026-05-20 (official notice): the community edition is free, with basic code completion and Q&A explicitly uncharged; the personal Pro edition includes 2,000 Credits a month (for Repowiki, Quest, Subagent, multi-file generation and long-context work), valid that month only with no rollover.",
+      "wall": "The personal Pro free trial ended in May 2026 with users auto-converted to community; advanced features consume Credits — wait for next month or upgrade when spent. Basic completion and Q&A have no wall.",
+      "source": "Alibaba Cloud Help Center (Qoder CN billing and trial-end notices) and official pricing page (help.aliyun.com / lingma.aliyun.com, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/tongyi-lingma"
+    },
+    {
+      "slug": "trae",
+      "name": "Trae (ByteDance)",
+      "category": "coding",
+      "quota": "Mind the two SKUs: the international version (trae.ai) free plan gives 5,000 autocompletions a month plus up to 2 concurrent cloud tasks (official pricing page), with Pro at $20/month for unlimited completions; the China version (trae.com.cn) is a separate SKU — these figures don't apply to it.",
+      "wall": "On the international free plan, spent completions wait for next month or Pro; premium models and higher concurrency are paid-tier perks.",
+      "source": "TRAE international official pricing page and docs (trae.ai / docs.trae.ai, verified via search-index quotes; the China SKU is outside this entry's scope)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/trae"
+    },
+    {
+      "slug": "windsurf",
+      "name": "Windsurf",
+      "category": "coding",
+      "quota": "The free plan includes 25 prompt credits a month (stated in official docs); Tab completions are free. Note: Windsurf is now part of Cognition (Devin) — official pricing and docs pages carry Devin branding. ⚠ The official pricing page fetched directly by the runner on 2026-09-20 no longer states a credit count: the Free tier reads a light quota to code with agents, limited model availability, unlimited inline edits and Tab completions — the 25 credits figure is the 08-03 official-docs wording. The two statements come from different official pages on different dates; we keep both rather than choose for you, pending the next docs re-check.",
+      "wall": "After the month's 25 credits, Cascade/Agent features are limited — top up at $10 per 250 credits or subscribe; completions keep working. (On 2026-09-20 the pricing page phrases top-ups as purchase extra usage at API pricing; $10 per 250 credits is likewise the 08-03 docs wording.)",
+      "source": "Windsurf/Devin official pricing page and docs (windsurf.com / docs.windsurf.com, verified via search-index quotes); https://windsurf.com/pricing (fetched directly by the runner probe 2026-09-20)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/windsurf"
+    },
+    {
+      "slug": "jimeng",
+      "name": "Jimeng AI",
+      "category": "image",
+      "quota": "Several official feature pages give the same figure: up to 150 free credits a day. By Jimeng's own examples an image operation costs about 3 credits (roughly 50 generations a day), and image expansion is capped at 50 a day.",
+      "wall": "When the day's credits are gone you wait for the reset or buy more; video operations cost far more than images, and no per-video credit cost appears in verifiable official text, so we publish no figure for the video side. **On licensing this is the \"rights granted, question unanswered\" case**: the user agreement states that, to the extent the law allows, the **intellectual property and other property rights in your input, your generated content and what you publish belong to you** (or to whoever lawfully holds them), while requiring that your input be original or properly licensed; where the input or output contains the platform's own IP (training data, model assets), those rights stay with the platform. **The agreement neither forbids commercial use nor states that users hold full commercial rights** — so we draw no conclusion, and suggest confirming your specific use with the platform before publishing commercially.",
+      "source": "Jimeng AI official user service agreement and disclaimer, plus official feature pages (agreement hosted on ByteDance CDN at lf9-cdn-tos.draftstatic.com; jimeng.jianying.com — verified via search-index quotes; neither per-video credit cost nor full commercial rights are stated officially)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/jimeng"
+    },
+    {
+      "slug": "liblib",
+      "name": "LiblibAI",
+      "category": "image",
+      "quota": "Free users get 20 points per daily login — roughly 40 images or 2 videos (official membership-page figures) — across 100+ image/video models, plus 3GB of cloud storage.",
+      "wall": "When the day's points are spent, log in again tomorrow or subscribe for more compute and concurrency; the desktop client can generate locally on your own GPU without points. **Liblib publishes a dedicated \"Commercial Use Guidelines for Created Images\", and the rules are far finer-grained than a yes/no**: on ownership, generated content belongs entirely to the user, with intellectual property and other property rights vesting in the user or the relevant rights holder; what the platform grants you is a personal, revocable, non-transferable, non-exclusive right of use. Whether you may use an image commercially, however, **is decided not by the platform but by the licence of the model you used** — the guidelines require that models be lawfully licensed and that commercial use stay within each model's stated scope and restrictions. **The decisive rule concerns model stacking**: when an image combines a base model with one or more LoRAs, **if any single component forbids commercial use, the resulting image may not be used commercially**. Furthermore, if a model itself infringes, using its output commercially may constitute infringing use; and images generated from prompts deliberately targeting third-party IP may not be used commercially either.",
+      "source": "LiblibAI official \"Commercial Use Guidelines for Created Images\", user agreement and membership/points pages (liblib.art/activities/…/Commercial_Guidelines, liblib.art/document/article_member, liblib.art — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/liblib"
+    },
+    {
+      "slug": "canva",
+      "name": "Canva",
+      "category": "image",
+      "quota": "Core design features are free without limits; AI features run on two systems (per the official help center): Magic Write on the free plan totals 50 uses — a lifetime cap, not monthly; other AI tools draw from a monthly AI allowance (free-plan amounts are listed per feature in the help center and change over time). Separately from AI, the free plan also allows **5GB of media uploads**.",
+      "wall": "Once Magic Write's 50 lifetime uses are gone, only Pro/Teams unlocks more; the monthly AI allowance refreshes each month. Core design itself has no wall. One more official mechanic worth knowing: the free tier's AI allowance resets for everyone at 00:00 UTC on the 1st of each month (not on a rolling signup date), and different AI tools drain it at different rates — more complex prompts cost more — so save the simple jobs for the end of the month. **On licensing: commercial use is allowed, with two caveats Canva itself spells out.** The Content License Agreement states AI-generated content may be used the same way as Free or Pro content, and that free photos, music and video may be used commercially and non-commercially. But Canva also states: (1) using AI output commercially may leave you **without exclusive rights** — many jurisdictions including the US grant no copyright to purely AI-created works, which is a property of generative AI rather than of Canva, and the practical consequence is that you **may be unable to stop others from using or copying** the same output; (2) **it is your responsibility** to ensure an AI design is fit for commercial use, including judging whether depicted artworks, photographs, trademarks or logos need separate permission. Canva advises seeking legal advice before selling AI-generated work.",
+      "source": "Canva Content License Agreement, AI Product Terms, Terms of Use and Help Center (canva.com/policies/content-license-agreement, canva.com/policies/ai-product-terms, canva.com/help — \"Copyright ownership of designs made in Canva\", \"Understanding your AI usage\" — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/canva"
+    },
+    {
+      "slug": "recraft",
+      "name": "Recraft",
+      "category": "image",
+      "quota": "The free plan auto-grants daily credits (official pages state both 30/day and 50/day — go by what actually lands in your account); raster images cost 1 credit, vectors 2, and daily credits don't roll over.",
+      "wall": "Spent credits wait for the 24-hour refresh; volume needs a subscription (Basic from 1,000 credits/month) or top-ups (400 credits for $4, non-expiring). **This is the strictest licence we have verified, and the strictness is in ownership itself**: Recraft states that free-tier assets are **owned by Recraft**, with users granted only a limited, non-exclusive licence for **personal purposes** — **no commercial use**, and no selling, licensing or transferring them. Free-tier output is also **publicly visible in the community gallery**, and may not be used to train AI models or similar systems. Recraft spells out one concrete consequence: such images generally cannot be listed on stock platforms, which require proof of ownership. Only a paid subscription grants full ownership and commercial rights over what you generate while subscribed (marketing, branding, product packaging and so on).",
+      "source": "Recraft ownership & commercial-use FAQ, trust-and-security Ownership doc, Terms of Service and pricing page (recraft.ai/blog/ownership-and-commercial-use-faq, recraft.ai/docs/trust-and-security/ownership, recraft.ai/legal/terms, recraft.ai/pricing — verified via search-index quotes; daily credit figures conflict officially, so no single number is quoted)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/recraft"
+    },
+    {
+      "slug": "kling",
+      "name": "Kling AI (Kuaishou)",
+      "category": "video",
+      "quota": "Non-members get 66 inspiration credits on each daily login — roughly six standard-mode videos (5 seconds each). Unused credits do not roll over.",
+      "wall": "When the day's credits are gone, that is it until the next login; longer or higher-quality generation needs a membership (Gold starts at 660 credits/month). **Licensing is the harder wall**: the official terms state that free-plan output is not for commercial use — without written permission you may not use, reproduce, distribute, modify or create derivative works from the output for any commercial purpose. Commercial rights come with the paid Pro / Premier / Ultra plans. One clause almost nobody quotes: even when the output carries no brand mark for technical reasons, you are still **required** to state prominently that it was generated by \"Kling AI\" (add the Kling logo, or mark it in the title or another prominent position). So a watermark-free export means neither commercial rights nor freedom from attribution.",
+      "source": "Kling official Terms of Service and membership pages (klingai.com/global/docs/user-policy, app.klingai.com membership; credit figures separately cross-checked against QbitAI and other independent outlets)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/kling"
+    },
+    {
+      "slug": "hailuo",
+      "name": "Hailuo AI (MiniMax)",
+      "category": "video",
+      "quota": "Officially: during model launch periods Hailuo may grant **daily free trial credits** that refresh each day and don't accumulate; users registering from 18 June 2025 also get a one-time welcome pack that **expires three days after it's granted**, one per person. Official credit costs for reference: 768p 6s = 25 credits, 768p 10s = 50, 1080p 6s = 50.",
+      "wall": "The daily free amount **varies with promotions and isn't fixed officially**, so we publish no number. Free users can queue up to 3 generation tasks with 1 running in parallel. The welcome pack expiring in 3 days is the easiest thing to waste. **On licensing: the user agreement makes no explicit statement about whether video generated on the free tier may be used commercially**, so we draw no conclusion. What the agreement does state is two other things — (1) for the audio/music services, only subscriptions marked as carrying a commercial licence allow content generated during the paid period to be used commercially; (2) once you **publish** output publicly, other users can see not just the result but **the prompt behind it, and generate from that prompt themselves** — if that is not acceptable, do not publish publicly. Input material must be yours or properly licensed; the responsibility sits with the user.",
+      "source": "Hailuo AI official user agreement and paid-service agreement, MiniMax user agreement and platform docs (hailuoai.com/doc/zh/user-agreement.html, hailuoai.video / platform.minimax.io, verified via search-index quotes; the daily free amount is not officially fixed and commercial rights for free-tier video are not stated)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/hailuo"
+    },
+    {
+      "slug": "runway",
+      "name": "Runway",
+      "category": "video",
+      "quota": "The free plan is a one-time deposit of 125 credits: it never expires, but it also never renews once spent (stated plainly on the official help-center page — note this is NOT \"125 per month\"); model access is also narrower than paid tiers. Re-checked against the official pricing page on 2026-09-21 and consistent: Free $0/month, 125 credits deposited once and never expiring, with 5GB of asset storage.",
+      "wall": "Once the 125 credits are gone, the free plan cannot buy more — continuing requires Standard or above; the free tier is explicitly positioned as a pre-purchase trial. **On licensing this is the most permissive tier we have verified, and it is precisely what breaks the \"no watermark = commercial rights\" equation**: Runway states that users on every plan — Free included — retain ownership and all rights to what they upload and generate, and **hold commercial rights**. The official page enumerates the cases: monetised and non-monetised YouTube uploads, Reels/TikTok and other short-form video, social posts, film-festival entries, product advertising. Free output does carry a Runway watermark and removing it needs Standard or above — but **the watermark is only an appearance; the commercial rights are already granted on the free plan**.",
+      "source": "Runway Help Center (\"Free plan details\", \"Usage rights\", \"Can I use the content I made in Runway for commercial purposes?\") and Terms of Use (help.runwayml.com / runwayml.com/terms-of-use, verified via search-index quotes); official pricing page https://runwayml.com/pricing (fetched directly 2026-09-21, FAQ and model comparison table included)",
+      "checked": "2026-09-21",
+      "page": "https://baipiaoji.com/en/tools/runway"
+    },
+    {
+      "slug": "gamma",
+      "name": "Gamma",
+      "category": "office",
+      "quota": "400 credits on signup, granted once and **never refreshed**. Official consumption guidance: a 10-card deck with 5 basic-model images runs about 20–60 credits, while a 20-card doc with 15 premium-model images runs about 320–1,070 — so \"enough for several presentations\" only holds with basic models.",
+      "wall": "When credits run out the AI features lock; you either earn more by referring people (officially +200 credits each) or upgrade. Everything already generated stays editable, presentable and exportable. Consumption scales with length and model choice — premium image models drain it far faster.",
+      "source": "Gamma help centre (How do credits work in Gamma) and pricing page (help.gamma.app / gamma.app/pricing, verified via search-index quotes; re-checked 2026-08-04 — the 400 credits and no-refresh mechanism are unchanged, with consumption bands and referral credits added)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/gamma"
+    },
+    {
+      "slug": "xinghuo",
+      "name": "iFlytek Spark",
+      "category": "office",
+      "quota": "On the developer side (iFLYTEK Open Platform) the default free tier includes some free resources with paid upgrades available. The official terms state plainly that **the rules, products and specs of the free package may change at any time to suit business needs, and users in different periods may receive different specs**, with some products limited in supply. So we publish no figure — not because none can be found, but because the vendor says it changes.",
+      "wall": "Another clause worth knowing: the platform **reserves the right to revoke free-tier eligibility** from users who abuse the free resources (e.g. creating multiple accounts). The chat web app and mobile app are free to use, with no specific limits stated in official docs.",
+      "source": "iFLYTEK Open Platform docs and SparkDesk user agreement (xfyun.cn / xinghuo.xfyun.cn, verified via search-index quotes; free-package specs are officially subject to change)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/xinghuo"
+    },
+    {
+      "slug": "wps-ai",
+      "name": "WPS AI",
+      "category": "office",
+      "quota": "The free tier grants roughly 10 AI uses per day (official articles say \"about 10\"), covering AI writing, rewriting, summarising and PPT generation basics.",
+      "wall": "Stops when the day’s allowance is spent; advanced features and higher volume need WPS membership or an AI add-on. Officially noted to change between versions — the in-app display is authoritative.",
+      "source": "WPS official site articles (wps.cn, verified via search-index quotes)",
+      "checked": "2026-08-02",
+      "page": "https://baipiaoji.com/en/tools/wps-ai"
+    },
+    {
+      "slug": "google-ai-studio",
+      "name": "Google AI Studio",
+      "category": "api",
+      "quota": "Free access depends on the model and feature: check its pricing entry first. RPM (requests/minute), TPM (input tokens/minute) and RPD (requests/day) are separate limits. Any one can be exceeded. Quotas belong to the project; extra keys in that project do not increase them. Check your active project and model in AI Studio because tier and account status affect limits. Only daily request quotas reset at midnight Pacific. Old fixed daily figures do not establish your current allowance.",
+      "wall": "For a 429, inspect the error and active project limits. Reduce concurrency or request size for minute-level limits, and use bounded exponential backoff for retryable errors. Wait for the daily reset only when the daily quota is exhausted. Persistent shortages may require another suitable model or a paid tier; paid access still has limits, and stated limits do not guarantee capacity.",
+      "source": "Google AI documentation: https://ai.google.dev/gemini-api/docs/rate-limits , https://ai.google.dev/gemini-api/docs/pricing , https://ai.google.dev/gemini-api/docs/troubleshooting (directly reviewed 2026-09-29)",
+      "checked": "2026-09-29",
+      "page": "https://baipiaoji.com/en/tools/google-ai-studio"
+    },
+    {
+      "slug": "siliconflow",
+      "name": "SiliconFlow",
+      "category": "api",
+      "quota": "New users get a ¥14 platform credit on sign-up (officially stated as roughly 20M Qwen1.5-14B tokens); completing real-name verification adds a ¥16 universal voucher (official ambassador-program page — usable for API calls, batch inference, fine-tuning, even Pro models). Some small models are free to call long-term (see the official pricing page).",
+      "wall": "Once the credit and vouchers run out, usage is pay-as-you-go; free models keep working without consuming credit. Vouchers are promotional and time-bound — current rules on the official campaign page govern.",
+      "source": "SiliconFlow official pricing page + official news and ambassador-program pages (siliconflow.cn, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/siliconflow"
+    },
+    {
+      "slug": "groq",
+      "name": "Groq",
+      "category": "api",
+      "quota": "The free tier is rate-limited rather than volume-capped, no card needed. Limits differ per model; commonly cited typical figures are ~30 requests/min, 6,000 tokens/min and 14,400 requests/day — the live numbers on the console rate-limits page win.",
+      "wall": "Requests over the rate are rejected; wait for the window to reset and carry on, at no charge. Adding a card for the Developer tier raises the limits substantially. Limits are per organisation — extra API keys do not get around them.",
+      "source": "Groq official docs, console.groq.com/docs/rate-limits (per-model limits that do change; figures cross-checked across independent sources)",
+      "checked": "2026-08-02",
+      "page": "https://baipiaoji.com/en/tools/groq"
+    },
+    {
+      "slug": "zhipu-glm",
+      "name": "Zhipu Open Platform",
+      "category": "api",
+      "quota": "The official docs carry a dedicated free-models section: GLM-4-Flash-250414 and GLM-4.7-Flash (30B-class, 200K context, up to 128K output) are free to call via API.",
+      "wall": "Free models are not metered by volume but carry concurrency limits; high concurrency or stronger models mean switching to the paid series.",
+      "source": "Zhipu BigModel official docs, docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash",
+      "checked": "2026-08-01",
+      "page": "https://baipiaoji.com/en/tools/zhipu-glm"
+    },
+    {
+      "slug": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "category": "api",
+      "quota": "10,000 Neurons free per day (Neurons are Cloudflare's unified inference unit — tokens, image tiles and audio minutes all convert into them). Included on both Workers Free and Paid; resets daily at 00:00 UTC.",
+      "wall": "On the free plan you stop when the day's allocation is spent and wait for the reset; to keep going you need Workers Paid at $0.011 per 1,000 Neurons beyond the free allocation.",
+      "source": "Cloudflare official pricing docs, developers.cloudflare.com/workers-ai/platform/pricing (re-fetched 2026-09-16; the page itself says Last updated Aug 28, 2026)",
+      "checked": "2026-09-16",
+      "page": "https://baipiaoji.com/en/tools/cloudflare-workers-ai"
+    },
+    {
+      "slug": "doubao",
+      "name": "Doubao (ByteDance)",
+      "category": "chat",
+      "quota": "No figure is published. Signing in unlocks chat, writing, translation and coding for free, with no message or frequency cap stated on the site; the Seedance 2.0 video model is now integrated into Doubao and the vendor's research site says it is free once you sign in, though no free generation count is published. Cloud storage gives ordinary accounts \"a certain amount\" of free space, with the capacity left unstated. The Doubao paid-service agreement splits membership into standard, enhanced and premium tiers, says a membership \"unlocks more usage quota for AI features\", and defers the specifics to \"whatever the product pages and service entitlements actually display\" — meaning the numbers exist only in the signed-in subscription page and cannot be verified from outside.",
+      "wall": "The visible free-tier boundary is cloud storage and member-only extras rather than chat itself. Storage upgrades are time-limited: **when one lapses or is downgraded, the storage shrinks accordingly** — worth knowing if you keep anything important there; it belongs to the same \"entitlement clawed back when you stop paying\" family as Gaoding's assets expiring with membership. One blind spot must be stated plainly: the page most likely to publish per-tier numbers is the signed-in membership page (doubao.com/member/subscription), which renders only after login and cannot be reached from outside — so for that page we have *failed to verify*, which is not the same as *verified that nothing is published*. The terms' own phrase, \"as actually displayed on the product pages and service entitlements\", points precisely at that page.",
+      "source": "Doubao's own site and its paid-service and AI-Space terms (doubao.com/legal/…); free access to Seedance 2.0 per the vendor research site research.doubao.com/en/seedance2_0 (verified from search-index quotes rather than by opening the pages — the egress proxy blocks vendor domains; this round's conclusions went through an adversarial re-check.)",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/doubao"
+    },
+    {
+      "slug": "wenxin",
+      "name": "ERNIE Bot (Baidu)",
+      "category": "chat",
+      "quota": "Officially free for everyone since 2025-04-01: Baidu's announcement opened the latest ERNIE models to all PC and app users, including formerly members-only features — very long document handling, professional retrieval augmentation, advanced AI image generation and Deep Search; ERNIE 5.0 is likewise free on the consumer side. No message count or rate ceiling is published.",
+      "wall": "The announcement sets no wall for free use — but promises no specific number either; entitlements follow whatever the product page currently shows. The other practical wall is the entrance itself: the web version moved from yiyan.baidu.com to wenxin.baidu.com (Wenxin Assistant) in June 2026, and the mobile product line is the Wenxiaoyan app — a dead old link doesn't mean a dead product.",
+      "source": "Baidu's official announcement (2025-02-13, free for all from April 1), verified via authoritative republications incl. Xinhua news.cn/tech/20250213; vendor domain blocked by the egress proxy, official page not fetched directly",
+      "checked": "2026-08-17",
+      "page": "https://baipiaoji.com/en/tools/wenxin"
+    },
+    {
+      "slug": "claude",
+      "name": "Claude",
+      "category": "chat",
+      "quota": "The free tier is metered by a rolling five-hour session window: once the allowance is spent you wait for the window to reset. Anthropic states outright that **the number of messages fluctuates with demand**, and depends on conversation length and complexity, the features used, the model chosen and the reasoning effort — which is why no fixed count is published. Rechecked 2026-08-12: the mechanism and the official wording are unchanged, and the widely repeated \"40 messages per 5 hours\" still traces only to third parties and has never been published officially, so we continue not to repeat it.",
+      "wall": "The interface warns \"Approaching 5-hour limit\" and then blocks with \"5-hour limit reached — resets [time]\" until the window rolls over or you upgrade to Pro. A practical corollary: long threads burn more than short ones, so starting a fresh conversation often beats pushing on inside a huge context.",
+      "source": "Claude official help centre — \"How do usage and length limits work?\", usage-limit best practices and error-message troubleshooting (support.claude.com; verified via search-index quotes; no fixed count is published officially)",
+      "checked": "2026-08-12",
+      "page": "https://baipiaoji.com/en/tools/claude"
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "category": "coding",
+      "quota": "First identify the account type. **New customers now start on The X Subscription**: Free is $0/month and the official page only says limited AI usage, limited Agent requests, and limited Chat requests; it still publishes no request count. Plus is $8/month and supports Grok models only. **Legacy Cursor subscriptions do not automatically expire**: Hobby, Start, Pro, Pro+, Ultra, and legacy Teams keep their existing prices and features until the user changes or cancels; switching to The X Subscription is optional and permanent. The 2026-09-25/09-28 legacy page described Hobby as no-card, limited Agent requests, and Composer access without a number. The old “2,000 completions + 50 requests” claim does not describe the current plans.",
+      "wall": "The X Subscription refreshes one shared Cursor/Grok pool weekly. At the limit, wait for refresh, upgrade, or continue from prepaid top-up credit; Auto Top-up is off until enabled. On Premium and above, third-party models are billed from prepaid credit at API list price from the first request and are not included in the monthly price. Legacy plans reset two Cursor Models / Other Models pools each billing month and can use postpaid on-demand usage after the pool; legacy individual users must enable it, while legacy Teams has it on by default. Check grok.com/dashboard for X or Spending at cursor.com for legacy before deciding: the dashboard shows account type, next reset, and extra-charge controls.",
+      "source": "Official Cursor pricing https://cursor.com/pricing, legacy-plan guide https://cursor.com/docs/account/pricing/legacy-cursor-plans, usage guide https://cursor.com/help/models-and-usage/usage-limits, and overage guide https://cursor.com/help/account-and-billing/overages (directly reviewed 2026-11-01)",
+      "checked": "2026-11-01",
+      "page": "https://baipiaoji.com/en/tools/cursor"
+    },
+    {
+      "slug": "comate",
+      "name": "Baidu Comate",
+      "category": "coding",
+      "quota": "Personal free tier: **unlimited use of the lightweight models**; agent requests draw on a token-based quota, and **when it runs out the tool falls back to the lightweight models rather than stopping**. The exact agent quota on the free tier isn't stated on any verifiable official page, so we publish no figure.",
+      "wall": "The wall is a downgrade, not a cut-off: with the agent quota spent you can still write code on the lightweight models, just at a lower capability tier. Officials also document a consumption priority (gifted vouchers > monthly enterprise-member vouchers > separately purchased vouchers, which never expire), and the personal Pro tier can buy extra agent request packs.",
+      "source": "Baidu Comate pricing and billing documentation (comate.baidu.com and Baidu Cloud COMATE docs, verified via search-index quotes; the free-tier agent quota is not officially stated)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/comate"
+    },
+    {
+      "slug": "cline",
+      "name": "Cline",
+      "category": "coding",
+      "quota": "The extension is open source and completely free for individual developers — no subscription, no rate limits, no markup on inference. It runs on your machine with your own keys, so your code never passes through their servers. New users also get free credits (officially stated as needing no card; the amount isn't given in verifiable quotes).",
+      "wall": "The real cost sits on the model side: with your own key you pay each provider's list price, so your ceiling is whatever provider you choose — pair Cline with the free tiers in this site's API category (Groq, Cloudflare Workers AI) and the whole chain can cost nothing. Cline Provider (pay-as-you-go) and ClinePass (flat monthly) are the paid alternatives.",
+      "source": "Cline official pricing page and docs (cline.bot / docs.cline.bot, verified via search-index quotes; new-user credit amount not officially stated)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/cline"
+    },
+    {
+      "slug": "qoder",
+      "name": "Qoder (Alibaba)",
+      "category": "coding",
+      "quota": "Two-week free trial for new users with 1000 credits, unlimited code completion, Next Edits, Quest mode and Repo Wiki. The ongoing free tier has no officially published allowance, so we print no number for it.",
+      "wall": "After the trial you subscribe (Pro $20/mo with 2000 credits, Pro+ $60/mo with 6000) or drop to the limited free tier. Chat, agent runs and tasks burn credits by model and token volume.",
+      "source": "Qoder's officially announced pricing (charging since Sept 2025), cross-confirmed by Tencent News, Zhihu and other independent coverage",
+      "checked": "2026-08-02",
+      "page": "https://baipiaoji.com/en/tools/qoder"
+    },
+    {
+      "slug": "tongyi-wanxiang",
+      "name": "Tongyi Wanxiang",
+      "category": "image",
+      "quota": "Activating Alibaba Cloud Model Studio (Bailian) grants a new-user free allowance counted in successfully generated images, valid for 90 days (official FAQ wording; the image count itself isn't stated in verifiable quotes, so we don't guess). The web app's daily grant is likewise unpublished.",
+      "wall": "Failed or errored calls are neither billed nor deducted from the free allowance (officially stated) — which matters a lot when iterating on prompts. After the allowance or the 90 days runs out, it's pay-as-you-go. **On licensing: no verifiable official text states whether images generated on the free allowance may be used commercially, so we draw no conclusion.** There is, however, a China-specific compliance layer worth knowing that has nothing to do with vendor permission: Alibaba Cloud publishes a dedicated guide on launching AI applications built on Tongyi models, covering the algorithm-filing requirements that apply when you ship generation features to the public — the guidance notes that agreements need to carry the algorithm name, the application product or the filing number. In other words, commercial use in mainland China involves \"is it filed with the regulator\" on top of \"does the vendor allow it\". Note also that Tongyi Wanxiang on Model Studio (developer API) and the Tongyi web app are two separate lines; allowances and terms do not carry across.",
+      "source": "Alibaba Cloud Model Studio new-user quota & billing FAQ, Wan API docs, Model Studio related-agreements page and the compliance guide for launching apps built on Tongyi models (help.aliyun.com, tongyi.aliyun.com — verified via search-index quotes; commercial rights for free-allowance output are not stated)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/tongyi-wanxiang"
+    },
+    {
+      "slug": "yige",
+      "name": "Baidu Yige",
+      "category": "image",
+      "quota": "Battery is earned through tasks — first login, daily check-ins, sharing (the mechanism is official); per-task amounts are not officially published, and we don't repeat third-party figures.",
+      "wall": "When battery runs out, keep earning via tasks or pay/subscribe (membership adds HD multi-size output, posters, art text and AI editing). Note: Yige merged into the Yiyan site on 2025-04-01 — the standalone domain only redirects. **On licensing this is the uncommon \"commercial use allowed, but only after review\" case**: officially, images generated by spending battery **become downloadable after passing review, and may then be used personally or commercially within what the law permits**. The gate here is therefore **moderation, not a paywall** — output that fails review cannot be downloaded, so commercial use never arises. Keep one thing separate: Baidu also states that the intellectual property in \"content Baidu provides within the service\" belongs to Baidu — that refers to platform-supplied assets and service content, not to your generated results. The developer-side AI painting API is governed by its own service agreement and is a separate track from the web app.",
+      "source": "Baidu official sources (Yige/Yiyan sites, Baidu AI Cloud \"AI painting service agreement\" and official pricing explainers — verified via search-index quotes; battery amounts are not published)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/yige"
+    },
+    {
+      "slug": "leonardo",
+      "name": "Leonardo AI",
+      "category": "image",
+      "quota": "The free tier grants 150 fast tokens per day, resetting every 24 hours; unused tokens don't roll over — they simply expire (stated plainly in the official help-center FAQ).",
+      "wall": "Once the day's tokens are spent you wait for the next reset; higher volume, faster queues and commercial-oriented perks require a paid plan.",
+      "source": "Leonardo.Ai official help-center Tokens FAQ and pricing page (leonardo.ai / intercom.help, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/leonardo"
+    },
+    {
+      "slug": "ideogram",
+      "name": "Ideogram",
+      "category": "image",
+      "quota": "The free plan grants 10 Slow credits a week — up to 10 prompts / roughly 40 images, resetting every Saturday at 00:00 UTC (stated precisely in the official docs); Slow credits queue one at a time, with wait times depending on load.",
+      "wall": "When the week's credits are gone you wait for the Saturday reset; faster queues and volume need a subscription (Basic starts at 400 credits/month) or top-ups at $4 per 100 credits. **On licensing this sits with Runway at the permissive end**: the licensing page and Terms state that Ideogram **claims no ownership of your input or output** and does not restrict your use of that output for your own purposes **including commercial ones** — and this applies to **all plans, the free one included**. Three conditions still bind: follow the Acceptable Use Policy, respect third-party rights (deciding what extra permissions you need is on you), and **do not use the output to train models that compete with Ideogram**.",
+      "source": "Ideogram licensing page, Terms of Service, Usage Policy and docs FAQ (ideogram.ai/licensing, ideogram.ai/legal/tos, ideogram.ai/legal/usage-policy, docs.ideogram.ai — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/ideogram"
+    },
+    {
+      "slug": "krea",
+      "name": "Krea AI",
+      "category": "image",
+      "quota": "The free tier is a daily compute allowance that refills each day, covering basic image/video/3D/lipsync models — the mechanism is stated on the official pricing page, but no official figure is published, and we don't repeat third-party numbers.",
+      "wall": "When the day's compute is spent you wait for the refill or subscribe (Basic from 4,000 compute/month); the free tier also has narrower model access. One-time compute packs (valid 90 days) are available. **On licensing: free-tier output carries no commercial licence, and that holds across the feature set** — images generated, images edited and images enhanced on the free plan are all officially not licensed for commercial use. Any paid plan licenses your generations for commercial use. Two further lines exist independently of the subscription: Krea's open-source commercial licence permits commercial use of model outputs with Krea claiming no ownership of them, and the enterprise tier states that everything a team creates is theirs to use, modify, distribute and monetise without restriction. So \"can I use Krea commercially\" depends on which of four routes you are on — free tier, paid subscription, self-hosted open source, or enterprise — and no single answer covers them.",
+      "source": "Krea pricing page, Krea 2 Community License Agreement, open-source licensing page and enterprise page (krea.ai/pricing, krea.ai/krea-2-licensing, krea.ai/open-source-pricing, krea.ai/enterprise — verified via search-index quotes; no official free-tier compute figure published)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/krea"
+    },
+    {
+      "slug": "vidu",
+      "name": "Vidu",
+      "category": "video",
+      "quota": "The free tier grants monthly credits (official pages state both 40 and 80 — go by what actually lands in your account), plus an Off-Peak mode that generates videos without spending credits.",
+      "wall": "When peak-hour credits run out you can switch to Off-Peak mode or subscribe (Standard from about $8/month). **The licence restriction covers three output types and grants commercial rights to none of them**: free-tier **video** may not be used commercially — no monetised YouTube uploads, no paid ad placements, no client deliverables, personal non-commercial use only; **images** made by free users likewise carry no commercial rights, which arrive only on paid plans within Vidu's Terms and Commercial Licence Guidelines; **sound effects** are the same — those generated by free users are not licensed for commercial use. Note that Off-Peak mode only saves credits; it does not change your licence tier.",
+      "source": "Vidu Terms of Use, pricing page and official blog (platform.vidu.com/docs/terms-of-use, vidu.com/pricing, vidu.studio/terms, vidu.com/blog — verified via search-index quotes; official credit figures conflict, so no single number is given)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/vidu"
+    },
+    {
+      "slug": "pixverse",
+      "name": "PixVerse",
+      "category": "video",
+      "quota": "The free tier grants daily credits — officially stated as 30–60 per day, with the in-app dashboard as the authoritative figure; outputs carry a watermark.",
+      "wall": "Once the day’s credits run out you wait for the next day’s drop or subscribe; free-tier output is limited to personal, non-commercial use.",
+      "source": "PixVerse official blog and platform docs (pixverse.ai, verified via search-index quotes)",
+      "checked": "2026-08-02",
+      "page": "https://baipiaoji.com/en/tools/pixverse"
+    },
+    {
+      "slug": "qingying",
+      "name": "Zhipu Qingying",
+      "category": "video",
+      "quota": "The free tier is open to everyone (officially announced as \"free, unlimited\" at launch); generation is queued, roughly 5 seconds per clip at 1440×960, with a watermark.",
+      "wall": "Free users wait in the queue and cannot remove the watermark; membership at ¥19/month gives priority generation and watermark removal, with a paid speed-up option. **On licensing: no verifiable official text states whether free-tier Ying output may be used commercially, so we draw no conclusion.** There is a confusion worth blocking here — Zhipu's open-platform docs for the CogVideoX model do say it supports commercial scenarios such as advertising and short video, but that is the **developer API product line**, separate from Ying on chatglm.cn; neither allowance nor licence carries across (see the Zhipu Qingyan and Zhipu Open Platform entries on this site for the same one-vendor-two-lines precedent). For commercial use, confirm with Zhipu about Ying specifically.",
+      "source": "Zhipu Qingyan user agreement and paid-service agreement, Ying product page (chatglm.cn/agreement, chatglm.cn/pay/policy/vipservice, chatglm.cn/video — verified via search-index quotes; commercial rights for the free tier are not stated) plus launch-time allowance figures cross-confirmed by multiple independent outlets",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/qingying"
+    },
+    {
+      "slug": "luma",
+      "name": "Luma Dream Machine",
+      "category": "video",
+      "quota": "The free tier is a limited trial credit grant (issued monthly); official pages publish no exact figure. The \"5 generations a day\" number circulating in guides appears nowhere on Luma's official pricing or help pages, so we don't repeat it. Output carries a watermark.",
+      "wall": "When credits run out you upgrade (paid tiers add resolution and commercial rights); free-tier output is personal, non-commercial only, and the watermark cannot be removed.",
+      "source": "Luma official pricing page and Learning Hub (lumalabs.ai, verified via search-index quotes; no official figure published)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/luma"
+    },
+    {
+      "slug": "google-flow",
+      "name": "Google Flow",
+      "category": "video",
+      "quota": "**Accounts with no subscription get 50 Google Flow credits per day**, stated outright in the official help centre, to try Flow; qualifying Workspace plans (Business Starter/Standard/Plus, Enterprise Starter/Standard/Plus, G Suite Legacy Free, Education Standard/Plus, Google AI Pro for Education) also get **50 credits a day** at no extra charge. Free credits **work only for Veo 3.1 generations in Lite, Fast and Quality**. The tiers cost different amounts of credit, but the help pages give no per-tier figure in any verifiable quote, and we don't repeat the numbers circulating in third-party articles.",
+      "wall": "Three mechanics are worth remembering. **One: the free grant is a daily quota, not a monthly pool.** The 50 credits land each day and unused ones don't carry over — on paper 50×30 beats AI Pro's 1,000 a month, but on the day you're cutting a long piece you still have only 50, and there's no saving up. **Two: monthly credits don't roll over either**, on paid tiers as well. **Three: upgrading confiscates the free balance you're holding** — the moment you subscribe, your free Flow credits are disabled and replaced by the plan's monthly credits, so \"bank free credits, then upgrade and stack them\" does not work. Paid figures, officially stated: AI Plus 200/month, AI Pro 1,000/month, AI Ultra ($100) 10,000/month, AI Ultra ($200) 25,000/month; paid tiers also unlock the full experience (Google says Pro gets the latest Gemini Omni Flash model). Two more gates have nothing to do with credits: you must be 18 with age verified, and in a supported region.",
+      "source": "Google Flow official help centre, \"Manage your Google Flow credits\" and \"Get started with Google Flow\" (support.google.com/flow/answer/16526234 and /16353333, verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/google-flow"
+    },
+    {
+      "slug": "feishu-miaoji",
+      "name": "Feishu Minutes",
+      "category": "office",
+      "quota": "On the Standard (free) edition each user gets 300 minutes of Minutes speech-to-text per calendar month across four scenarios (meeting recording, audio recording, local file upload, cloud file import), reset on the 1st. **Live captions during meetings don't count against it.**",
+      "wall": "Past 300 minutes, meeting recording keeps working — what stops is the transcript in newly created Minutes. Business and Enterprise editions have unlimited transcription, bounded instead by organisation storage.",
+      "source": "Feishu official announcements and help centre (feishu.cn, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/feishu-miaoji"
+    },
+    {
+      "slug": "aippt",
+      "name": "AiPPT",
+      "category": "office",
+      "quota": "Three official free-tier figures: 600MB of file storage, 150 AI image generations per month, and 1,000 AI assistant calls per day. Finished decks can be downloaded as PDF or previewed online.",
+      "wall": "Two walls matter more than the quotas: **the free tier can't download .ppt/.pptx source files directly** (you export from inside the editor, officially within about two minutes), and officials state that AI deck generation, image creation, the creative assistant and template downloads **may hit frequency limits** — with no published numbers, so real throughput is something you discover by trying.",
+      "source": "AiPPT help centre and value-added service agreement (aippt.cn, verified via search-index quotes; frequency-limit numbers are not published)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/aippt"
+    },
+    {
+      "slug": "notion-ai",
+      "name": "Notion AI",
+      "category": "office",
+      "quota": "Workspaces on Free and Plus plans get a limited allowance of complimentary AI responses to try the feature (Notion's help centre has a page on exactly this), but **the current number isn't published** — the \"20 responses per member\" figure still circulating comes from a 2023 promotion that ended, so we don't repeat it. Notion AI is sold as a $10 per member per month add-on (about 20% off annually).",
+      "wall": "Watch how it counts: every AI action (generating, editing, AI blocks, autofill properties, asking a question) is one response, and **hitting \"Try again\" counts as another** — the trial allowance drains faster than expected. After that, the add-on is the only route.",
+      "source": "Notion help centre (complimentary AI responses, AI FAQ, pricing page — notion.com, verified via search-index quotes; the current free count is not published)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/notion-ai"
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter",
+      "category": "api",
+      "quota": "A free account can use 20+ $0 models (IDs ending in :free): 50 requests/day at 20 requests/minute. A one-time $10 credit purchase raises the free-model ceiling to 1,000 requests/day (still 20 RPM) — and that deposit never expires and works for paid models too.",
+      "wall": "Hitting the daily cap returns 429 until the next day; for heavy use the real answer is the one-time $10 unlock for a 20× daily ceiling — a permanent threshold, not a subscription.",
+      "source": "OpenRouter official docs (limits page) and official blog (openrouter.ai, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/openrouter"
+    },
+    {
+      "slug": "cerebras",
+      "name": "Cerebras",
+      "category": "api",
+      "quota": "New accounts get $5 in free credits once a payment method is added and verified; the credits expire 30 days after they are granted and work across all public models. Free-tier context length is 8,192 tokens. The docs state plainly that there is currently no automatically renewing no-cost tier and no always-free per-model allowance.",
+      "wall": "When the $5 runs out or expires you must buy credits to keep calling public endpoints; purchasing moves you to the Developer tier, which raises rate limits sharply and removes the hourly and daily token caps. Note: the widely circulated \"1M free tokens per day\" comes from launch-era announcements and contradicts the current official pages, so we do not repeat that figure.",
+      "source": "Cerebras official pricing page and inference docs (cerebras.ai/pricing, inference-docs.cerebras.ai/support/rate-limits and /support/pricing, verified via search-index quotes; the official page was not directly reachable this round)",
+      "checked": "2026-08-05",
+      "page": "https://baipiaoji.com/en/tools/cerebras"
+    },
+    {
+      "slug": "mistral",
+      "name": "Mistral AI",
+      "category": "api",
+      "quota": "The API free tier (Experiment plan) is real and covers the full model range (incl. Mistral Large and Codestral), no card needed — but with two gates: phone verification and consenting to your inputs being used for model training. Mistral no longer publishes exact limits publicly; the live numbers in Admin Console → Limits win. Commonly cited typical figures are ~1 request/sec, 500,000 tokens/min and 1 billion tokens/month.",
+      "wall": "Requests over the rate are rejected; wait for the window to reset and carry on, at no charge. The real wall is the data clause: refuse training-data consent and the free tier is closed to you — the biggest difference from free APIs like Groq. Paid tiers, per official terms, stop trading data for quota. Limits apply per workspace.",
+      "source": "Mistral official docs, docs.mistral.ai/deployment/ai-studio/tier, and the official help centre help.mistral.ai (live console numbers win); domains blocked by the egress proxy, verified via search-index citations, typical figures cross-checked across independent sources",
+      "checked": "2026-08-17",
+      "page": "https://baipiaoji.com/en/tools/mistral"
+    },
+    {
+      "slug": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "category": "api",
+      "quota": "Join the free NVIDIA Developer Program and you can call NVIDIA-hosted NIM API endpoints for development and testing — the official wording is \"unlimited prototyping\" — with no card, across 100+ models including DeepSeek, Llama and Qwen.",
+      "wall": "When the web trial's API credits run out you can request more from your profile page. Sources disagree on the exact credit number (both 1000 and 5000 circulate) and the official docs don't pin it down, so we don't print one.",
+      "source": "NVIDIA official developer page, developer.nvidia.com/nim (credit figures have no single official statement; noted as such)",
+      "checked": "2026-08-01",
+      "page": "https://baipiaoji.com/en/tools/nvidia-nim"
+    },
+    {
+      "slug": "cohere",
+      "name": "Cohere",
+      "category": "api",
+      "quota": "A Trial API key is free and allows 1,000 API calls a month, with no card required. Per-endpoint rate limits apply on top: 5 calls a minute for Embed, 20 a minute for Chat — you can hit the per-minute ceiling long before the monthly one.",
+      "wall": "Cohere explicitly forbids using a Trial key for production or commercial purposes; going live requires a Production key billed per use. The wall here is the licence boundary, not the quota.",
+      "source": "Cohere official docs, Rate Limits and FAQ pages (docs.cohere.com/docs/rate-limits, verified via search-index quotes; the official page was not directly reachable this round)",
+      "checked": "2026-08-05",
+      "page": "https://baipiaoji.com/en/tools/cohere"
+    },
+    {
+      "slug": "huggingface",
+      "name": "Hugging Face",
+      "category": "api",
+      "quota": "Every Hugging Face account receives a monthly Inference Providers credit allowance usable across providers — but the free tier's actual amount is not stated on any verifiable official page. What is published is the PRO figure: $2 of inference credits a month, which the docs describe as 20× the included free-tier credits.",
+      "wall": "Once credits run out, usage continues pay-as-you-go, and Hugging Face states it adds no markup over the providers' own prices. Free use of model repos, datasets and Spaces is governed by separate limits and is unaffected by this inference allowance.",
+      "source": "Hugging Face official docs, Inference Providers pricing and PRO pages (huggingface.co/docs/inference-providers/pricing, huggingface.co/pro, verified via search-index quotes; the official page was not directly reachable this round)",
+      "checked": "2026-08-05",
+      "page": "https://baipiaoji.com/en/tools/huggingface"
+    },
+    {
+      "slug": "suno",
+      "name": "Suno",
+      "category": "audio",
+      "quota": "The free plan refreshes 50 credits daily — officially about 10 short songs a day. Audio uploads are capped at one minute, and tracks can stay link-only or be published to your Suno page.",
+      "wall": "**Free-plan songs are for personal, non-commercial use and cannot be monetised** — Suno's help centre devotes a page to exactly this. That matters far more than the 50 credits: using free-tier output in monetised video breaks the licence, not the quota. The other easy trap: **commercial rights from a paid plan cover only the songs generated while subscribed** — paying later doesn't retroactively license what you made on the free plan.",
+      "source": "Suno help centre \"What rights do I have with the free plan?\" and pricing page (help.suno.com / suno.com/pricing, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/suno"
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "audio",
+      "quota": "The free tier grants 10,000 credits a month — roughly 10 minutes of high-quality Multilingual v2 speech (Flash/Turbo models cost 0.5–1 credit per character, stretching further).",
+      "wall": "When it runs out you wait for the monthly refresh or upgrade. **The free tier carries no commercial rights**: public content must credit ElevenLabs and cannot be monetised — an easier trap to hit than the quota itself.",
+      "source": "ElevenLabs official pricing page, elevenlabs.io/pricing",
+      "checked": "2026-08-02",
+      "page": "https://baipiaoji.com/en/tools/elevenlabs"
+    },
+    {
+      "slug": "fish-audio",
+      "name": "Fish Audio",
+      "category": "audio",
+      "quota": "The free tier grants 8,000 credits a month, resetting monthly — roughly 7 minutes of S1-quality audio at ~600–625 credits per minute (stated on the official pricing page); the official blog also offers the S2.1 Pro TTS API free under fair use.",
+      "wall": "Same trap as ElevenLabs/Suno: the free tier is personal-use only — monetising on YouTube/podcasts needs a paid plan for commercial rights; the model itself is open source, so full control via self-hosting remains an option.",
+      "source": "Fish Audio official pricing page and official blog (fish.audio, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/fish-audio"
+    },
+    {
+      "slug": "deepl",
+      "name": "DeepL",
+      "category": "writing",
+      "quota": "The developer API Free tier covers 500,000 characters per month with no daily cap — translation stops for the month once it is used up (stated in official docs). The free web translator has a per-translation character limit, but no official number is published; long texts must be split. On 2026-09-21 the comparison table on the official pricing page added the monthly figures for the free web/app version: 50,000 characters per user per month, 1 file translation per month, 1 saved translation (the per-paste character limit is still not published).",
+      "wall": "The API stops translating after the monthly 500k characters and resets next month; the web version truncates long texts — paste in chunks or upgrade to Pro.",
+      "source": "DeepL official developer docs and Help Center (verified via search-index quotes); official pricing page https://www.deepl.com/pricing (fetched directly 2026-09-21; the free 50,000 characters/month and the paid tiers come from its comparison table)",
+      "checked": "2026-09-21",
+      "page": "https://baipiaoji.com/en/tools/deepl"
+    },
+    {
+      "slug": "caiyun",
+      "name": "Caiyun Xiaoyi",
+      "category": "writing",
+      "quota": "Basic web/text translation is free to use; on the developer side the official docs are explicit: the open platform grants 1M characters of free translation on sign-up, valid for 1 month, auto-resetting to zero on expiry (counted on source text, spaces and punctuation included).",
+      "wall": "After the free 1M characters are spent or expire, usage is metered — official docs state two conflicting overage prices (¥39 vs ¥20 per million characters), so go by the live billing page; in-app document translation is billed per document.",
+      "source": "Caiyun official docs and open-platform agreement (docs.caiyunapp.com / open.caiyunapp.com, verified via search-index quotes; conflicting official overage prices noted side by side)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/caiyun"
+    },
+    {
+      "slug": "quillbot",
+      "name": "QuillBot",
+      "category": "writing",
+      "quota": "The free plan limits are per input: the Paraphraser takes up to 125 words at a time, the Summarizer up to 1,200 words (both stated plainly in the official help center); only two basic paraphrasing modes are open.",
+      "wall": "Longer texts must be pasted in chunks; unlimited length, all modes and stronger grammar suggestions require Premium.",
+      "source": "QuillBot official help center — free vs Premium word-limit articles (help.quillbot.com, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/quillbot"
+    },
+    {
+      "slug": "grammarly",
+      "name": "Grammarly",
+      "category": "writing",
+      "quota": "The free plan includes 100 generative-AI prompts per month (stated precisely in official support articles; Premium gets 1,000/month, Pro/Education 2,000); core grammar and spelling checks don't consume prompts.",
+      "wall": "Once the month's prompts run out, the UI shows days until the refill — wait or upgrade; generative features pause while plain checking keeps working.",
+      "source": "Grammarly official support — \"How many generative AI prompts do I have?\" and related articles (support.grammarly.com, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/grammarly"
+    },
+    {
+      "slug": "metaso",
+      "name": "Metaso",
+      "category": "search",
+      "quota": "Metaso's own user agreement confirms that ordinary (free) users receive a daily allowance of \"refresh credits,\" but the agreement explicitly defers the amount to the in-product service page (\"the specific amount is as displayed on the service page\") and no vendor page reachable through search publishes a number. The vendor never states \"unlimited\": the agreement bills usage in credits — 1 credit per standard model answer, 3 credits per DeepSeek model answer, first tool call free and 1 credit per tool call thereafter. So the free tier is metered with an officially unpublished figure, not unlimited.",
+      "wall": "Daily refresh credits are valid only for that day — unused ones do not accumulate or roll over and are cleared the next day. When credits run out you either wait for the next day's refresh, buy long-term credits (valid 12 months from crediting, then automatically expire), or subscribe to membership for a larger daily refresh allowance (a member's daily allowance is \"as agreed in the membership benefits purchased or the sales policy\"). On price the vendor only says \"service fees and the corresponding benefits will be listed and published on your subscription page\" — that page requires login and no amount appears in the search index, so no price is stated here. There is an explicit commercial-use restriction: the service is \"limited to the user's own personal use\" and may not be \"resold or rented in any form, on any platform or through any social software,\" nor accessed \"by crawlers or any other means.\"",
+      "source": "Metaso official user agreement (metaso.cn/meta-user-policy); the pricing and subscription pages render only after login, so neither the allowance nor the price could be verified | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/metaso"
+    },
+    {
+      "slug": "perplexity",
+      "name": "Perplexity",
+      "category": "search",
+      "quota": "No usable official figure for the overall free-tier allowance. Perplexity's current help center says only that Free \"includes access to the top AI models with limited weekly usage,\" and that \"on the Free plan you can use Best and a limited number of Pro Searches\" — both say \"limited\" and neither gives a number. A separate, older help-center article still states \"five Pro Searches per day, three file uploads,\" which contradicts the current pages (which switched to a weekly framing and dropped all numbers); it is treated as a stale figure and not published. The only specific, internally consistent number Perplexity publishes for Free is 3 premium-data-source searches per month (answers that can cite Statista, PitchBook), which covers just that sub-feature, not the overall quota.",
+      "wall": "Perplexity does not document what happens when the free allowance runs out — whether it falls back to basic search, blocks further queries, or simply waits for a reset is not stated on any official page. The officially stated upgrade path is Perplexity Pro at $20/month and Perplexity Max at $200/month or $2,000/year. The feature walls that are officially stated: Free cannot manually pick an advanced model, and does not include Perplexity Computer or its credits system (credits are consumed only by Computer, which is a Pro/Max feature). Separately, Perplexity's Terms of Service state the consumer Services are for \"personal, non-commercial use only,\" which constrains commercial use of free-tier output.",
+      "source": "Perplexity help centre, official blog and terms of service (perplexity.ai). The current pages say \"limited weekly usage\" without a number; the \"5 Pro Searches per day\" this site withdrew on 2026-08-04 has now been traced to a help-centre page still using the older Pro Search / sessions / Discover vocabulary, i.e. one that was never updated — it remains unpublishable | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/perplexity"
+    },
+    {
+      "slug": "notebooklm",
+      "name": "NotebookLM (Google)",
+      "category": "search",
+      "quota": "The free tier still carries four officially published numbers, re-verified in August 2026: up to 100 notebooks, up to 50 sources per notebook (500,000 words per source, or up to 200MB for a local upload), 50 chat queries a day, and 3 audio-overview (AI podcast) generations a day. Note: the product has been officially renamed Gemini Notebook and the Help Center moved to support.google.com/gemininotebook (the old /notebooklm/ paths resolve to the same answer IDs), but these four numbers did not change with the rename. Google publishes no figure on its own pages for free-tier Video Overviews, reports, or Deep Research runs — the widely repeated \"3 video overviews/day, 10 reports/day, 10 Deep Research/month\" appears only on third-party blogs and is not accepted here.",
+      "wall": "Chat queries and audio overviews are daily allowances: once spent, the feature is unavailable until the next day's reset or an upgrade. Notebook count and per-notebook source count are hard capacity ceilings — hitting them means deleting old items or upgrading. The official Upgrade page names the upgrade paths as Google AI Pro, Google AI Ultra, Google Cloud, or a qualifying Google Workspace plan, and states that Pro capabilities raise the limits to 500 notebooks, 300 sources per notebook, 500 daily chat queries, and 20 daily audio generations; that page names the plans without stating a monthly price alongside them, so no price is recorded here. Google's privacy/terms page states that you generate original content and Google will not claim ownership of it, and that content is not used to directly train foundational models unless you submit feedback — that is the only output-rights language traceable to a vendor page, and no separate commercial-use restriction is published for free-tier output.",
+      "source": "Google official Help Center FAQ and Upgrade pages, the source-limit page and the privacy terms (support.google.com/gemininotebook and support.google.com/notebooklm — the same answer IDs resolve on both paths), with the rename announced on blog.google. The four figures match what this site verified on 2026-08-03 exactly, with no change; the rename itself was verified in a single pass and not independently re-checked | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/notebooklm"
+    },
+    {
+      "slug": "felo",
+      "name": "Felo Search",
+      "category": "search",
+      "quota": "The vendor's own pages contradict each other, so this site publishes no figure. A newer Felo blog post announcing a unified points model states that standard accounts receive 200 credits a day, refreshed automatically and cleared at midnight with no roll-over, with every feature drawing on the same pool. Yet Felo's older pricing page and its \"Pro vs Free\" page still say the free plan offers unlimited Quick Searches plus 5 Pro Searches a day. \"Unlimited\" and \"one shared credit pool\" cannot both hold. Felo has neither retired the older pages nor said whether that wording is superseded, and it has not published how many Pro Searches the free tier retains under the points model; nor does it define whether \"standard account\" means the free tier. The figure this site recorded on 2026-08-03 is therefore withdrawn pending a readable current pricing page.",
+      "wall": "Felo does not publish what happens once a free account's 200 daily credits are gone. The only floor it spells out is on the paid side: after both plan and bonus credits hit zero, Pro users can still run 300 Pro searches or Playground (Pro model) runs per day. Credits refresh daily and reset at midnight with no rollover, and \"bonus credits\" top-ups can only be bought by active paying subscribers — free users cannot — so the free tier has no way to buy more and must wait for the daily refresh or upgrade. Pro is listed at $14.99/month (¥2099/month in Japan). On commercial use Felo is affirmative: it states that images generated with GPT-Image 2 carry full commercial usage rights even on the free plan, and that exported Felo Slides decks have no restriction on how they are used.",
+      "source": "Felo official blog (the points-subscription announcement: 200 credits a day for standard accounts, cleared at midnight, no roll-over), the official Free/Pro comparison and pricing pages (still stating unlimited Quick Search plus 5 Pro Searches a day) and the official file-analysis FAQ (felo.ai). Both accounts live on vendor-owned pages and the vendor has not said which is superseded, so this site records the contradiction instead of picking one | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/felo"
+    },
+    {
+      "slug": "consensus",
+      "name": "Consensus",
+      "category": "search",
+      "quota": "Free tier gets 15 Pro messages per month (AI summaries across up to 20 papers each) plus up to 3 Deep reviews per month (literature review across up to 50 papers each); Consensus explicitly notes that for free users each Deep run also consumes one Pro message credit.",
+      "wall": "Once the monthly allowance is spent, Pro messages and Deep reviews stop until the free credits reset next month (the reset date is shown in Account Settings), or you upgrade. Consensus's help center lists Pro at $20/month or $144/year, which includes unlimited Pro messages and 15 Deep reviews per month; the higher Deep plan includes 200 Deep reviews per month. Official wording is simply that if you run out of credits you should consider upgrading to a paid subscription for higher limits — no mention of account lockout.",
+      "source": "Consensus official help centre (help.consensus.app: how-to-use-deep-review, how-to-use-pro-messages, subscription-plans and account-settings — the first two independently state the same \"15 Pro messages per month for free users\" figure) | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/consensus"
+    },
+    {
+      "slug": "grok",
+      "name": "Grok (xAI)",
+      "category": "chat",
+      "quota": "The free tier works, but **xAI publishes no message count** — the x.ai pricing page and the official Grok FAQ only say Grok is free to start, with no per-day or per-week figure for the free tier. Every \"X messages per Y hours\" number circulating online has no official source, so we don't repeat it. What *is* documented is the **shape** of the allowance: paid SuperGrok plans draw from **a single weekly usage pool** shared across products, rather than a separate ration per feature. One common mix-up to avoid: **the rate limits you can find in xAI's docs (RPS/TPM) are per-team API quotas, not the web and app free allowance** — the two cannot be substituted, and inferring a daily chat count from an API RPS figure produces a meaningless number.",
+      "wall": "One official detail here is almost never quoted and matters most when deciding whether to upgrade: **the free-tier allowance and the paid weekly pool are two separate pools.** The FAQ states that when the weekly usage limit is met, paid features pause — but you **still keep Grok's free-tier limits on Chat and Voice, and those reset on their own schedule**, independent of the weekly pool. Hitting the paid wall drops you back to the free tier, not to zero. The other documented point: **the weekly limit is not a hard stop** — xAI offers three exits: buy Extra Usage Credits to continue instantly, move to a higher plan for a larger weekly allowance, or switch on Auto Top Up. A per-product breakdown of what you've used sits in the official Usage tab.",
+      "source": "xAI official Grok FAQ and pricing page (docs.x.ai/grok/faq, x.ai/pricing, verified via search-index quotes; the free-tier message count is not published officially)",
+      "checked": "2026-08-08",
+      "page": "https://baipiaoji.com/en/tools/grok"
+    },
+    {
+      "slug": "ms-copilot",
+      "name": "Microsoft Copilot",
+      "category": "chat",
+      "quota": "The free tier gets 15 boosts a day for image generation, refreshing every 24 hours; Microsoft also states free users can reach the latest AI models during non-peak hours. Images can still be generated after the boosts run out — they just take longer, and no daily cap on free generation is published.",
+      "wall": "Once boosts are gone, image generation slows down and queues; no message cap for chat itself is published officially. The paid upgrade path has changed: Copilot Pro is no longer sold and support for existing subscriptions ended on 2026-08-01 — Microsoft's stated successor is Microsoft 365 Premium ($19.99/month), described officially as carrying \"the highest usage limits available\", with no specific daily boost figure published for Premium (the Pro-era 100/day figure died with the plan).",
+      "source": "Microsoft official support pages (About Microsoft Copilot Pro; Introducing Microsoft 365 Premium, support.microsoft.com) and the Microsoft 365 blog announcement of Oct 2025 (microsoft.com; verified via search-index quotes)",
+      "checked": "2026-08-08",
+      "page": "https://baipiaoji.com/en/tools/ms-copilot"
+    },
+    {
+      "slug": "poe",
+      "name": "Poe",
+      "category": "chat",
+      "quota": "No free-tier figure is published. Poe's help centre describes only the mechanism: non-paying users receive a batch of compute points each day, points reset at the end of every 24-hour cycle and do not roll over, and subscribers receive more points than free users. Nowhere in the reachable official text (the help-centre FAQ, poe.com/subscription_plans) does a fixed \"N points a day\" figure for the free tier appear — the actual balance shows only inside the product. Because each model charges a very different number of points per message, the vendor also gives no figure for how many messages the free tier buys. (Third-party numbers range from 300 to 3000 and contradict each other; none is accepted.)",
+      "wall": "Once the points are gone you cannot keep messaging point-charging models; the help centre's line is that points do not roll over, so you wait for the next day's grant or buy more now. Add-on points work out at roughly $30 per million (stated across the help centre and the official blog — not a single quoted sentence). **Subscription prices and per-tier point figures have been withdrawn this round**: this site previously recorded \"from $9.99/mo with 10,000 daily points\", but the 10,000 daily points appear only in third-party write-ups and trace to no poe.com page, while the official pricing page currently shows both \"starting at $4.99/month\" and an annualised \"$4.17/mo\" — two coexisting entry prices — and we cannot confirm whether the $9.99 tier is still sold. Following \"better one record fewer than one wrong figure\", these are removed rather than replaced with a new price that is equally unverified.",
+      "source": "Poe help centre (help.poe.com), the official pricing page poe.com/subscription_plans and the official blog; no fixed free-tier amount is published and the real balance appears only in the product (verified from search-index quotes rather than by opening the pages — the egress proxy blocks vendor domains; this round's conclusions went through an adversarial re-check.)",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/poe"
+    },
+    {
+      "slug": "github-models",
+      "name": "GitHub Models",
+      "category": "coding",
+      "quota": "Free usage is rate-limited per model tier across four dimensions — RPM, RPD, tokens per request and concurrency (mechanism stated in official docs); commonly cited tier figures run about 150 requests/day for low-tier models (e.g. the GPT-4o mini tier) and about 50/day for high tier (e.g. GPT-4o) — the official rate-limits table is authoritative per model.",
+      "wall": "Hitting a cap returns a rate-limit error with daily reset; higher limits and bigger context require opting into paid usage. It's positioned for prototyping, not production quota.",
+      "source": "GitHub Models official docs and official community responses (docs.github.com / github.com, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/github-models"
+    },
+    {
+      "slug": "marscode",
+      "name": "MarsCode (ByteDance)",
+      "category": "coding",
+      "quota": "Product lines merged: Doubao MarsCode was officially upgraded into the \"Trae plugin\" in 2025, with the old site folded into Trae and unified accounts (ByteDance official notices); free benefits now follow the Trae system, with basic completion and Q&A free in plugin form.",
+      "wall": "Standalone MarsCode benefits no longer evolve; advanced features follow Trae's tiers (see the Trae entry — the international free plan gives 5,000 completions/month; the China version is a separate SKU).",
+      "source": "ByteDance official channels (Volcengine developer-community product notices and Trae official FAQ, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/marscode"
+    },
+    {
+      "slug": "continue",
+      "name": "Continue",
+      "category": "coding",
+      "quota": "Apache 2.0 open source (check the repo LICENSE); the VS Code / JetBrains extensions and the CLI are all free with no quota concept. You bring any model provider (OpenAI, Anthropic, Azure, Mistral and others) for chat, editing, autocomplete and embeddings, and the docs cover self-hosting open models too.",
+      "wall": "The extension itself has no wall — cost depends entirely on the model you attach: point it at a verified free API on this site (Groq, Cloudflare Workers AI) or a local Ollama and the whole chain is free; point it at a commercial API and you pay their rates. **Added on re-check 2026-08-04**: Continue's own resource pages state it was acquired by Cursor in June 2026 — this doesn't change today's open-source, free status, but it bears on whether to depend on it long-term, so check the repo and docs cadence first.",
+      "source": "Continue repo LICENSE plus official docs and resource pages (github.com/continuedev/continue, docs.continue.dev, resources.continue.dev — verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/continue"
+    },
+    {
+      "slug": "aider",
+      "name": "Aider",
+      "category": "coding",
+      "quota": "Apache 2.0 open source, shipped via PyPI: the tool itself is free with no quota. It's BYO-LLM — bring an API key, or point it at a local Ollama / LM Studio / any OpenAI-compatible endpoint, which makes the whole chain free when running locally. It edits code in your local Git repo and commits automatically.",
+      "wall": "The wall is on the model side, not the tool. The official docs add an important caveat: **aider may not work well with less capable models** — so the free-small-model route has a floor; your local model has to be good enough for multi-file, architecture-level edits.",
+      "source": "Aider official site and repo docs (aider.chat / github.com/Aider-AI/aider, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/aider"
+    },
+    {
+      "slug": "v0",
+      "name": "v0 (Vercel)",
+      "category": "coding",
+      "quota": "The free tier is now metered in credits converted from input/output tokens (per the official blog, which states the new model increases free-tier usage); the old \"7 messages/day\" figure has been replaced by token metering — guides still quoting it are out of date. Exact free-credit amounts show live in your account.",
+      "wall": "When free credits run out, wait for the grant or upgrade (Premium $30/month includes $30 monthly credits plus $2 daily on login); unused paid monthly credits roll over and expire after 65 days.",
+      "source": "v0/Vercel official pricing pages, docs and blog (v0.app / vercel.com, verified via search-index quotes; exact free amounts are shown in-account)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/v0"
+    },
+    {
+      "slug": "bolt",
+      "name": "Bolt.new",
+      "category": "coding",
+      "quota": "The free plan has a double cap (stated in official support docs): up to 300,000 tokens a day within 1,000,000 tokens a month — note the \"150K/day\" figure circulating in guides is outdated. Re-checked against the official pricing page on 2026-09-21 and unchanged: Free $0 still reads 300K tokens daily and 1M tokens monthly; the free plan also carries Bolt branding on sites, a 10MB file-upload limit, hosting up to 333k web requests and unlimited databases.",
+      "wall": "Hit the daily cap and you wait for tomorrow; hit the monthly cap and you wait for next month or upgrade (bigger token pools — rollover rules on the official page); interrupted generations keep the project intact for manual continuation.",
+      "source": "Bolt official support docs (Tokens article, support.bolt.new, verified via search-index quotes) and the official pricing page https://bolt.new/pricing (fetched directly 2026-09-21, FAQ included)",
+      "checked": "2026-09-21",
+      "page": "https://baipiaoji.com/en/tools/bolt"
+    },
+    {
+      "slug": "lovable",
+      "name": "Lovable",
+      "category": "coding",
+      "quota": "Free workspaces get 5 build credits a day capped at 30 per calendar month (stated precisely in official docs) — meaning in practice only the first ~6 days of each month grant credits, then zero for the rest of the month: the mechanic guides routinely miss. Plus 4 trial credits for in-app AI features.",
+      "wall": "Once the month's 30 credits are granted, no more arrive until the next calendar month — or subscribe (Pro from $25/month with daily 5 build credits plus 20 Cloud credits monthly).",
+      "source": "Lovable official docs (Credits and usage) and pricing page (docs.lovable.dev / lovable.dev, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/lovable"
+    },
+    {
+      "slug": "replit",
+      "name": "Replit",
+      "category": "coding",
+      "quota": "The Starter (free) plan: Agent usage runs on daily credit grants with a monthly cap (mechanism stated in official docs; amounts unpublished, so we don't repeat third-party figures); monthly publishing credits allow 1 free published app.",
+      "wall": "The real trap isn't the quota: **free published apps go offline automatically after 30 days** (stated plainly in official docs) — using one as a long-lived portfolio piece or client demo will burn you; staying online needs a paid plan.",
+      "source": "Replit official docs (Starter Plan) and official blog (docs.replit.com / replit.com, verified via search-index quotes; credit amounts unpublished)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/replit"
+    },
+    {
+      "slug": "codebuddy",
+      "name": "CodeBuddy (Tencent)",
+      "category": "coding",
+      "quota": "Two-week Pro trial for new users: 500 credits plus 50 credits per day (resets at midnight). The ongoing free tier has no officially published allowance.",
+      "wall": "After the trial, premium models and features like BuddyTab and Next Edit Prediction need a subscription: the individual plan is $10/mo with 1000 credits plus 100 daily.",
+      "source": "CodeBuddy official pricing docs, codebuddy.ai/docs/zh/ide/Account/pricing (direct fetch blocked by the proxy; figures cross-checked across independent coverage)",
+      "checked": "2026-08-02",
+      "page": "https://baipiaoji.com/en/tools/codebuddy"
+    },
+    {
+      "slug": "wujie",
+      "name": "WuJie AI",
+      "category": "image",
+      "quota": "New users get a Magic Experience Card refilled to 15 free creations daily at midnight (official on-site article); point earning is equally explicit: +50 on sign-up, +100 for real-name verification, +150 for card binding, +20/30 per invited friend, with 2 points buying 1 generation (general/anime/colour models).",
+      "wall": "The card's 15 daily uses wait for the midnight refill; once one-time point tasks are done, further points come mainly from invitations, and heavy use means buying points or a benefits card. **This is the only tiered-licence model we have verified**: Wujie's AI Work Licensing Agreement splits commercial use into selectable licence types — **standard, extended and merchandise** — with users acquiring the rights matching the type they choose, alongside a separate ownership-purchase agreement. On copyright, Wujie states the author's copyright belongs to the creator, i.e. the user — while also providing that **you grant Wujie and its affiliates an irrevocable, non-exclusive worldwide licence, under which it may make reasonable use of your generated works in its marketing**, the same class of reverse clause as Haiper's. Liability sits entirely with the user: output may not be used for defamation, pornography or other unlawful purposes, may not infringe third-party copyrights or trademarks, uploaded source images and video must be free of copyright defects, and any harm to third parties from improper use is the user's responsibility.",
+      "source": "Wujie official AI Work Licensing Agreement, AI Creation Service Agreement, Ownership Purchase Agreement and on-site benefits articles (wujiebantu.com/us/ai-use, wujieai.com/us/ai-agreement, wujiebantu.com/us/ownership, wujieai.com — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/wujie"
+    },
+    {
+      "slug": "bing-image",
+      "name": "Bing Image Creator",
+      "category": "image",
+      "quota": "Per the official help page: 15 fast generations a day are free, after which fast generations cost Microsoft Rewards points (around 10 per image) — and **standard-speed generations are always unlimited and free**, which is the genuinely useful part: if you're not in a hurry there's no quota at all.",
+      "wall": "Once fast generations run out, wait for the next day, spend Rewards points, or switch to standard speed and queue. Note that Microsoft has split Designer from Bing image generation — Designer runs its own monthly AI credits, so don't mix the two sets of numbers. **On licensing this is the \"permission granted, no protection included\" case**: the Terms state that, subject to compliance, you **may use Generations for any legal purpose, including commercial purposes**, and Microsoft claims no ownership of your prompts or creations. The same terms hand the risk back to you: Microsoft **does not warrant that generated content will not infringe anyone's rights**, nor that creations are unique across users; if your output inadvertently resembles an existing copyrighted character, trademark or real person's likeness, liability sits with you and the terms will not shield you from third-party claims. Commercial use here is genuinely permitted — \"safe\" is a different question.",
+      "source": "Bing Image Creator / Video Creator Terms of Use and official help page (bing.com/new/termsofuseimagecreator, bing.com/images/create/help — verified via search-index quotes); community Q&A claims about changing allowances are not treated as a source",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/bing-image"
+    },
+    {
+      "slug": "playground-ai",
+      "name": "Playground AI",
+      "category": "image",
+      "quota": "Three official free-tier figures: 10 image edits per rolling 3-hour window on Playground's own model (it refills gradually rather than as a flat daily cap); 3 edits per month on the integrated premium third-party models; and **10 downloads a day**.",
+      "wall": "The real wall is usually downloading, not generating — the rolling window keeps refilling so you can make plenty in a day, but only 10 designs leave with you. The 3-per-month allowance on premium models is a taster, nothing more. **On licensing: the free plan is officially personal-use only, with no commercial rights.** The copyright help page states that you own every asset you create with the service and that Playground assigns you all right, title and interest for personal **or commercial** use — but that full commercial licence attaches to the paid plans (from Pro); the free tier is explicitly marked personal-use-only in the official limits article. One general obligation applies throughout: inputs must not infringe third-party IP, and prompts must not be designed to replicate specific artists or protected works. So two walls stack here — the download cap and the commercial licence — and only upgrading clears both.",
+      "source": "Playground AI help centre (\"What are the limits on the Free plan?\", \"How does copyright work? Do I own the designs I create?\", \"Content Policy\"), Terms and pricing page (help.playgroundai.com, playgroundai.com/terms, playgroundai.com/design/pricing — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/playground-ai"
+    },
+    {
+      "slug": "civitai",
+      "name": "Civitai",
+      "category": "image",
+      "quota": "Three official ways to earn Buzz free: a daily grant just for logging in and opening the generator; passive Blue Buzz from scrolling past ads (0.25 per ad, capped at 100/hour and 400/day); and daily quests worth up to 225/day. On the spend side: an SD1.5 image runs ~1–2 Buzz, SDXL ~4–6, with Draft Mode at half price (all official figures).",
+      "wall": "Heavy generation outpaces free earning — then it's buying Buzz or a membership; ad blockers or the SFW filter stop the ad-based Blue Buzz stream. **Licensing here is unlike anywhere else: there is no site-wide answer — it differs per model.** Civitai's licensing guide explains that uploaders set the permissions themselves, in two groups: merging/sharing, and commercial use. The commercial switches are itemised: whether you may sell generated images, use the model in the on-site generator, let other generation services offer the model, or sell the model and its merges. Some models forbid commercialisation in any form, covering the model, derivative models and their output. **The most consequential line is Civitai's own**: these settings run on the **honour system and are requests rather than a formal licence**, and Civitai will not pursue claims on anyone's behalf; enforceable rights depend on whether the underlying model carries a formal licence such as CreativeML Open RAIL-M. Reading the permission badges on a model page therefore **does not** mean you hold a licence in the legal sense — before publishing commercially, go back to the base model's formal terms.",
+      "source": "Civitai licensing guide, Terms of Service and licence texts (education.civitai.com/guide-to-licensing-options-on-civitai, civitai.com/content/tos, civitai.com/content/licenses/CreativeML Open RAIL-M — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/civitai"
+    },
+    {
+      "slug": "removebg",
+      "name": "remove.bg",
+      "category": "image",
+      "quota": "Website preview downloads (up to 0.25 megapixels, ~625×400) are free without limit; sign-up includes 1 bonus credit to test a high-res export; API and desktop/plugin use adds 50 free preview calls a month (stated plainly in the official help center).",
+      "wall": "High-resolution exports (up to 50 MP) cost 1 credit per image via subscription or pay-as-you-go — preview resolution usually suffices for social media; buy credits only for print or storefront images. **Two independent walls sit here and most people only notice the resolution one**: the help centre states that the free tier is \"100% free\" specifically for **low-resolution images and personal use**, and that **commercial use is not permitted on the free plan**; commercial rights come with a paid subscription or pay-as-you-go credits. remove.bg's own example is concrete: using a cut-out as a passport photo is personal use, while **putting processed images on your site to sell products is commercial use**. So when you buy credits for a storefront image, you are buying the licence as well as the resolution.",
+      "source": "remove.bg help centre (\"Can I use remove.bg for commercial purposes?\", \"What is the difference between the free plan, subscription, and Pay-as-you-go?\") and pricing page (remove.bg/help, remove.bg/pricing — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/removebg"
+    },
+    {
+      "slug": "upscayl",
+      "name": "Upscayl",
+      "category": "image",
+      "quota": "AGPLv3 open source on the backend, entirely free, with no quota: all tensor work runs locally on your GPU via Vulkan, with no uploads and no network calls — so unlimited images and no privacy trade-off. Up to 16× upscaling, with Real-ESRGAN, Remacri, Ultramix and other bundled models tuned for photos, textures and 2D art.",
+      "wall": "The wall is your GPU, not a quota: officially 2GB VRAM minimum, with 8GB+ recommended for double-upscaling high-resolution images. Works across AMD, NVIDIA, Intel and Apple Silicon without depending on CUDA. **On licensing this is the three-layer structure peculiar to local tools — do not read \"open source\" as \"free to use commercially\"**: the software is AGPL-3.0, which does permit commercial use; but **some of the bundled models are not fit for commercial use**, as the maintainers themselves acknowledge in the project's discussions — and that is precisely why Upscayl Cloud exists, to offer models cleared for commercial work. To publish output commercially you therefore have to land on the licence of **the specific model you selected**, not stop at the software licence.",
+      "source": "Upscayl official site, repo README and the project's official discussions on model commercial use (upscayl.org / github.com/upscayl/upscayl and its Discussions — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/upscayl"
+    },
+    {
+      "slug": "pixlr",
+      "name": "Pixlr",
+      "category": "image",
+      "quota": "Basic online editing is free (ad-supported); new users get 20 AI credits — roughly 20 generated images (official blog figures). The free tier also has a save limit — the mechanism is officially stated, but no number is published, and we don't repeat third-party figures.",
+      "wall": "AI credits are issued monthly and expire without rollover; free-tier saving is limited and ad-supported — ad-free with unlimited saves starts at Plus ($0.75/month, 80 credits/month), while Premium ($4.90/month) includes 1,000. **Licensing here has three layers, two of them rarely mentioned elsewhere**: (1) Pixlr permits commercial use of AI-generated images provided you follow its terms and guidelines; (2) yet Pixlr also states plainly that it **asserts no copyright over user-generated content while lacking the ability to license or grant usage rights in that output**, noting that copyright in AI output remains an open question worldwide — it cannot hand you a right it does not itself hold; (3) **Pixlr's liability and legal-protection clauses do not apply to free users**, meaning a paid plan buys legal protection, not just features. Note as well that uploading or publishing AI content on Pixlr's platform grants Pixlr an irrevocable, non-exclusive, royalty-free, worldwide licence to reproduce, publicly display, distribute, perform and make derivative works from it, and to sublicense to third parties.",
+      "source": "Pixlr License and Services Agreement, Terms of Use, pricing page and official blog (pixlr.com/license-and-services-agreement, pixlr.com/terms-of-use, pixlr.com/pricing, pixlr.com/blog — verified via search-index quotes; the free-tier save cap is not published as a figure)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/pixlr"
+    },
+    {
+      "slug": "tusiart",
+      "name": "Tusiart",
+      "category": "image",
+      "quota": "The community side lets you generate online for free (SD 1.5 / SDXL / Hunyuan-DiT base models plus LoRAs and ComfyUI workflows), but **the daily free compute allowance is not published on any verifiable official page**, so we state no figure. On the developer side the API price is official: ¥0.01 per compute unit, with no need to run your own Stable Diffusion setup or GPU.",
+      "wall": "When free compute runs out you wait for the next day or buy more. The community and API tracks are separate — API usage is billed per unit regardless of the free allowance. **On licensing: no commercial-use terms or user agreement appear in verifiable official quotes, so we draw no conclusion.** One pointer, explicitly *not* Tusiart's official position: both comparable model communities we have verified (Civitai and Liblib) leave commercial rights to **the licence of the model you used**, and Liblib goes further, ruling that when a base model is stacked with LoRAs, a single component forbidding commercial use makes the whole image non-commercial. Tusiart is the same \"model sharing plus online generation\" shape, so **check the licence of each base model and LoRA you actually used before publishing commercially** — do not assume that a free platform implies commercially usable output.",
+      "source": "Tusiart official site and API pages (tusiart.com / tusi.cn — verified via search-index quotes; neither the daily free compute figure nor commercial-use terms appear on a verifiable official page)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/tusiart"
+    },
+    {
+      "slug": "pika",
+      "name": "Pika",
+      "category": "video",
+      "quota": "The free plan runs Pika 2.5 capped at 480p, with Pikascenes, Pikadditions, Pikaswaps and more (Pikaffects image-to-video only) — all stated on the official pricing page; no official credit figure is published, and we don't repeat the third-party numbers in circulation.",
+      "wall": "The free tier's real boundary is resolution (480p) and feature scope rather than a published quota; higher resolution and the full feature set require a paid plan. **On licensing this is the textbook \"ownership is not permission\" case**: the Terms state that Pika **claims no ownership of inputs or outputs and assigns to the user all right, title and interest in their outputs** — and then state that during any period without a subscription permitting commercial use, you **may not monetise the outputs or use them for any commercial purpose**, personal non-commercial use only. The work is yours; the contract still bars you from earning from it. Separately: unless otherwise agreed, your inputs, outputs and interactions **may be used by Pika to train and improve its models**. API output is licensed for commercial use under the separate API agreement.",
+      "source": "Pika Terms of Service, Acceptable Use Policy, pricing page and FAQ (pika.art/terms-of-service, pika.art/acceptable-use-policy, pika.art — verified via search-index quotes; no official credit figure published)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/pika"
+    },
+    {
+      "slug": "haiper",
+      "name": "Haiper",
+      "category": "video",
+      "quota": "Video generation is free to try for what officials describe only as \"a certain number\" of videos — **no daily or total figure appears on a verifiable page**, so we publish none. Official consumption reference: 50 credits produce 5 seconds of video. The docs also state the pricing structure is being reworked around upcoming feature launches.",
+      "wall": "Free output **carries a Haiper watermark**; removing it requires membership. **The licence is the harder wall**: the EULA grants free users a licence for *non-business purposes* only, and states that paying subscribers are the ones permitted to use the app commercially. One reverse clause almost nobody quotes — by receiving output you grant Haiper a **free, unrestricted licence to use your output for its own business purposes**, including external marketing and other commercial activity. And since pricing is officially in flux, any free-allowance figure circulating online may already be void; go by what your account shows.",
+      "source": "Haiper official EULA/Terms of Use, Acceptable Use Policy, FAQ and pricing pages (static2.haiper.ai terms pages, haiper.ai / docs.haiper.ai / book.haiper.ai, verified via search-index quotes; the free allowance is unstated and pricing is being revised)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/haiper"
+    },
+    {
+      "slug": "opusclip",
+      "name": "OpusClip",
+      "category": "video",
+      "quota": "The free-forever plan gives 60 minutes of video processing a month, refreshed monthly; new users also get a 7-day Pro trial (about 90 minutes of processing).",
+      "wall": "The watermark question is stated inconsistently: OpusClip's own blog says the free 60 minutes come with no watermark, while another page says upgrading removes the OpusClip watermark — **so we draw no conclusion**; export one clip on your own account before publishing. When the 60 minutes run out, wait for the monthly refresh or upgrade. **The licence is far clearer than the watermark, and points the other way**: the Terms state you may use the Services only for your **own internal, personal, non-commercial use**, and not on behalf of or for the benefit of any third party — that last clause matters most to anyone clipping video for clients. Your ownership of what you upload (User Submissions) is unaffected; OpusClip takes only the licence it needs to translate, modify and reproduce them in order to run the service. Commercial use requires a paid plan.",
+      "source": "OpusClip Terms of Service, help centre Plans and credits, and pricing page (opus.pro/terms-of-service, help.opus.pro/docs/article/plans-and-credits, opus.pro/pricing — verified via search-index quotes; watermark wording is officially inconsistent)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/opusclip"
+    },
+    {
+      "slug": "heygen",
+      "name": "HeyGen",
+      "category": "video",
+      "quota": "The free plan allows up to 3 videos a month at 1080p, plus limited trial access to premium features (Avatar IV, Video Agent, lip-sync translation); no card needed to sign up. Every free-plan export carries a **watermark**.",
+      "wall": "The per-video length cap is stated inconsistently by HeyGen itself — the pricing page and help centre give 1 minute and 3 minutes respectively — so **we publish no figure**; go by the official pricing page on the day. Once the month's 3 videos are used, wait or upgrade; only paid plans remove the watermark. **On licensing this is the most itemised restriction we have verified**: the terms state that free-plan output **may not be sold, sublicensed, redistributed, monetised, or used in connection with commercial activities, advertising, client work, revenue-generating products or any other services** — *client work* is named explicitly, which matters most to freelancers. Commercial rights come with the paid plans (officially from $24/month), which also remove the watermark.",
+      "source": "HeyGen Terms and Conditions, pricing page and help centre (heygen.com/terms, heygen.com/pricing, help.heygen.com — verified via search-index quotes; the per-video length is officially inconsistent, so neither figure is adopted)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/heygen"
+    },
+    {
+      "slug": "d-id",
+      "name": "D-ID",
+      "category": "video",
+      "quota": "The free trial grants 12 credits, each worth up to 15 seconds of video (about 3 minutes in total), on a 14-day trial you can cancel before being billed. Credits **don't roll over** — they renew monthly and unused ones expire.",
+      "wall": "The trial watermark covers the **entire frame** (officially stated, as part of D-ID's synthetic-media transparency policy) rather than sitting in a corner — so trial output is really for testing, not publishing. Removing it requires a paid plan. **Licensing and the watermark are two separate gates here**: the help centre states the Trial plan is **for personal use only** — output may be shared on social media but **may not be used commercially** — and the EULA classifies trial users as \"Guest Users\" permitted to use the software and animations for two weeks from registration, with limited features, **for non-commercial use only**. Commercial rights arrive with the paid plans (Pro / Advanced / Enterprise and others), which D-ID states cover ads, marketing and business content.",
+      "source": "D-ID help centre (\"What are the copyright and commercial use rights for my videos?\"), End User Licence Agreement/EULA and pricing page (help.d-id.com, d-id.com/studio-end-user-license-agreement, d-id.com/eula, d-id.com/pricing/studio — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/d-id"
+    },
+    {
+      "slug": "udio",
+      "name": "Udio",
+      "category": "audio",
+      "quota": "The free plan grants 10 credits a day, backed by an additional 100-credit monthly pool once the daily allotment is spent (stated precisely in the official help center); 1 credit ≈ one ~30-second track, and each generation produces 2 tracks so costs 2 credits; credits never roll over.",
+      "wall": "With both the daily allotment and the monthly pool exhausted, you wait for the refresh or subscribe (Standard: 1,200 credits for $10/month). **Commercial use is allowed, with a timing rule that is very easy to miss**: Udio states it claims no ownership of what you generate and that you **may use it commercially**, provided the content does not contain copyrighted material you neither own nor have explicit permission to use. The catch: **if you were not a subscriber at the moment you created the song — i.e. you made it on the free plan — you must indicate that the content was generated using Udio even if you are a subscriber today**, via a credit, notice or other prominent indicator. The attribution duty attaches to **the plan you were on when you created it**, not the plan you are on now; subscribing afterwards does not clear it.",
+      "source": "Udio help centre (\"Usage rights & ownership\", \"Answers to common usage questions\", \"Credits and credit limits\") and Terms of Service (help.udio.com, udio.com/terms-of-service — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/udio"
+    },
+    {
+      "slug": "ttsmaker",
+      "name": "TTSMaker",
+      "category": "audio",
+      "quota": "The free tier covers 20,000 characters per week, and voices marked \"unlimited\" don't count against the weekly cap. Crucially, an official Commercial License Terms page states in writing that free-tier audio may be used commercially with no extra permission.",
+      "wall": "Regular voices stop at the weekly character cap until it resets, or upgrade to Pro; before commercial release, save a copy of the current official license-terms page as evidence.",
+      "source": "TTSMaker official site and Commercial License Terms page (ttsmaker.com, verified via search-index quotes)",
+      "checked": "2026-08-02",
+      "page": "https://baipiaoji.com/en/tools/ttsmaker"
+    },
+    {
+      "slug": "processon",
+      "name": "ProcessOn",
+      "category": "office",
+      "quota": "Free accounts can edit 9 files (counted by most recent use); older files beyond those 9 remain viewable and downloadable but can no longer be edited.",
+      "wall": "An unusual shape of wall: **it doesn't stop you storing, it stops you editing** — nothing is deleted, old files simply go read-only. To keep editing, either upgrade or export and clear files so they drop out of the recent nine.",
+      "source": "ProcessOn official help centre and upgrade page (processon.com, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/processon"
+    },
+    {
+      "slug": "napkin",
+      "name": "Napkin AI",
+      "category": "office",
+      "quota": "The free plan targets individuals and small teams: core features with limited AI credits (no official figure published — we don't repeat third-party numbers) and basic export options.",
+      "wall": "Visuals generated on the free plan carry a watermark — upgrading to any paid tier (Plus/Pro) removes it entirely; credit and customisation ceilings rise with paid tiers. Annual billing saves 25% versus monthly.",
+      "source": "Napkin AI official pricing page and help center (napkin.ai, verified via search-index quotes; no official free-tier credit figure published)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/napkin"
+    },
+    {
+      "slug": "gezhe",
+      "name": "Gezhe PPT",
+      "category": "office",
+      "quota": "Per the official announcement: PPT generation is **free permanently**, and **PPTX source files can be downloaded for free** — precisely what AiPPT's free tier cannot do (it exports PDF or from inside the editor). Features include one-click generation from any topic, converting uploaded material into a deck, and slide translation.",
+      "wall": "No usage count or frequency ceiling is published for the free tier, so we state no figure. Membership covers higher tiers of topic generation, material conversion and translation; check the site for current differences.",
+      "source": "Gezhe official site and announcement blog (gezhe.com, including the post declaring AiPPT free with immediate effect; verified via search-index quotes; free-tier counts are not published)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/gezhe"
+    },
+    {
+      "slug": "ima",
+      "name": "Tencent ima",
+      "category": "office",
+      "quota": "1GB of personal cloud storage free (officially described as roughly 200 standard papers). Three routes expand it at no cost: publishing a knowledge base to the public \"square\" grants **unlimited free expansion that doesn't consume personal space**; other people's content in the square likewise doesn't count against you; and inviting new users plus event CDkeys can accumulate **up to 100GB**.",
+      "wall": "The 1GB of private space is a hard ceiling, and the main way past it is going public — effectively **trading privacy for space**, since only knowledge bases published to the square escape the quota. ima is also in a commercialisation phase, having introduced paid copilot compute and paid knowledge-base access, so free entitlements may shift.",
+      "source": "Tencent ima official site and Tencent Cloud developer articles (ima.qq.com, cloud.tencent.com, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/ima"
+    },
+    {
+      "slug": "immersive-translate",
+      "name": "Immersive Translate",
+      "category": "writing",
+      "quota": "Basic engines (Microsoft/Google etc.) translate free without limits; logging in grants 50,000 premium AI-model tokens (official onboarding figure) for advanced translation via 20+ engines including ChatGPT, DeepL and Gemini — or bring your own API keys and spend your own quota.",
+      "wall": "When premium tokens run out you fall back to the basic engines (translation keeps working at a lower quality tier), or go Pro / bind your own key; the core feature itself has no wall.",
+      "source": "Immersive Translate official site, onboarding pages and docs (immersivetranslate.com, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/immersive-translate"
+    },
+    {
+      "slug": "youdao",
+      "name": "Youdao Translate",
+      "category": "writing",
+      "quota": "On the developer side (Youdao Zhiyun) the figure is explicit: new accounts receive ¥50 of trial balance, spent first, after which API calls are billed by usage. Youdao Cloud Notes provides 3GB of free storage.",
+      "wall": "The free ceilings for the web translator and the Cloud Notes AI assistant are **not published officially**, so we state no figure. Note the trial balance is a wallet, not a monthly allowance — it does not refresh once spent.",
+      "source": "Youdao Zhiyun AI platform docs and Youdao Cloud Notes official pages (ai.youdao.com / note.youdao.com, verified via search-index quotes; web and Notes AI ceilings are not published)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/youdao"
+    },
+    {
+      "slug": "wordvice",
+      "name": "Wordvice AI",
+      "category": "writing",
+      "quota": "The free Basic plan (registration required): paraphrasing up to 500 words per submission; AI translation up to 500 characters per submission; and 5,000 words of text across the revision tools (all official plans-page figures; the refresh period for the 5,000 words isn't officially stated, so we don't invent one).",
+      "wall": "Longer texts must be split per submission; exhausting the allowance — or unlocking all five modes and the 1M-words/month ceiling — requires Premium ($19.95/month).",
+      "source": "Wordvice AI official plans and tool pages (wordvice.ai, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/wordvice"
+    },
+    {
+      "slug": "quark-ai",
+      "name": "Quark AI",
+      "category": "search",
+      "quota": "No official figure exists. Quark's own site and its AI product pages (AI search, AI writing, AI PPT, AI image generation, deep thinking) describe the free tier only with words like \"free\" / \"free to generate\" — they publish no per-day or per-month request count, no item count, no credit or point balance, and no reset period. The paid \"Quark AI membership\" / netdisk SVIP pages list only what paying users get, never where the free tier stops. Widely circulated third-party numbers (\"3 AI PPTs per day\", \"AI homework search is free and unlimited\") cannot be traced to any Quark-owned page, so this dataset does not accept them.",
+      "wall": "Quark does not state what happens when a free user hits a limit — downgrade, queue, cut-off, or wait for a daily reset are all unstated on Quark-owned pages. The only free-vs-paid boundary Quark publishes is at the feature level (its membership pages list \"AI creation tool suite, document processing, voice transcription and professional translation\" as member benefits), not at the usage-count level. Upgrade pricing is likewise not recorded here: Quark membership prices move constantly with promotions and no stable official list price appeared in vendor-page citations — every monthly/annual price seen in search came from third-party promo coverage.",
+      "source": "Quark's own site, AI product pages and membership page (quark.cn / ai.quark.cn / b.quark.cn) — all of which advertise features and paid benefits without quantifying the free tier. Note that official-looking documents on doc.quark.cn are user uploads to Quark's UGC document service, not vendor statements | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/quark-ai"
+    },
+    {
+      "slug": "ai360",
+      "name": "360 AI Search",
+      "category": "search",
+      "quota": "No official figure published. 360 AI Search (renamed Nano AI / Nano AI in November 2024; n.cn is the main domain, with so.360.com and nami.so.360.com serving the same product) lets anyone use basic search and Q&A for free, but 360 has never published on any of its own pages how many free queries or actions a non-paying user gets. Its membership agreements only describe the paid side — members get \"unlimited AI analysis\" of video/audio/PDF/Word files — and explicitly defer benefit details to \"what is displayed in the product interface at the time of purchase\". The 360AI membership agreement likewise says only that \"each AI application has a daily usage cap\" without giving a number. So the free tier is: officially free for basics, officially limited for some capabilities, officially unquantified.",
+      "wall": "360 does not publish what happens when the free allowance runs out, nor how it resets. Only two vendor-side statements are verifiable: (1) the Nano AI membership agreement lists \"unlimited AI analysis (summarization, key-point extraction and translation of video, audio, PDF, Word and other formats)\" as a paid-member benefit, which implies the free tier is capped on those capabilities; and (2) the 360AI membership agreement states that \"each AI application has a daily usage cap, with membership benefit details as displayed on the 360AI membership page\" — meaning caps exist only inside the product UI, not on any citable public page. The product also runs a consumable credit system called \"AI豆\" (explained in a 360 community post), but the amount free users receive is likewise unpublished. No verifiable membership price appears on a 360-owned page in the search index (the figures circulating — ¥25/month, ¥39/month — all trace to third-party sites), so no price is recorded here.",
+      "source": "Nami AI (formerly 360 AI Search) official membership agreement, 360AI auto-renewal agreement and user agreement (pop.vip.360.cn / jia.360.cn / n.cn); no pricing page comparing free and paid tiers exists on any 360-owned domain | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/ai360"
+    },
+    {
+      "slug": "zhihu-zhida",
+      "name": "Zhihu Zhida",
+      "category": "search",
+      "quota": "No official free-tier figure is published. Zhihu Zhida's own site (zhida.zhihu.com) only describes capabilities (AI search, source attribution, knowledge bases) in indexed excerpts — no per-day/per-month question count, no message cap, and no official \"unlimited\" statement either; Zhihu has never published a pricing or quota page for Zhida specifically. The only number verifiable on a vendor page is a knowledge-base upload rule: up to 100 files, 100 MB per file (zhida.zhihu.com/repositories) — a feature limit, not a free-tier allowance. Knowledge-base total capacity circulates as 1GB / 5GB / 50GB in three conflicting versions with no confirmable official page, so it is not used.",
+      "wall": "Officially unstated. No vendor-page excerpt describes throttling, lockout, or a reset wait after a free allowance runs out, and Zhida publishes no paid upgrade tier or price of its own. The adjacent paid product is Zhihu's \"Knowledge Membership\" (academic papers, e-books and other licensed content), but its scope and prices appear only in third-party news retellings, never in a verifiable Zhihu-owned page, so no price is recorded. Zhihu's Salt Select membership benefits page lists content/identity/community perks in indexed excerpts with no Zhida usage-count entry — no evidence that membership unlocks a higher Zhida allowance. Nothing official found on commercial use of free-tier output either.",
+      "source": "Zhihu Zhida's own homepage and knowledge-base page, plus Zhihu's membership-benefits page (zhida.zhihu.com / www.zhihu.com); Zhihu has never published a pricing page, an allowance page or a help-centre entry for Zhida. zhuanlan.zhihu.com sits on Zhihu's domain but is user-authored (UGC) and is not treated as a vendor statement | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/zhihu-zhida"
+    },
+    {
+      "slug": "devv",
+      "name": "Devv AI",
+      "category": "coding",
+      "quota": "The free tier grants monthly credits (official docs confirm the monthly-allowance credit system, but no exact free-tier figure appears in verifiable quotes — so we don't guess); credits are consumed mainly by the coding agent.",
+      "wall": "When the month's credits run out, buy a one-time credit pack to burst past the cap (add-on credits never expire) or upgrade to Pro/Team; unused subscription credits expire at the end of each billing cycle.",
+      "source": "Devv official pricing page and docs FAQ (devv.ai, verified via search-index quotes; free-tier figure not officially stated)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/devv"
+    },
+    {
+      "slug": "phind",
+      "name": "Phind",
+      "category": "search",
+      "quota": "No official figure: nothing on a phind.com page states a free-tier count, so none is recorded here. The circulating figures — 5, 10, 500 Phind-405B or 1000 research queries a day, or unlimited Phind Instant — all come from third-party sites, contradict one another, several are described as Pro-tier rather than free-tier caps, and a batch of them clearly derives from the older Plus $15 / Pro $30 pricing structure. None is accepted. A separate flag: several third parties (the founder's shutdown notice as relayed on Hacker News, posts on X, tool directories) say Phind stopped operating on 16 January 2026, but that traces to no vendor-owned page and we could not verify it — so this site asserts neither that it has shut down nor that it is running.",
+      "wall": "No verifiable official statement: nothing on a phind.com page states what happens when an allowance runs out, when it resets, or what an upgrade costs. One thing deserves a separate flag — several third-party sources (the founder's shutdown notice as relayed on Hacker News, posts on X, tool directories) say Phind stopped its search service on 16 January 2026, refunded paying users pro rata and asked users to export their chats by 30 January. None of that traces to a vendor-owned page, so we cannot verify it. Our own reachability probe on 2026-08-13 got HTTP 403 from www.phind.com — the server answered, so the domain has not simply lapsed. Until the vendor says so on its own page, this site claims neither that Phind has shut down nor that it is operating normally.",
+      "source": "phind.com pages return only a title or an application error page in the search index, with no quote stating any free-tier count; the circulating figures (5, 10, 500, 1000 per day, or unlimited) contradict each other and several come from the older Plus/Pro pricing structure, so none is accepted | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/phind"
+    },
+    {
+      "slug": "fireworks",
+      "name": "Fireworks AI",
+      "category": "api",
+      "quota": "New accounts automatically receive $1 in free credits (roughly 1M tokens on a 70B-class model), no card required to start calling. Re-checked 2026-09-12: the official docs still state the automatic $1 credit; per the official blog, self-serve accounts moved to prepaid billing on 2026-07-01 (balance draw-down). The $1 is a one-off starter credit, not an ongoing free tier.",
+      "wall": "There is no permanent free tier — the $1 is a one-off trial credit; after that it is pay-per-token (from about $0.10 per million tokens for small models).",
+      "source": "Fireworks official docs, docs.fireworks.ai/faq-new/billing-pricing (the $1 figure cross-checked across independent sources)",
+      "checked": "2026-09-12",
+      "page": "https://baipiaoji.com/en/tools/fireworks"
+    },
+    {
+      "slug": "bailian",
+      "name": "Alibaba Cloud Bailian",
+      "category": "api",
+      "quota": "New users get 1M free tokens per model (quotas are independent per model — and per model version — with no pooling), across 70+ models on the platform; the official help center states a 90-day validity from activation. Official articles disagree on the grand total (both \"50M+\" and \"70M+\" appear), so we don't quote one.",
+      "wall": "Unused quota expires automatically after 90 days — no reissue, extension or reset; free quota covers real-time inference only (no batch calls, context caching or fine-tuning); pay-as-you-go applies once spent or expired.",
+      "source": "Alibaba Cloud Help Center \"new free quota & billing FAQ\" + official developer community articles (aliyun.com, verified via search-index quotes)",
+      "checked": "2026-08-03",
+      "page": "https://baipiaoji.com/en/tools/bailian"
+    },
+    {
+      "slug": "deepinfra",
+      "name": "DeepInfra",
+      "category": "api",
+      "quota": "Accessed through the Hugging Face Inference Provider, free users get a small monthly quota (official blog wording, no figure given). The DeepStart program offers up to 1B tokens of free inference, by application.",
+      "wall": "Signing up directly requires a card or pre-payment before you can call the API; no \"free on signup\" figure is published officially, so we don't state one.",
+      "source": "DeepInfra official pricing page, docs and blog (deepinfra.com, verified via search-index quotes; signup credit not officially stated)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/deepinfra"
+    },
+    {
+      "slug": "coze",
+      "name": "Coze (ByteDance)",
+      "category": "agent",
+      "quota": "The personal edition comes in five tiers including a free one, metered in \"resource points\". **The free tier's point allowance isn't stated on any verifiable official page**, so we publish no figure; a team edition launched on 22 June 2026 with its own tiers.",
+      "wall": "One officially stated distinction is worth knowing: **personal and team editions stop working once resource points hit zero**, while the enterprise edition keeps going by deducting from the account's cash balance — hitting the wall means \"stop\" on personal plans and \"start spending\" on enterprise ones. Check which tier you're on before planning.",
+      "source": "Coze official docs (docs.coze.cn subscription and billing overview, verified via search-index quotes; the free-tier point allowance is not officially stated)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/coze"
+    },
+    {
+      "slug": "dify",
+      "name": "Dify",
+      "category": "agent",
+      "quota": "The open-source edition is free to self-host with no quota at all. The cloud Sandbox tier grants 200 model calls (officially stated as 200 OpenAI calls), needs no credit card, and lets you use every feature of the current version within its team-size and resource limits.",
+      "wall": "Credits are consumed per model type; when they run out you can plug in your own API key (the official escape hatch) or upgrade — or move to self-hosting, which loses no features.",
+      "source": "Dify official pricing page and docs (dify.ai, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/dify"
+    },
+    {
+      "slug": "n8n",
+      "name": "n8n",
+      "category": "agent",
+      "quota": "The self-hosted Community edition is free forever and nearly feature-complete: **unlimited workflows, steps, executions and users**. Registering it with an email gets a free licence key that unlocks three extras: folders, debug-in-editor (copy and pin execution data) and custom execution metadata.",
+      "wall": "The wall isn't quota, it's collaboration: **in the Community edition only the instance owner and the creator of a workflow or credential can access it** — sharing requires a paid Business or Enterprise plan. Self-hosting costs are whatever your own server costs.",
+      "source": "n8n docs (community edition features) and pricing page (docs.n8n.io / n8n.io/pricing, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/n8n"
+    },
+    {
+      "slug": "fastgpt",
+      "name": "FastGPT",
+      "category": "agent",
+      "quota": "The open-source community edition is free to self-host with all core features (agent builder, workflows, knowledge base). The cloud free tier meters AI credits and knowledge-base indexes — official docs confirm both meters exist, but no free-tier figures appear in verifiable quotes, so we don't guess — on 2026-09-21 the official pricing page (fastgpt.cn/price) was fetched directly and does publish the free-tier numbers: ¥0/month, 100 AI credits, 600 knowledge-base index groups, 1 team member, 10 agents, 3 knowledge bases, 30 days of chat history, 30 QPM (on 08-04 we could only confirm the two meters existed; the figures are now filled in).",
+      "wall": "The harshest clause on the cloud free tier is data, not quota: knowledge bases are wiped after 30 days without login. Exceeding the index limit blocks new or updated content, and when a paid plan lapses it reverts to free and clears AI credits. Self-host if the data must persist.",
+      "source": "FastGPT official pricing page https://fastgpt.cn/price (fetched directly 2026-09-21; free and paid figures come from that page) and official docs (doc.tryfastgpt.ai, verified via search-index quotes)",
+      "checked": "2026-09-21",
+      "page": "https://baipiaoji.com/en/tools/fastgpt"
+    },
+    {
+      "slug": "ragflow",
+      "name": "RAGFlow",
+      "category": "agent",
+      "quota": "Apache 2.0 open source, free to self-host, with no quota concept. The official docs give **technical ceilings rather than commercial quotas**: 1GB total per upload (raise MAX_CONTENT_LENGTH in docker/.env), 32 files per batch upload, and **no cap on total files per account** — and the 32-file batch limit disappears entirely when you upload via the HTTP API or Python SDK.",
+      "wall": "The wall is the gap between the demo and self-hosting: **the official demo at demo.ragflow.io does not support API calls**, which work only on self-hosted instances. Wanting the API means deploying it yourself, with server costs on you.",
+      "source": "RAGFlow official docs FAQ, site and repo LICENSE (ragflow.io/docs/faq, github.com/infiniflow/ragflow, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/ragflow"
+    },
+    {
+      "slug": "figma",
+      "name": "Figma",
+      "category": "design",
+      "quota": "Starter (free) plan: 1 team, 1 project, up to 3 team design files with 3 pages each; unlimited personal Draft files; unlimited collaborators/editors.",
+      "wall": "When team files or pages hit the cap, keep working in unlimited personal Drafts (which lack team-project organisation) or upgrade to a paid seat. **On licensing this is the most permissive of the design tools**: Figma states the Starter plan is free to use **for commercial projects** — paying buys the Professional plan's advanced features, not the right to work commercially — and the Software Services Agreement states that **you own all right, title and interest in the Products you create in Figma** (what Figma owns is the Figma Community and the Figma Services themselves). One caveat: Figma Community assets carry their own copyright and licensing rules, so reusing someone else's Community file follows that separate regime — a different question from who owns your own work.",
+      "source": "Figma Terms of Service and Software Services Agreement, Help Center \"Figma Community copyright and licensing\" and pricing page (figma.com/legal/tos, figma.com/ssa, help.figma.com, figma.com/pricing — verified via search-index quotes)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/figma"
+    },
+    {
+      "slug": "jsdesign",
+      "name": "JSDesign",
+      "category": "design",
+      "quota": "Officially: the Basic tier is free forever with **no caps** on files, layers, asset-library size, cloud fonts, file collaborators or number of teams; templates, plugins and built-in tools are free for individuals and small-to-mid teams.",
+      "wall": "The free tier itself is close to wall-free — the tiering is by customer type instead: large teams and enterprises are pointed at the self-hosted (and enterprise) editions. Note these statements come from the vendor's own overview pages; go by the current purchase page for exact entitlements. **On licensing, two separate questions need splitting, and the vendor answers only one**: (1) **the built-in design assets** — official pages state the in-app design resources are free to use **including commercially**, with no copyright dispute from reusing them; (2) **the designs you create yourself** — ownership and commercial scope **do not appear in any verifiable quote from the formal terms of service**, so we draw no conclusion. The two are routinely conflated: an asset library cleared for commercial use is not a commitment about the rights in your own work. For client deliverables, confirm point (2) with the vendor directly.",
+      "source": "JSDesign official product and explainer pages (js.design and its special/article official pages — verified via search-index quotes; the formal terms of service did not appear in quotes, so ownership of user work is left unresolved)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/jsdesign"
+    },
+    {
+      "slug": "motiff",
+      "name": "Motiff",
+      "category": "design",
+      "quota": "**⚠ This product has shut down. The entry is kept as an archive and migration pointer, not as an available free tier.** Per the official notices, service ended due to a business adjustment; **the two official pages disagree on the date** — the English help page says 2026-06-23 while the Chinese shutdown notice says 2026-07-31. We list both rather than choose for the vendor, but either way the date has passed as of this check. New registrations and renewals were closed from 2026-05-13, with existing accounts able to log in until the shutdown. Paid users were refunded automatically (monthly: full refund of the latest month plus one extra month; annual: full refund plus one month), processed by 2026-05-31.",
+      "wall": "**The only action that still matters is exporting.** Motiff shipped batch export: teams, projects and drafts can be exported as Figma files, with Sketch, PDF and image formats also supported. For historical context only (pre-shutdown): the free tier's AI features were a time-limited Beta free on every plan, while UI export and deliverable code files were paid unlocks. **The licensing question is moot** — with the service gone there is no \"can free-tier output be used commercially\"; whatever you already exported is governed by the rights you held under the original terms, and for commercial delivery you would work from the exported Figma/Sketch source files.",
+      "source": "Miaoduo official shutdown notice and Motiff help page \"Motiff is shutting down\" (miaoduo.com/help/others/489912186378811, motiff.com/help/others/462390803479041 — verified via search-index quotes; the two official pages give different shutdown dates, so both are listed)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/motiff"
+    },
+    {
+      "slug": "gaoding",
+      "name": "Gaoding AI",
+      "category": "design",
+      "quota": "Online design and editing are free to use; templates and assets are split into free and member-only tiers (template membership, asset-download membership, and a premium tier). The free tier's download allowance isn't stated on any verifiable official page, so we publish no figure.",
+      "wall": "This matters far more than any quota: **assets downloaded during a membership can no longer be used once it lapses** — re-editing, re-downloading or reuse requires paying for authorisation again, and commercial rights hold only while the membership is active. Assets are rented, not bought: a finished piece containing member assets raises licensing questions the moment you stop subscribing.",
+      "source": "Gaoding official help articles and membership pages (gaoding.com, verified via search-index quotes; the free-tier download allowance is not officially stated)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/gaoding"
+    },
+    {
+      "slug": "framer",
+      "name": "Framer",
+      "category": "design",
+      "quota": "Officially stated free-tier figures: 10 CMS collections, 1,000 pages, 5MB file uploads and one free locale to try. Sites publish on a free framer.website domain carrying a \"Made in Framer\" badge.",
+      "wall": "Two walls decide whether it works as a real site: **connecting a custom domain requires a paid plan**, and the free domain shows the Made in Framer badge. Bandwidth is metered monthly with no published free-tier figure; going over triggers an email and in-product banner in the first month, and only a second consecutive month prompts an upgrade — not an instant cut-off. **On licensing: the pricing page positions the Free plan as suited to non-commercial use**, i.e. the free tier is not aimed at commercial sites; running a business site means moving to a paid plan. Keep two things apart: the site you build yourself, and assets you take from the Framer Community marketplace — the Community terms grant end users a limited, non-exclusive, non-transferable, non-sublicensable and **revocable** licence, under which free creator content **may be used commercially or non-commercially**, though you may not claim ownership of it or present it as your own original work.",
+      "source": "Framer pricing page, Terms of Service and Community terms (framer.com/pricing, framer.com/legal/terms-of-service, framer.com/legal/community-terms — verified via search-index quotes; free-tier bandwidth is not published)",
+      "checked": "2026-08-06",
+      "page": "https://baipiaoji.com/en/tools/framer"
+    },
+    {
+      "slug": "elicit",
+      "name": "Elicit",
+      "category": "study",
+      "quota": "The Basic (free) plan is unlimited on three counts: searching 138M+ papers, cross-paper summaries, and chatting with full-text papers. Research Agent and Research Reports draw from a shared monthly usage pool — the free tier's exact pool size is not officially stated, so we don't guess.",
+      "wall": "When the monthly pool runs dry, the unlimited search/summaries/chat keep working; heavy Research Agent use needs Pro ($49/user/month, ~35% off annually).",
+      "source": "Elicit official pricing page and blog (elicit.com, verified via search-index quotes; free-tier pool size not officially stated)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/elicit"
+    },
+    {
+      "slug": "scispace",
+      "name": "SciSpace",
+      "category": "study",
+      "quota": "Three official free-tier figures: 120 pages per PDF, 3 PDFs per day and 50 questions per day. For contrast, the $5/month Plus tier gives 2,000 pages per PDF, 50 PDFs a day and 1,000 questions.",
+      "wall": "Of the three, the one you hit first is usually **120 pages per PDF** — long papers and theses exceed it outright, long before you run out of questions. Three PDFs a day is tight for skimming a literature base but fine for close reading.",
+      "source": "SciSpace pricing page and help centre (scispace.com, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/scispace"
+    },
+    {
+      "slug": "doubao-aixue",
+      "name": "Doubao Aixue",
+      "category": "study",
+      "quota": "Free once signed in (officially: signing in unlocks Doubao's features, with Aixue as its study-support line). **No usage count or quota is published on a verifiable official page**, so we state no figure.",
+      "wall": "The boundary officials do state — in the algorithm-filing disclosure — matters more than any quota: **generated content is not guaranteed to be truthful, accurate or reliable and may be incorrect or fabricated, and it explicitly cannot replace a qualified teacher or official textbooks and study materials.** For study use, especially by children, that clause outweighs any usage cap.",
+      "source": "Doubao's official algorithm-filing disclosure and product pages (doubao.com/legal/instructions, verified via search-index quotes; usage allowances are not published)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/doubao-aixue"
+    },
+    {
+      "slug": "guojia-fanzha",
+      "name": "National Anti-Fraud Centre",
+      "category": "safety",
+      "quota": "The \"AI content check\" feature is entirely free, capped at 10 checks a day across images, video, text and audio. Per-input limits: images 30KB–5MB, video 100KB–100MB, text 10–5,000 characters, and human-voice audio under 10 minutes.",
+      "wall": "Once the day's 10 checks are used, wait for the reset. It's an anti-fraud tool: enough for verifying something suspicious, not for bulk detection.",
+      "source": "Official announcement by the Criminal Investigation Bureau, Ministry of Public Security (cross-confirmed by multiple independent outlets: ITHome, Sina Tech, Tencent News, NetEase, Eastmoney)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/guojia-fanzha"
+    },
+    {
+      "slug": "ollama",
+      "name": "Ollama",
+      "category": "local",
+      "quota": "No quota exists at all: MIT-licensed open source (check the repo LICENSE), running locally with unlimited calls and tokens, no network needed, and no data leaving your machine. **Added on re-check 2026-08-04**: Ollama now also offers a cloud service (Cloud / Turbo preview) running gpt-oss:20b, gpt-oss:120b and deepseek-v3.1:671b on datacenter hardware, described officially as having full context length and \"generous\" limits even on the free tier — but **no figure for that free tier appears on a verifiable page**, so we state none. Local and cloud are two separate tracks; the local one still has no quota concept at all.",
+      "wall": "The wall is memory, not quota. The official README's guidance: at least 8GB RAM for 7B models, 16GB for 13B, 64GB for 70B; a GPU isn't required but changes speed a lot. Short on hardware doesn't mean \"out of credits\" — the model simply fails to load with an out-of-memory error. The cloud track's wall is unknown: officials only call the free allowance \"generous\" without numbers — check ollama.com/pricing for the current wording before relying on it.",
+      "source": "Ollama repo LICENSE and README system requirements, plus the official Cloud/Turbo and pricing pages (github.com/ollama/ollama, ollama.com/cloud, ollama.com/pricing — verified via search-index quotes; the cloud free-tier figure is not officially stated)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/ollama"
+    },
+    {
+      "slug": "lm-studio",
+      "name": "LM Studio",
+      "category": "local",
+      "quota": "The app itself is free with no quota: it has always been free for personal use, and officials have **removed the requirement to obtain a separate commercial licence** — companies and teams can simply use it, with no form to fill or sales to contact. Teams can also create a public Hub organisation for free.",
+      "wall": "There's no quota wall; running locally depends on your hardware (same shape as Ollama). What costs money are optional services: the Teams plan (private sharing within a team), Enterprise (SSO, model/MCP gating, private collaboration) and cloud inference billed per token.",
+      "source": "LM Studio official blog (\"free for use at work\") and pricing page (lmstudio.ai, verified via search-index quotes)",
+      "checked": "2026-08-04",
+      "page": "https://baipiaoji.com/en/tools/lm-studio"
+    },
+    {
+      "slug": "anythingllm",
+      "name": "AnythingLLM",
+      "category": "local",
+      "quota": "The desktop app is MIT-licensed and entirely free, described officially as needing **no account, no API key and having no token limits**, running locally on macOS, Windows and Linux; the official pricing page also states that self-hosting with Docker is free. The cloud edition is hosted by the team on isolated AWS instances for trials or scale-up; **its prices were fetched directly from the official /pricing page on 2026-09-21 (Basic $50/month, Pro $99/month — see paid tiers), but its usage ceilings are still not stated on any verifiable official page**, so we publish no allowance figure.",
+      "wall": "The desktop app has no quota wall — capability depends on the model you attach and your own hardware (same shape as Ollama and LM Studio). Multi-user collaboration or managed hosting means the cloud edition, priced per the official cloud page.",
+      "source": "AnythingLLM site and docs (anythingllm.com, docs.anythingllm.com — verified via search-index quotes); official pricing page https://anythingllm.com/pricing (fetched directly 2026-09-21; cloud prices come from it, usage ceilings are not on it)",
+      "checked": "2026-09-21",
+      "page": "https://baipiaoji.com/en/tools/anythingllm"
+    },
+    {
+      "slug": "gemini-cli",
+      "name": "Gemini CLI",
+      "category": "coding",
+      "quota": "Signing in with a personal Google account on the free Code Assist tier allows up to 1,000 model requests per user per day. Requests across model versions/families are aggregated and shared with Code Assist agent mode. One prompt can trigger multiple model requests: this is not 1,000 conversations or 1,000 Pro requests. The CLI determines which models it uses. Current quota docs also describe per-minute and peak-availability limits without a single numeric minute limit here; the old 60/minute figure and default-Flash wording are not current guarantees.",
+      "wall": "At the daily maximum, no further requests to any model can be made through Gemini CLI or agent mode until the quota resets. API-key authentication uses a separate model/tier quota and billing scheme; the Google-sign-in allowance cannot be directly converted to it. Personal Google AI Pro and Ultra offer higher CLI limits. Organization Code Assist licenses and metered Gemini API/Vertex AI access are different purchase routes: check your account and authentication method first. Paid access is not unlimited access.",
+      "source": "Directly reviewed Gemini CLI quota docs (github.com/google-gemini/gemini-cli/blob/main/docs/resources/quota-and-pricing.md), shared Code Assist agent-mode/CLI quotas (docs.cloud.google.com/gemini/docs/quotas) and official plans (geminicli.com/plans/). API-key quotas are separate (ai.google.dev/gemini-api/docs/rate-limits).",
+      "checked": "2026-11-05",
+      "page": "https://baipiaoji.com/en/tools/gemini-cli"
+    },
+    {
+      "slug": "kiro",
+      "name": "Kiro",
+      "category": "coding",
+      "quota": "The perpetual Kiro Free tier: 50 credits a month. Free users who signed up with a social login or AWS Builder ID get Claude Sonnet 4.5 and open-weight models (Kiro names Qwen3 Coder Next, DeepSeek 3.2 and MiniMax M2.1), subject to rate limits. A credit is a unit of work per prompt: Kiro says a simple prompt can cost less than 1 credit, a complex one such as executing a spec task usually costs more, and different models consume at different rates — so 50 credits is not 50 questions.",
+      "wall": "The allowance resets each billing month and unused credits do not roll over. Add-on credits ($0.04 each) are listed only under the paid plans, so going further means upgrading; paid plans add premium models including Auto, Claude Sonnet 5 and Claude Opus 5 (not every model is available in every country or region). A subscription may be used in the Kiro IDE, Kiro CLI, Kiro on the web, Kiro Crew, ACP-compatible IDEs and development automation such as CI/CD reviews; routing requests through third-party automation harnesses such as OpenClaw is explicitly not permitted.",
+      "source": "Kiro official pricing page https://kiro.dev/pricing/ (fetched directly 2026-09-25)",
+      "checked": "2026-09-25",
+      "page": "https://baipiaoji.com/en/tools/kiro"
+    },
+    {
+      "slug": "codex",
+      "name": "OpenAI Codex",
+      "category": "coding",
+      "quota": "ChatGPT Free ($0) includes Codex, pitched officially as a way to \"explore Codex capabilities on quick coding tasks\": GPT-6 Luna at Standard speed in the desktop app, marked subject to rollout (not necessarily available to everyone yet); image generation is not available on Free. **The official usage table lists Plus and above only — there is no Free column** — so OpenAI has not published how many messages the free tier allows per five hours, and we do not estimate it.",
+      "wall": "OpenAI says usage depends on the model, the size and complexity of the task and whether it runs locally or in the cloud; it publishes only estimated ranges of local messages per five-hour period, not fixed limits, and weekly limits may also apply — the usage dashboard shows the real remainder. Plus and Pro users who hit the limit can buy ChatGPT credits, and anyone can run extra local chats with an API key at standard API rates. Codex shares its usage with ChatGPT Work. GPT-5.5 retires from ChatGPT, ChatGPT Work and Codex on all plans on 2026-10-14 (the API is not affected).",
+      "source": "OpenAI Codex official pricing page https://developers.openai.com/codex/pricing (fetched directly 2026-09-25)",
+      "checked": "2026-09-25",
+      "page": "https://baipiaoji.com/en/tools/codex"
+    },
+    {
+      "slug": "duckduckgo-ai",
+      "name": "DuckDuckGo AI Chat",
+      "category": "chat",
+      "quota": "No sign-up, anonymous, free — DuckDuckGo officially confirms the free tier's models include GPT-5.4 mini/nano, Claude 4.5 Haiku, Mistral Small 4 and gpt-oss-120b; there IS a daily usage cap, but the exact count is deliberately unpublished (the limit is enforced anonymously, consistent with its privacy stance), and chats are not used for model training.",
+      "wall": "Hit the daily cap and you wait for the reset; Privacy Pro's Plus/Pro tiers unlock higher daily limits and stronger models (Plus adds GPT-5.4 and Claude Sonnet 4.6; Pro adds Claude Opus 4.8 with 2x the Plus limit). Any specific \"X free messages a day\" figure circulating online has no official origin, and we do not repeat it.",
+      "source": "DuckDuckGo official help page duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits and official blog spreadprivacy.com/ai-chat/; domains blocked by the egress proxy, verified via search-index citations",
+      "checked": "2026-08-17",
+      "page": "https://baipiaoji.com/en/tools/duckduckgo-ai"
+    },
+    {
+      "slug": "character-ai",
+      "name": "Character.AI",
+      "category": "chat",
+      "quota": "The free tier has no message cap — the official FAQ states the core chat experience stays free and unlimited, with the full character library and community features open, no card required.",
+      "wall": "The wall is speed, not count: at peak hours free users may be placed in a waiting room with slower generation; c.ai+ ($9.99/mo, ~$7.92/mo annual) skips the queue, generates faster and gets early feature access. Specific figures circulating online (e.g. \"400 swipes a day free\") have never been published officially, and we do not repeat them.",
+      "source": "Character.AI official help centre c.ai+ FAQ (support.character.ai) and official blog blog.character.ai/introducing-c-ai; domains blocked by the egress proxy, verified via search-index citations",
+      "checked": "2026-08-17",
+      "page": "https://baipiaoji.com/en/tools/character-ai"
+    },
+    {
+      "slug": "cody",
+      "name": "Sourcegraph Cody",
+      "category": "coding",
+      "quota": "The individual free tier no longer exists: Sourcegraph officially announced that Cody Free and Cody Pro stopped new sign-ups on 2025-06-25 and shut down on 2025-07-23; Cody survives only as the Enterprise plan (per-seat, annual contract). The official path for individuals is its successor product Amp: $10 in trial credits on sign-up, and former Cody Pro users can email for $40.",
+      "wall": "There is no free wall to hit here — the free tier was withdrawn wholesale. As of our check date many pre-2025 listicles still recommend \"Cody Free\"; that plan is gone. For free completion and chat, see the other entries in our coding category. Amp's $10 is a one-off trial credit, not an ongoing free tier.",
+      "source": "Sourcegraph official blog, sourcegraph.com/blog/changes-to-cody-free-pro-and-enterprise-starter-plans (shutdown dates) and ampcode.com ($10 credits); domains blocked by the egress proxy, verified via search-index citations",
+      "checked": "2026-08-17",
+      "page": "https://baipiaoji.com/en/tools/cody"
+    },
+    {
+      "slug": "languagetool",
+      "name": "LanguageTool",
+      "category": "writing",
+      "quota": "Two product lines, two sets of limits: the free editor and browser extension check up to 10,000 characters per text (Premium: 100,000); the public HTTP API's free ceiling is 20 requests/min per IP, 75,000 characters/min, and 20,000 characters per request (Premium API: 80/min, 300,000 chars/min, 60,000 per request).",
+      "wall": "The free wall is per-check length, not monthly volume — roughly 1,500–1,800 English words hits the 10,000-character cap, so long texts must be split by hand. AI features like paraphrasing are limited on free and unlimited only on Premium. The public API limits are officially described as peak values; sustained maxing-out gets you blocked.",
+      "source": "LanguageTool official API docs, languagetool.org/http-api/ and dev.languagetool.org/public-http-api.html, plus the official Premium page languagetool.org/premium; domains blocked by the egress proxy, verified via search-index citations",
+      "checked": "2026-08-17",
+      "page": "https://baipiaoji.com/en/tools/languagetool"
+    },
+    {
+      "slug": "exa",
+      "name": "Exa",
+      "category": "search",
+      "quota": "Exa's free tier is denominated in credits, not request counts: the official pricing page states new accounts get $20 in free credits (which it annotates as roughly 2,800 searches), and the Free Tier then adds $10 in credits every month. Separately, Exa's own Websets docs state the free plan includes 1,000 credits (up to 25 results per webset, limited features). No Exa-owned page states the widely-repeated \"20,000 free requests/month\" figure. [Currency of these figures is uncertain: they come from search-index quotes whose snapshot date is unknown, and a different structure ($10 on signup plus $7 a month) also circulates — the two cannot both be current, so at least one is a superseded generation. We record only that these figures do appear on Exa's own pages, not that they are the version in force today.]",
+      "wall": "Running out doesn't throttle or downgrade you — it stops you. Exa's billing docs state that when the credit balance runs out, API requests are blocked until you add more credits or enable auto-recharge. Continuing means pay-as-you-go at the rates on Exa's pricing page: Search $7 / 1k requests, Contents $1 / 1k pages, LLM Answer $5 / 1k requests, Answer (multi-step research) $12–15 / 1k requests. Higher rate limits, custom indexes, SLAs or Zero Data Retention require contacting sales@exa.ai for an Enterprise plan. On the Websets side, Exa lists Core at $49/month for 8,000 credits and Pro at $449/month for 100,000 credits. No Exa-owned page found addressing commercial use of free-tier output specifically, so nothing is claimed here.",
+      "source": "Exa official pricing page and docs (exa.ai/pricing, exa.ai/docs/reference/pricing, /billing, /websets/faq) | Method note: the egress proxy blocked every vendor domain, so no official page could be opened directly; the above is verified from search-index quotes attributed to the vendor's own pages. The adversarial re-check could not run an independent search (budget exhausted), so only claims backed by a direct vendor-domain quote are published.",
+      "checked": "2026-08-13",
+      "page": "https://baipiaoji.com/en/tools/exa"
+    },
+    {
+      "slug": "gptzero",
+      "name": "GPTZero",
+      "category": "safety",
+      "quota": "The free tier allows 10,000 words per month, up to 10,000 characters per scan, no card required.",
+      "wall": "Once spent, wait for the monthly reset or upgrade. Paid-tier prices contradict each other across third-party sources (Essential appears as both $10/mo and $14.99/mo) and the official page could not be fetched directly — we repeat neither figure; whatever gptzero.me's pricing page currently shows wins.",
+      "source": "GPTZero official pricing page, gptzero.me (free tier of 10,000 words/month and 10,000 characters/scan consistent across multiple independent sources); domain blocked by the egress proxy, verified via search-index citations",
+      "checked": "2026-08-17",
+      "page": "https://baipiaoji.com/en/tools/gptzero"
+    },
+    {
+      "slug": "ante",
+      "name": "Ante",
+      "category": "coding",
+      "quota": "The tool itself has no allowance: the preview binary is free, and the official Binary Preview Terms state that includes commercial use. Models are bring-your-own-key across 12+ providers (Anthropic, OpenAI, Google, xAI, OpenRouter and others), so inference costs exactly what your own key costs and nothing is estimated here. One shape unique to this entry: llama.cpp is built in, so a local model runs fully offline — in that mode you need no key at all.",
+      "wall": "There is no usage wall, but two uncertainties are worth knowing: the free terms are tied to the alpha-preview Binary Preview Terms and may change once the preview ends, and the vendor describes the project as public alpha with breaking changes expected. macOS and Linux only for now.",
+      "source": "The ante.run and antigma.ai official sites plus the AntigmaLabs/ante-preview README on GitHub (verified through search-index citations; the pages were not opened directly because the egress proxy blocks vendor domains)",
+      "checked": "2026-08-17",
+      "page": "https://baipiaoji.com/en/tools/ante"
+    }
+  ]
+}

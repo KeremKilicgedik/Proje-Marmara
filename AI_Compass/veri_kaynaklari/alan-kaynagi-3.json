@@ -1,0 +1,21 @@
+{
+  "source": "Roberts et al. · Literature Tools",
+  "attribution": "K. F. Roberts et al. (2026), npj Dementia, 2, 77",
+  "url": "https://doi.org/10.1038/s44400-026-00126-3",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "records": {
+    "AI-038": {
+      "tool": "Connected Papers (connectedpapers.com)",
+      "plans": "Free: 5 graphs/month, all features included.  Paid: unlimited graphs.",
+      "capability": "Visual map from a seed paper; great for orienting in an unfamiliar area.",
+      "limitation": "Limited free graphs per month; works from one seed paper at a time."
+    },
+    "AI-160": {
+      "tool": "ResearchRabbit (researchrabbit.ai)",
+      "plans": "Free: use up to 50 seed articles, one project, basic search settings  Paid RR + : use up to 300 seed articles, multiple projects, advanced searches, exports.",
+      "capability": "Grows a collection from seed papers and recommends new ones.",
+      "limitation": "Recommends related work but does not summarize."
+    }
+  }
+}

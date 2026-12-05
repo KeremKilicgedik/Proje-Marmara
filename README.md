@@ -2,6 +2,8 @@
 
 Marmara Üniversitesi — Yazılım Mühendisliği Temelleri dersi kapsamında geliştirilen; hazır anket ve kullanım veri seti analizine dayalı, kullanıcıdan hiçbir kişisel veri toplamadan çalışan etkileşimli yapay zekâ araç öneri ve karşılaştırma platformudur.
 
+**Güncel AI Compass kataloğu** · [233 araçlık uygulama](AI_Compass/index.html) · [Çevrimdışı önizleme](AI_Compass/ONIZLEME.html) · [Veri kaynakları ve lisansları](AI_Compass/DATA_SOURCES.md) · [Kapsam raporu](AI_Compass/KAPSAM_RAPORU.txt). Çevrimdışı önizlemeyi indirip tarayıcıda açabilirsiniz.
+
 * **GitHub Deposu:** https://github.com/KeremKilicgedik/Proje-Marmara
 * **Hızlı Sunum (Demo):** Depodaki `demo.html` dosyasını indirip çift tıklayarak sunucu veya internet bağlantısı olmadan çalıştırabilirsiniz.
 

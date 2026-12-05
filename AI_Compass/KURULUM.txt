@@ -1,0 +1,4 @@
+ZIP’i tamamen çıkarıp ONIZLEME.html dosyasını açın.
+Sunuculu kullanım: python server.py, ardından http://localhost:8000.
+Önizlemeyi yeniden oluşturmak için python onizleme_olustur.py kullanın.
+Karşılaştırma en az iki araçla çalışır ve üst sınırı yoktur. Kaynaklar ve lisanslar DATA_SOURCES.md dosyasındadır.
