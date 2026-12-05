@@ -4,6 +4,8 @@ Final sürümü 233 araç içeriyor. Aşağıdaki tablo ekipteki iş dağılım�
 
 [GitHub Kanban panosu](https://github.com/users/KeremKilicgedik/projects/1)
 
+5 Aralık tarihli pano kontrolünde beş eski görev kapalıydı. Final için yedi kart eklendi. Katalog teslimi ve temel tarayıcı testleri tamamlandı. Rapor ve UML çalışması sürüyor. Sıradaki iş yayın adresini doğrulamak. Telefon ve klavye provası, eksik veri alanlarının takibi ve son teslim paketi panoda ayrı kartlarda izleniyor.
+
 | İş | 5 Aralık itibarıyla durum | Kontrol veya sonraki adım |
 |---|---|---|
 | Kataloğu siteye bağlama | Tamamlandı | 233 araç iki dilde açıldı. [Kaynağı eksik alanlar](../AI_Compass/KAPSAM_RAPORU.txt) ayrıca izleniyor. |
