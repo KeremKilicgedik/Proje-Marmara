@@ -1,3 +1,5 @@
+> Önceki sürümün arşiv belgesi. [Güncel 237 araçlık sürüm](README.md)
+
 # AI Compass’ın UML diyagramları
 
 [Final gereksinimleri](gereksinim-analizi.md) · [Uygulama kodu](../AI_Compass/app.js) · [Şekilleri içeren rapor](final-rapor-taslagi.pdf)

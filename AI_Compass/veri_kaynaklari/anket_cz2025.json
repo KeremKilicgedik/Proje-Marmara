@@ -1,0 +1,838 @@
+{
+  "source": {
+    "name": "Turková et al. (2025) · Figshare",
+    "url": "https://doi.org/10.6084/m9.figshare.30403715.v1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "records": {
+    "AI-049": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "DeepL Translate",
+      "survey_label": "DeepL",
+      "total_responses": 306,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 46,
+          "percentage": 15.03
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 118,
+          "percentage": 38.56
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 115,
+          "percentage": 37.58
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 27,
+          "percentage": 8.82
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-076": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Grammarly",
+      "survey_label": "Grammarly",
+      "total_responses": 295,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 22,
+          "percentage": 7.46
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 34,
+          "percentage": 11.53
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 130,
+          "percentage": 44.07
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 109,
+          "percentage": 36.95
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-122": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Midjourney",
+      "survey_label": "Midjourney",
+      "total_responses": 145,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 1,
+          "percentage": 0.69
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 3,
+          "percentage": 2.07
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 52,
+          "percentage": 35.86
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 89,
+          "percentage": 61.38
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-178": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Stable diffusion",
+      "survey_label": "Stable Diffusion",
+      "total_responses": 52,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 2,
+          "percentage": 3.85
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 2,
+          "percentage": 3.85
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 21,
+          "percentage": 40.38
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 27,
+          "percentage": 51.92
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-045": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "DALL-E",
+      "survey_label": "DALL-E",
+      "total_responses": 145,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 4,
+          "percentage": 2.76
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 9,
+          "percentage": 6.21
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 60,
+          "percentage": 41.38
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 72,
+          "percentage": 49.66
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-039": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Consensus",
+      "survey_label": "Consensus",
+      "total_responses": 13,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 0,
+          "percentage": 0.0
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 3,
+          "percentage": 23.08
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 8,
+          "percentage": 61.54
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 2,
+          "percentage": 15.38
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-059": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Elicit",
+      "survey_label": "Elicit",
+      "total_responses": 20,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 0,
+          "percentage": 0.0
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 3,
+          "percentage": 15.0
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 9,
+          "percentage": 45.0
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 8,
+          "percentage": 40.0
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-217": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Jenni",
+      "survey_label": "Jenni AI",
+      "total_responses": 2,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 0,
+          "percentage": 0.0
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 0,
+          "percentage": 0.0
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 0,
+          "percentage": 0.0
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 2,
+          "percentage": 100.0
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-030": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "ChatPDF",
+      "survey_label": "ChatPDF",
+      "total_responses": 76,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 1,
+          "percentage": 1.32
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 6,
+          "percentage": 7.89
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 48,
+          "percentage": 63.16
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 21,
+          "percentage": 27.63
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-153": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Quillbot",
+      "survey_label": "QuillBot",
+      "total_responses": 48,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 0,
+          "percentage": 0.0
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 2,
+          "percentage": 4.17
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 26,
+          "percentage": 54.17
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 20,
+          "percentage": 41.67
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-195": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Wolfram Alpha",
+      "survey_label": "Wolfram Alpha",
+      "total_responses": 126,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 2,
+          "percentage": 1.59
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 18,
+          "percentage": 14.29
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 67,
+          "percentage": 53.17
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 39,
+          "percentage": 30.95
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-003": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Adobe Firefly",
+      "survey_label": "Adobe Firefly",
+      "total_responses": 58,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 1,
+          "percentage": 1.72
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 2,
+          "percentage": 3.45
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 22,
+          "percentage": 37.93
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 33,
+          "percentage": 56.9
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-041": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Copy.ai",
+      "survey_label": "Copy.ai",
+      "total_responses": 28,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 1,
+          "percentage": 3.57
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 1,
+          "percentage": 3.57
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 13,
+          "percentage": 46.43
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 13,
+          "percentage": 46.43
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-026": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "Canva",
+      "survey_label": "Canva",
+      "total_responses": 296,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 11,
+          "percentage": 3.72
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 40,
+          "percentage": 13.51
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 171,
+          "percentage": 57.77
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 74,
+          "percentage": 25.0
+        }
+      ],
+      "heading": [
+        "Bu araç ne sıklıkta kullanılıyor?",
+        "How often was this tool used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya’daki öğrenci anketinde bu aracı tanıyıp sıklık sorusunu yanıtlayanlar.",
+        "Czech student survey respondents familiar with this tool who answered its frequency question."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    },
+    "AI-167": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "cz2025",
+      "source": "Turková et al. (2025) · Figshare",
+      "question_id": "SciSpace Copilot",
+      "survey_label": "SciSpace Copilot",
+      "total_responses": 10,
+      "results": [
+        {
+          "label": "DENNĚ",
+          "label_en": "Daily",
+          "label_tr": "Her gün",
+          "count": 0,
+          "percentage": 0.0
+        },
+        {
+          "label": "TÝDNĚ",
+          "label_en": "Weekly",
+          "label_tr": "Haftalık",
+          "count": 1,
+          "percentage": 10.0
+        },
+        {
+          "label": "MÉNĚ ČASTO",
+          "label_en": "Less often",
+          "label_tr": "Daha seyrek",
+          "count": 4,
+          "percentage": 40.0
+        },
+        {
+          "label": "NIKDY",
+          "label_en": "Never",
+          "label_tr": "Hiç",
+          "count": 5,
+          "percentage": 50.0
+        }
+      ],
+      "heading": [
+        "SciSpace Copilot özelliği ne sıklıkta kullanıldı?",
+        "How often was the SciSpace Copilot feature used?"
+      ],
+      "column": [
+        "Kullanım sıklığı",
+        "Frequency"
+      ],
+      "context": [
+        "Çekya öğrenci anketindeki soru özellikle SciSpace Copilot özelliğini kapsıyor.",
+        "The Czech student survey asked specifically about the SciSpace Copilot feature."
+      ],
+      "note": [
+        "Her kişi bir sıklık seçti.",
+        "Each respondent selected one frequency."
+      ]
+    }
+  },
+  "attribution": "Kateřina Turková, Veronika Krásničan, Irena Prázová, Pavel Turčínek, Tomáš Foltýnek",
+  "source_sha256": "36b60f664e940af895bdc4d3d3ec9ab74aa42b9359710389f247d7e9b1e6252e",
+  "retrieved": "2026-12-06"
+}

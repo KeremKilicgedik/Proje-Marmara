@@ -1,0 +1,429 @@
+{
+  "source": {
+    "name": "Stack Overflow Developer Survey 2024",
+    "url": "https://github.com/StackExchange/Survey/tree/main/packages/archive/2024",
+    "license": "ODbL 1.0 / DbCL 1.0",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+  },
+  "records": {
+    "AI-119": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "so2024",
+      "source": "Stack Overflow Developer Survey 2024",
+      "question_id": "AISearchDevHaveWorkedWith × AIToolCurrently Using",
+      "survey_label": "Meta AI",
+      "total_responses": 1172,
+      "results": [
+        {
+          "label": "Search for answers",
+          "label_en": "Search for answers",
+          "label_tr": "Yanıt arama",
+          "count": 914,
+          "percentage": 77.99
+        },
+        {
+          "label": "Learning about a codebase",
+          "label_en": "Learning about a codebase",
+          "label_tr": "Kod tabanını öğrenme",
+          "count": 510,
+          "percentage": 43.52
+        },
+        {
+          "label": "Writing code",
+          "label_en": "Writing code",
+          "label_tr": "Kod yazma",
+          "count": 991,
+          "percentage": 84.56
+        },
+        {
+          "label": "Documenting code",
+          "label_en": "Documenting code",
+          "label_tr": "Kodu belgeleme",
+          "count": 586,
+          "percentage": 50.0
+        },
+        {
+          "label": "Debugging and getting help",
+          "label_en": "Debugging and getting help",
+          "label_tr": "Hata ayıklama ve yardım alma",
+          "count": 810,
+          "percentage": 69.11
+        },
+        {
+          "label": "Project planning",
+          "label_en": "Project planning",
+          "label_tr": "Proje planlama",
+          "count": 292,
+          "percentage": 24.91
+        },
+        {
+          "label": "Testing code",
+          "label_en": "Testing code",
+          "label_tr": "Kodu test etme",
+          "count": 395,
+          "percentage": 33.7
+        },
+        {
+          "label": "Generating content or synthetic data",
+          "label_en": "Generating content or synthetic data",
+          "label_tr": "İçerik veya sentetik veri üretme",
+          "count": 585,
+          "percentage": 49.91
+        },
+        {
+          "label": "Deployment and monitoring",
+          "label_en": "Deployment and monitoring",
+          "label_tr": "Dağıtım ve izleme",
+          "count": 124,
+          "percentage": 10.58
+        },
+        {
+          "label": "Committing and reviewing code",
+          "label_en": "Committing and reviewing code",
+          "label_tr": "Kod değişikliklerini kaydetme ve inceleme",
+          "count": 268,
+          "percentage": 22.87
+        },
+        {
+          "label": "Predictive analytics",
+          "label_en": "Predictive analytics",
+          "label_tr": "Tahmine dayalı analiz",
+          "count": 156,
+          "percentage": 13.31
+        }
+      ],
+      "heading": [
+        "Bu katılımcılar yapay zekâyı hangi işlerde kullanıyor?",
+        "What do these respondents use AI for?"
+      ],
+      "column": [
+        "Görev",
+        "Task"
+      ],
+      "context": [
+        "Aracın adını geçmiş kullanım yanıtlarında belirten ve yapay zekâyla yaptığı işlerden en az birini seçen katılımcılar.",
+        "Respondents who named the product in past-use answers and selected at least one listed AI task."
+      ],
+      "note": [
+        "Bir kişi birden fazla iş seçebilir. Görev yanıtları kişinin genel yapay zekâ kullanımını kapsar.",
+        "Multiple selections allowed. Tasks refer to the person’s overall AI use."
+      ]
+    },
+    "AI-221": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "so2024",
+      "source": "Stack Overflow Developer Survey 2024",
+      "question_id": "AISearchDevHaveWorkedWith × AIToolCurrently Using",
+      "survey_label": "Phind",
+      "total_responses": 1463,
+      "results": [
+        {
+          "label": "Search for answers",
+          "label_en": "Search for answers",
+          "label_tr": "Yanıt arama",
+          "count": 1169,
+          "percentage": 79.9
+        },
+        {
+          "label": "Writing code",
+          "label_en": "Writing code",
+          "label_tr": "Kod yazma",
+          "count": 1233,
+          "percentage": 84.28
+        },
+        {
+          "label": "Testing code",
+          "label_en": "Testing code",
+          "label_tr": "Kodu test etme",
+          "count": 423,
+          "percentage": 28.91
+        },
+        {
+          "label": "Committing and reviewing code",
+          "label_en": "Committing and reviewing code",
+          "label_tr": "Kod değişikliklerini kaydetme ve inceleme",
+          "count": 227,
+          "percentage": 15.52
+        },
+        {
+          "label": "Documenting code",
+          "label_en": "Documenting code",
+          "label_tr": "Kodu belgeleme",
+          "count": 646,
+          "percentage": 44.16
+        },
+        {
+          "label": "Generating content or synthetic data",
+          "label_en": "Generating content or synthetic data",
+          "label_tr": "İçerik veya sentetik veri üretme",
+          "count": 614,
+          "percentage": 41.97
+        },
+        {
+          "label": "Debugging and getting help",
+          "label_en": "Debugging and getting help",
+          "label_tr": "Hata ayıklama ve yardım alma",
+          "count": 1022,
+          "percentage": 69.86
+        },
+        {
+          "label": "Learning about a codebase",
+          "label_en": "Learning about a codebase",
+          "label_tr": "Kod tabanını öğrenme",
+          "count": 499,
+          "percentage": 34.11
+        },
+        {
+          "label": "Project planning",
+          "label_en": "Project planning",
+          "label_tr": "Proje planlama",
+          "count": 247,
+          "percentage": 16.88
+        },
+        {
+          "label": "Deployment and monitoring",
+          "label_en": "Deployment and monitoring",
+          "label_tr": "Dağıtım ve izleme",
+          "count": 86,
+          "percentage": 5.88
+        },
+        {
+          "label": "Predictive analytics",
+          "label_en": "Predictive analytics",
+          "label_tr": "Tahmine dayalı analiz",
+          "count": 75,
+          "percentage": 5.13
+        }
+      ],
+      "heading": [
+        "Bu katılımcılar yapay zekâyı hangi işlerde kullanıyor?",
+        "What do these respondents use AI for?"
+      ],
+      "column": [
+        "Görev",
+        "Task"
+      ],
+      "context": [
+        "Aracın adını geçmiş kullanım yanıtlarında belirten ve yapay zekâyla yaptığı işlerden en az birini seçen katılımcılar.",
+        "Respondents who named the product in past-use answers and selected at least one listed AI task."
+      ],
+      "note": [
+        "Bir kişi birden fazla iş seçebilir. Görev yanıtları kişinin genel yapay zekâ kullanımını kapsar.",
+        "Multiple selections allowed. Tasks refer to the person’s overall AI use."
+      ]
+    },
+    "AI-199": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "so2024",
+      "source": "Stack Overflow Developer Survey 2024",
+      "question_id": "AISearchDevHaveWorkedWith × AIToolCurrently Using",
+      "survey_label": "You.com",
+      "total_responses": 500,
+      "results": [
+        {
+          "label": "Debugging and getting help",
+          "label_en": "Debugging and getting help",
+          "label_tr": "Hata ayıklama ve yardım alma",
+          "count": 355,
+          "percentage": 71.0
+        },
+        {
+          "label": "Search for answers",
+          "label_en": "Search for answers",
+          "label_tr": "Yanıt arama",
+          "count": 399,
+          "percentage": 79.8
+        },
+        {
+          "label": "Learning about a codebase",
+          "label_en": "Learning about a codebase",
+          "label_tr": "Kod tabanını öğrenme",
+          "count": 235,
+          "percentage": 47.0
+        },
+        {
+          "label": "Writing code",
+          "label_en": "Writing code",
+          "label_tr": "Kod yazma",
+          "count": 436,
+          "percentage": 87.2
+        },
+        {
+          "label": "Project planning",
+          "label_en": "Project planning",
+          "label_tr": "Proje planlama",
+          "count": 115,
+          "percentage": 23.0
+        },
+        {
+          "label": "Deployment and monitoring",
+          "label_en": "Deployment and monitoring",
+          "label_tr": "Dağıtım ve izleme",
+          "count": 63,
+          "percentage": 12.6
+        },
+        {
+          "label": "Testing code",
+          "label_en": "Testing code",
+          "label_tr": "Kodu test etme",
+          "count": 168,
+          "percentage": 33.6
+        },
+        {
+          "label": "Committing and reviewing code",
+          "label_en": "Committing and reviewing code",
+          "label_tr": "Kod değişikliklerini kaydetme ve inceleme",
+          "count": 132,
+          "percentage": 26.4
+        },
+        {
+          "label": "Documenting code",
+          "label_en": "Documenting code",
+          "label_tr": "Kodu belgeleme",
+          "count": 262,
+          "percentage": 52.4
+        },
+        {
+          "label": "Generating content or synthetic data",
+          "label_en": "Generating content or synthetic data",
+          "label_tr": "İçerik veya sentetik veri üretme",
+          "count": 240,
+          "percentage": 48.0
+        },
+        {
+          "label": "Predictive analytics",
+          "label_en": "Predictive analytics",
+          "label_tr": "Tahmine dayalı analiz",
+          "count": 69,
+          "percentage": 13.8
+        }
+      ],
+      "heading": [
+        "Bu katılımcılar yapay zekâyı hangi işlerde kullanıyor?",
+        "What do these respondents use AI for?"
+      ],
+      "column": [
+        "Görev",
+        "Task"
+      ],
+      "context": [
+        "Aracın adını geçmiş kullanım yanıtlarında belirten ve yapay zekâyla yaptığı işlerden en az birini seçen katılımcılar.",
+        "Respondents who named the product in past-use answers and selected at least one listed AI task."
+      ],
+      "note": [
+        "Bir kişi birden fazla iş seçebilir. Görev yanıtları kişinin genel yapay zekâ kullanımını kapsar.",
+        "Multiple selections allowed. Tasks refer to the person’s overall AI use."
+      ]
+    },
+    "AI-145": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "so2024",
+      "source": "Stack Overflow Developer Survey 2024",
+      "question_id": "AISearchDevHaveWorkedWith × AIToolCurrently Using",
+      "survey_label": "Poe",
+      "total_responses": 340,
+      "results": [
+        {
+          "label": "Debugging and getting help",
+          "label_en": "Debugging and getting help",
+          "label_tr": "Hata ayıklama ve yardım alma",
+          "count": 227,
+          "percentage": 66.76
+        },
+        {
+          "label": "Search for answers",
+          "label_en": "Search for answers",
+          "label_tr": "Yanıt arama",
+          "count": 264,
+          "percentage": 77.65
+        },
+        {
+          "label": "Documenting code",
+          "label_en": "Documenting code",
+          "label_tr": "Kodu belgeleme",
+          "count": 185,
+          "percentage": 54.41
+        },
+        {
+          "label": "Writing code",
+          "label_en": "Writing code",
+          "label_tr": "Kod yazma",
+          "count": 287,
+          "percentage": 84.41
+        },
+        {
+          "label": "Learning about a codebase",
+          "label_en": "Learning about a codebase",
+          "label_tr": "Kod tabanını öğrenme",
+          "count": 153,
+          "percentage": 45.0
+        },
+        {
+          "label": "Generating content or synthetic data",
+          "label_en": "Generating content or synthetic data",
+          "label_tr": "İçerik veya sentetik veri üretme",
+          "count": 177,
+          "percentage": 52.06
+        },
+        {
+          "label": "Deployment and monitoring",
+          "label_en": "Deployment and monitoring",
+          "label_tr": "Dağıtım ve izleme",
+          "count": 45,
+          "percentage": 13.24
+        },
+        {
+          "label": "Committing and reviewing code",
+          "label_en": "Committing and reviewing code",
+          "label_tr": "Kod değişikliklerini kaydetme ve inceleme",
+          "count": 93,
+          "percentage": 27.35
+        },
+        {
+          "label": "Testing code",
+          "label_en": "Testing code",
+          "label_tr": "Kodu test etme",
+          "count": 114,
+          "percentage": 33.53
+        },
+        {
+          "label": "Project planning",
+          "label_en": "Project planning",
+          "label_tr": "Proje planlama",
+          "count": 86,
+          "percentage": 25.29
+        },
+        {
+          "label": "Predictive analytics",
+          "label_en": "Predictive analytics",
+          "label_tr": "Tahmine dayalı analiz",
+          "count": 59,
+          "percentage": 17.35
+        }
+      ],
+      "heading": [
+        "Bu katılımcılar yapay zekâyı hangi işlerde kullanıyor?",
+        "What do these respondents use AI for?"
+      ],
+      "column": [
+        "Görev",
+        "Task"
+      ],
+      "context": [
+        "Aracın adını geçmiş kullanım yanıtlarında belirten ve yapay zekâyla yaptığı işlerden en az birini seçen katılımcılar.",
+        "Respondents who named the product in past-use answers and selected at least one listed AI task."
+      ],
+      "note": [
+        "Bir kişi birden fazla iş seçebilir. Görev yanıtları kişinin genel yapay zekâ kullanımını kapsar.",
+        "Multiple selections allowed. Tasks refer to the person’s overall AI use."
+      ]
+    }
+  },
+  "attribution": "Stack Overflow",
+  "source_sha256": "7f2c2dbf6989d00b80a7351de4bb3af4b52b21cc52d5c947891bbc4f4e5cbe49",
+  "retrieved": "2026-12-06"
+}

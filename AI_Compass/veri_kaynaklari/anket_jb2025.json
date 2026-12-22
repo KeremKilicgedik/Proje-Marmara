@@ -1,0 +1,54 @@
+{
+  "source": {
+    "name": "JetBrains Developer Ecosystem Survey 2025",
+    "url": "https://resources.jetbrains.com/storage/products/research/DevEco2025/RawData.zip",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "records": {
+    "AI-091": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "jb2025",
+      "source": "JetBrains Developer Ecosystem Survey 2025",
+      "question_id": "usage_ai_coding",
+      "survey_label": "JetBrains AI Assistant",
+      "total_responses": 22156,
+      "results": [
+        {
+          "label": "yes",
+          "label_en": "Selected the tool",
+          "label_tr": "Aracı seçti",
+          "count": 4036,
+          "percentage": 18.22
+        },
+        {
+          "label": "rest",
+          "label_en": "Other responses",
+          "label_tr": "Diğer yanıtlar",
+          "count": 18120,
+          "percentage": 81.78
+        }
+      ],
+      "heading": [
+        "Geliştirme için düzenli kullanım",
+        "Regular use for development"
+      ],
+      "column": [
+        "Yanıt",
+        "Response"
+      ],
+      "context": [
+        "Kodlama ve geliştirme için düzenli kullanılan araçlar sorusuna en az bir seçim yapanlar.",
+        "Respondents who selected at least one answer to the regular-use question for development tools."
+      ],
+      "note": [
+        "Ham yanıt sayıları kullanıldı; örneklem ağırlıkları uygulanmadı.",
+        "Unweighted respondent counts."
+      ]
+    }
+  },
+  "attribution": "JetBrains s.r.o.",
+  "source_sha256": "2131b8a52d1c79116458ee1a3f6c170e1f08c02a6caff4aeb85e7e6bd4c5e352",
+  "retrieved": "2026-12-06"
+}

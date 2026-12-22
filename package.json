@@ -6,7 +6,7 @@
   "scripts": {
     "test": "npm run test:prototype && npm run test:catalog",
     "test:prototype": "node --test tests/*.test.js",
-    "test:catalog": "node AI_Compass/tests/catalog.cjs"
+    "test:catalog": "node AI_Compass/tests/browser.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1"

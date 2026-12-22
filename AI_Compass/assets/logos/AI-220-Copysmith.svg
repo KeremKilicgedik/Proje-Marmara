@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 385" width="32" height="32">
+  <style>
+    @media (prefers-color-scheme: light) {
+      .quill { fill: #0A0A1A; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .quill { fill: #0A0A1A; }
+    }
+  </style>
+  <!-- Purple petal (top-left) -->
+  <path d="M192 0 A192 192 0 0 0 0 192 L192 192 Z" fill="#858CC5"/>
+  <!-- Yellow petal (bottom-left) -->
+  <path d="M0 193 A192 192 0 0 0 192 385 L192 193 Z" fill="#FAEA96"/>
+  <!-- Red petal (bottom-right) -->
+  <path d="M193 385 A192 192 0 0 0 385 193 L193 193 Z" fill="#E02927"/>
+  <!-- Quill / feather -->
+  <path class="quill" d="
+    M196 210
+    C196 190, 200 170, 207 150
+    C214 130, 228 110, 254 85
+    C280 62, 320 40, 378 27
+    C370 40, 365 70, 358 100
+    C350 115, 340 122, 315 130
+    C274 135, 247 145, 225 160
+    C210 175, 200 195, 196 210
+    Z" fill="#0A0A1A"/>
+</svg>

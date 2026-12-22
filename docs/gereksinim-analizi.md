@@ -1,3 +1,5 @@
+> Önceki sürümün arşiv belgesi. [Güncel 237 araçlık sürüm](README.md)
+
 # Final uygulamasının gereksinimleri
 
 Final sürümünde kullanıcı, yapmak istediği işi ve ücret tercihini seçerek katalogdaki araçları inceleyebilecek. F1–F9 kullanıcının yapabileceği işlemleri, NF1–NF3 ise kullanım ve gizlilik koşullarını tanımlar. F1–F9’u [kullanım senaryosu diyagramında](final-tasarim.md), ilgili gereksinim kodlarını da [test senaryolarında](final-takip.md) görebilirsiniz.

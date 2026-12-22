@@ -1,0 +1,1132 @@
+{
+  "source": {
+    "name": "Tommy Geoco / UX Tools · Spring 2026",
+    "url": "https://survey.uxtools.co/download",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "records": {
+    "AI-062": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Figma",
+      "total_responses": 1221,
+      "results": [
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 130,
+          "percentage": 10.65
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 240,
+          "percentage": 19.66
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 728,
+          "percentage": 59.62
+        },
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 73,
+          "percentage": 5.98
+        },
+        {
+          "label": "Non-designer who designs (e.g. PM, founder)",
+          "label_en": "Non-designer who designs (e.g. PM, founder)",
+          "label_tr": "Başka bir görevde tasarım yapan",
+          "count": 35,
+          "percentage": 2.87
+        },
+        {
+          "label": "Researcher",
+          "label_en": "Researcher",
+          "label_tr": "Araştırmacı",
+          "count": 14,
+          "percentage": 1.15
+        },
+        {
+          "label": "Independent or freelance",
+          "label_en": "Independent or freelance",
+          "label_tr": "Bağımsız çalışan",
+          "count": 1,
+          "percentage": 0.08
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-066": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Framer",
+      "total_responses": 258,
+      "results": [
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 166,
+          "percentage": 64.34
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 41,
+          "percentage": 15.89
+        },
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 21,
+          "percentage": 8.14
+        },
+        {
+          "label": "Non-designer who designs (e.g. PM, founder)",
+          "label_en": "Non-designer who designs (e.g. PM, founder)",
+          "label_tr": "Başka bir görevde tasarım yapan",
+          "count": 6,
+          "percentage": 2.33
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 22,
+          "percentage": 8.53
+        },
+        {
+          "label": "Researcher",
+          "label_en": "Researcher",
+          "label_tr": "Araştırmacı",
+          "count": 2,
+          "percentage": 0.78
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-077": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Grok",
+      "total_responses": 37,
+      "results": [
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 11,
+          "percentage": 29.73
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 20,
+          "percentage": 54.05
+        },
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 3,
+          "percentage": 8.11
+        },
+        {
+          "label": "Independent or freelance",
+          "label_en": "Independent or freelance",
+          "label_tr": "Bağımsız çalışan",
+          "count": 1,
+          "percentage": 2.7
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 1,
+          "percentage": 2.7
+        },
+        {
+          "label": "Non-designer who designs (e.g. PM, founder)",
+          "label_en": "Non-designer who designs (e.g. PM, founder)",
+          "label_tr": "Başka bir görevde tasarım yapan",
+          "count": 1,
+          "percentage": 2.7
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-190": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Uizard",
+      "total_responses": 16,
+      "results": [
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 2,
+          "percentage": 12.5
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 3,
+          "percentage": 18.75
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 9,
+          "percentage": 56.25
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 2,
+          "percentage": 12.5
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-019": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Beautiful.ai",
+      "total_responses": 6,
+      "results": [
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 1,
+          "percentage": 16.67
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 2,
+          "percentage": 33.33
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 3,
+          "percentage": 50.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-105": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Leonardo AI",
+      "total_responses": 19,
+      "results": [
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 2,
+          "percentage": 10.53
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 4,
+          "percentage": 21.05
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 10,
+          "percentage": 52.63
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 3,
+          "percentage": 15.79
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-120": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Microsoft Copilot",
+      "total_responses": 120,
+      "results": [
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 17,
+          "percentage": 14.17
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 69,
+          "percentage": 57.5
+        },
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 6,
+          "percentage": 5.0
+        },
+        {
+          "label": "Researcher",
+          "label_en": "Researcher",
+          "label_tr": "Araştırmacı",
+          "count": 5,
+          "percentage": 4.17
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 21,
+          "percentage": 17.5
+        },
+        {
+          "label": "Non-designer who designs (e.g. PM, founder)",
+          "label_en": "Non-designer who designs (e.g. PM, founder)",
+          "label_tr": "Başka bir görevde tasarım yapan",
+          "count": 2,
+          "percentage": 1.67
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-100": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Krea AI",
+      "total_responses": 17,
+      "results": [
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 2,
+          "percentage": 11.76
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 9,
+          "percentage": 52.94
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 3,
+          "percentage": 17.65
+        },
+        {
+          "label": "Researcher",
+          "label_en": "Researcher",
+          "label_tr": "Araştırmacı",
+          "count": 2,
+          "percentage": 11.76
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 1,
+          "percentage": 5.88
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-163": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Runway",
+      "total_responses": 21,
+      "results": [
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 3,
+          "percentage": 14.29
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 6,
+          "percentage": 28.57
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 7,
+          "percentage": 33.33
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 1,
+          "percentage": 4.76
+        },
+        {
+          "label": "Researcher",
+          "label_en": "Researcher",
+          "label_tr": "Araştırmacı",
+          "count": 4,
+          "percentage": 19.05
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-080": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Hex",
+      "total_responses": 1,
+      "results": [
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 1,
+          "percentage": 100.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-240": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Zed",
+      "total_responses": 21,
+      "results": [
+        {
+          "label": "Non-designer who designs (e.g. PM, founder)",
+          "label_en": "Non-designer who designs (e.g. PM, founder)",
+          "label_tr": "Başka bir görevde tasarım yapan",
+          "count": 2,
+          "percentage": 9.52
+        },
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 5,
+          "percentage": 23.81
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 3,
+          "percentage": 14.29
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 8,
+          "percentage": 38.1
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 3,
+          "percentage": 14.29
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-128": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "NotebookLM",
+      "total_responses": 8,
+      "results": [
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 4,
+          "percentage": 50.0
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 1,
+          "percentage": 12.5
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 3,
+          "percentage": 37.5
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-069": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Gamma",
+      "total_responses": 32,
+      "results": [
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 19,
+          "percentage": 59.38
+        },
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 3,
+          "percentage": 9.38
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 6,
+          "percentage": 18.75
+        },
+        {
+          "label": "Non-designer who designs (e.g. PM, founder)",
+          "label_en": "Non-designer who designs (e.g. PM, founder)",
+          "label_tr": "Başka bir görevde tasarım yapan",
+          "count": 1,
+          "percentage": 3.12
+        },
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 3,
+          "percentage": 9.38
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-243": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "OpenCode",
+      "total_responses": 16,
+      "results": [
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 7,
+          "percentage": 43.75
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 4,
+          "percentage": 25.0
+        },
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 5,
+          "percentage": 31.25
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-241": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Kiro",
+      "total_responses": 2,
+      "results": [
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 1,
+          "percentage": 50.0
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 1,
+          "percentage": 50.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-087": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Ideogram",
+      "total_responses": 5,
+      "results": [
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 2,
+          "percentage": 40.0
+        },
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 3,
+          "percentage": 60.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-156": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Recraft",
+      "total_responses": 11,
+      "results": [
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 7,
+          "percentage": 63.64
+        },
+        {
+          "label": "Lead or principal",
+          "label_en": "Lead or principal",
+          "label_tr": "Kıdemli tasarım lideri",
+          "count": 3,
+          "percentage": 27.27
+        },
+        {
+          "label": "Researcher",
+          "label_en": "Researcher",
+          "label_tr": "Araştırmacı",
+          "count": 1,
+          "percentage": 9.09
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-140": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Pika",
+      "total_responses": 1,
+      "results": [
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 1,
+          "percentage": 100.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-229": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "Google Veo",
+      "total_responses": 1,
+      "results": [
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 1,
+          "percentage": 100.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-225": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "ComfyUI",
+      "total_responses": 1,
+      "results": [
+        {
+          "label": "Design manager or director",
+          "label_en": "Design manager or director",
+          "label_tr": "Tasarım yöneticisi",
+          "count": 1,
+          "percentage": 100.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-058": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "ElevenLabs",
+      "total_responses": 1,
+      "results": [
+        {
+          "label": "Designer (Individual contributor)",
+          "label_en": "Designer (Individual contributor)",
+          "label_tr": "Tasarımcı",
+          "count": 1,
+          "percentage": 100.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    },
+    "AI-036": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "ux2026",
+      "source": "Tommy Geoco / UX Tools · Spring 2026",
+      "question_id": "design_tools × role_seat",
+      "survey_label": "CodeRabbit",
+      "total_responses": 1,
+      "results": [
+        {
+          "label": "Design engineer",
+          "label_en": "Design engineer",
+          "label_tr": "Tasarım mühendisi",
+          "count": 1,
+          "percentage": 100.0
+        }
+      ],
+      "heading": [
+        "Bu aracı kimler kullanıyor?",
+        "Who uses this tool?"
+      ],
+      "column": [
+        "Mesleki rol",
+        "Role"
+      ],
+      "context": [
+        "UX Tools anketinde bu aracı haftalık araçları arasında sayan tasarımcı ve ekip üyelerinin rolleri.",
+        "Roles of UX Tools survey participants who listed this tool in their weekly toolkit."
+      ],
+      "note": [
+        "Veri, 2026 ilkbaharındaki gönüllü tasarım anketine aittir.",
+        "Voluntary design survey, spring 2026."
+      ]
+    }
+  },
+  "attribution": "Tommy Geoco / UX Tools",
+  "source_sha256": "1affac97f0cdf5d2ad32a6399b61ddc7a4cfac9cd6b33a30b41e50d42f07a540",
+  "retrieved": "2026-12-06"
+}

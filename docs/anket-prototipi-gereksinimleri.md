@@ -1,3 +1,5 @@
+> Önceki sürümün arşiv belgesi. [Güncel 237 araçlık sürüm](README.md)
+
 # Kullanım Atlası için anket gereksinimleri
 
 Ara değerlendirme için hazırladığımız ilk prototipte ziyaretçi kısa bir anket doldurur. Sonuç ekranında kendi seçimlerini Mendeley anketinde aynı sıklıkta yapay zekâ kullanan kişilerin yanıtlarıyla karşılaştırır. Karşılaştırmanın kapsamı bu örneklemdir. [Final uygulamasının gereksinimleri](gereksinim-analizi.md) ayrı belgede yer alır.

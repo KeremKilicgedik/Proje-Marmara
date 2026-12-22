@@ -1,0 +1,9 @@
+# Set AI_COMPASS_DOMAIN to the hostname you control before starting Caddy.
+# The Python process must keep listening only on 127.0.0.1:8000.
+{$AI_COMPASS_DOMAIN} {
+    encode gzip
+    reverse_proxy 127.0.0.1:8000 {
+        header_up X-Forwarded-For {remote_host}
+        header_up X-Forwarded-Proto {scheme}
+    }
+}

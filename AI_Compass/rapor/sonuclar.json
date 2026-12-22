@@ -1,0 +1,57 @@
+{
+  "time": "2026-12-22T20:31:48.707Z",
+  "browser": "151.0.7922.34",
+  "playwright": "1.62.1",
+  "node": "v24.22.1",
+  "rows": [
+    {
+      "id": "T1",
+      "title": "Chat GPT araması",
+      "expected": "ChatGPT",
+      "actual": "ChatGPT",
+      "ok": true
+    },
+    {
+      "id": "T2",
+      "title": "Geçersiz arama",
+      "expected": "0 kart ve temizleme",
+      "actual": "0 kart ve temizleme",
+      "ok": true
+    },
+    {
+      "id": "T3",
+      "title": "Yenileme sonrası ChatGPT",
+      "expected": "Favoride",
+      "actual": "Favoride",
+      "ok": true
+    },
+    {
+      "id": "T4",
+      "title": "Beşinci aracı ekleme",
+      "expected": "4 seçim ve uyarı",
+      "actual": "4 seçim ve uyarı",
+      "ok": true
+    },
+    {
+      "id": "T5",
+      "title": "Karşılaştırma tablosu",
+      "expected": "4 ad eşleşti",
+      "actual": "4 ad eşleşti",
+      "ok": true
+    },
+    {
+      "id": "T6",
+      "title": "Mobil dil değişimi",
+      "expected": "en ve Search",
+      "actual": "en ve Search",
+      "ok": true
+    },
+    {
+      "id": "T7",
+      "title": "Mobil Claude araması",
+      "expected": "Claude",
+      "actual": "Claude",
+      "ok": true
+    }
+  ]
+}

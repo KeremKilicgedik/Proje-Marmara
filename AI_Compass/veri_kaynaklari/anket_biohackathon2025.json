@@ -1,0 +1,47 @@
+{
+  "source": {
+    "name": "Sriwichai et al. · BioHackathon 2025",
+    "url": "https://doi.org/10.5524/102783",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "attribution": "Sriwichai N, Feriau L, Tongyoo P, Noda Y, Gyoji H, Noisagul P, Goto S, Steinberg D, Wangsanuwat C (2026), GigaScience Database",
+  "source_sha256": "5336fd1a5944761bbdae89caba6db09b7cd0a21800c2b8baf07d964dd0d25617",
+  "retrieved": "2026-12-06",
+  "records": {
+    "AI-173": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "biohackathon2025",
+      "source": "Sriwichai et al. · BioHackathon 2025",
+      "question_id": "ai_tools_used",
+      "survey_label": "Sora",
+      "total_responses": 77,
+      "heading": [
+        "2025 anketinde Sora’yı bildirenler",
+        "Respondents naming Sora in 2025"
+      ],
+      "column": [
+        "Yanıt",
+        "Response"
+      ],
+      "context": [
+        "Japonya’daki BioHackathon katılımcıları ve topluluk üyeleri arasında başlıca yapay zekâ araçlarını listeleyenler.",
+        "BioHackathon participants and community members who listed their main AI tools in the Japan survey."
+      ],
+      "note": [
+        "Toplam 105 anketin 77’sinde araç adı alanı doluydu. Sora bir yanıtta geçti.",
+        "Of 105 survey records, 77 had a nonempty tool list. Sora appeared in one response."
+      ],
+      "results": [
+        {
+          "label": "Sora",
+          "label_tr": "Sora adını verdi",
+          "label_en": "Named Sora",
+          "count": 1,
+          "percentage": 1.3
+        }
+      ]
+    }
+  }
+}

@@ -1,3 +1,5 @@
+> Önceki sürümün arşiv belgesi. [Güncel 237 araçlık sürüm](README.md)
+
 # Kullanım Atlası için ara değerlendirme sunumu
 
 Bu notlar 2 Kasım 2026’daki ara değerlendirme için hazırlandı. Aşağıdaki görevler, prova planı ve kontrol sonuçları o döneme ait. Finaldeki görevler için [güncel iş listesine](final-takip.md) bakabilirsiniz.

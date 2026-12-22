@@ -1,0 +1,95 @@
+{
+  "source": {
+    "name": "Kaggle ML & Data Science Survey 2018",
+    "url": "https://www.kaggle.com/datasets/kaggle/kaggle-survey-2018",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "records": {
+    "AI-047": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "kaggle2018",
+      "source": "Kaggle ML & Data Science Survey 2018",
+      "question_id": "Q28_Part_16",
+      "survey_label": "DataRobot",
+      "total_responses": 10886,
+      "results": [
+        {
+          "label": "DataRobot seçti",
+          "label_tr": "DataRobot seçti",
+          "label_en": "Selected DataRobot",
+          "count": 250,
+          "percentage": 2.3
+        },
+        {
+          "label": "Diğer yanıtlar",
+          "label_tr": "Diğer yanıtlar",
+          "label_en": "Other responses",
+          "count": 10636,
+          "percentage": 97.7
+        }
+      ],
+      "heading": [
+        "2018 anketinde işte ve okulda kullanım",
+        "Use at work or school in the 2018 survey"
+      ],
+      "column": [
+        "Yanıt",
+        "Response"
+      ],
+      "context": [
+        "Son beş yılda kullanılan makine öğrenmesi ürünleri sorusuna yanıt verenler.",
+        "Respondents who answered the question about ML products used in the previous five years."
+      ],
+      "note": [
+        "Bu sonuç 2018 anketine aittir.",
+        "Historical results from the 2018 survey."
+      ]
+    },
+    "AI-079": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "kaggle2018",
+      "source": "Kaggle ML & Data Science Survey 2018",
+      "question_id": "Q28_Part_17",
+      "survey_label": "H20 Driverless AI",
+      "total_responses": 10886,
+      "results": [
+        {
+          "label": "Driverless AI seçti",
+          "label_tr": "Driverless AI seçti",
+          "label_en": "Selected Driverless AI",
+          "count": 283,
+          "percentage": 2.6
+        },
+        {
+          "label": "Diğer yanıtlar",
+          "label_tr": "Diğer yanıtlar",
+          "label_en": "Other responses",
+          "count": 10603,
+          "percentage": 97.4
+        }
+      ],
+      "heading": [
+        "H2O.ai Driverless AI · 2018 anketi",
+        "H2O.ai Driverless AI · 2018 survey"
+      ],
+      "column": [
+        "Yanıt",
+        "Response"
+      ],
+      "context": [
+        "Kaggle katılımcılarına son beş yılda işte veya okulda kullandıkları ürünler soruldu. Burada H2O.ai ürünlerinden yalnızca Driverless AI seçeneği ölçülüyor.",
+        "Kaggle asked about products used at school or work over the past five years. The option measured here is specifically Driverless AI."
+      ],
+      "note": [
+        "Bu sonuç 2018 anketine aittir.",
+        "Historical results from the 2018 survey."
+      ]
+    }
+  },
+  "attribution": "Kaggle",
+  "source_sha256": "a3dba02a0644b657f69084c937dffdb924c8999961bdbe559dcd69f861e15459",
+  "retrieved": "2026-12-06"
+}

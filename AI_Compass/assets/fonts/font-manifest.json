@@ -1,0 +1,18 @@
+{
+  "family": "Manrope",
+  "license": "SIL Open Font License 1.1",
+  "files": [
+    {
+      "file": "Manrope-Regular.woff",
+      "weight": 400,
+      "bytes": 42476,
+      "sha256": "1e00461feae5ebbcce8bdcdb0afe15e0efaa5526d1f7a13070e2568f7fc9a4b6"
+    },
+    {
+      "file": "Manrope-Bold.woff",
+      "weight": 700,
+      "bytes": 42516,
+      "sha256": "f15979bfef9f5c5997bdd5f644fe3fa20c7fd23c3ff0e5f7cd02d3a98e303f1e"
+    }
+  ]
+}

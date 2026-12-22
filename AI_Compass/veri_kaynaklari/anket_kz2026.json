@@ -1,0 +1,54 @@
+{
+  "source": {
+    "name": "Sultanbayeva et al. (2026) · Table 1",
+    "url": "https://doi.org/10.3389/feduc.2026.1956463.s001",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "records": {
+    "AI-027": {
+      "metric": "measured_table",
+      "scope": "individual",
+      "source_id": "kz2026",
+      "source": "Sultanbayeva et al. (2026) · Table 1",
+      "question_id": "Question 6",
+      "survey_label": "CapCut",
+      "total_responses": 69,
+      "results": [
+        {
+          "label": "CapCut adını verdi",
+          "label_tr": "CapCut adını verdi",
+          "label_en": "Named CapCut",
+          "count": 21,
+          "percentage": 30.43
+        },
+        {
+          "label": "Diğer yanıtlar",
+          "label_tr": "Diğer yanıtlar",
+          "label_en": "Other responses",
+          "count": 48,
+          "percentage": 69.57
+        }
+      ],
+      "heading": [
+        "Hangi araçları kullandıklarını bildirdiler?",
+        "Which tools did they report using?"
+      ],
+      "column": [
+        "Yanıt",
+        "Response"
+      ],
+      "context": [
+        "Kazakistan’daki pilot çalışmada sınıf öğretmeni adaylarının araç listeleri.",
+        "Tool lists reported by pre-service primary school teachers in the Kazakhstan pilot study."
+      ],
+      "note": [
+        "İki “CapCat” yazımı CapCut olarak kodlandı. Yayımlanan Şekil 4 ile aynı sayı elde edildi.",
+        "Two “CapCat” spellings were counted as CapCut, reproducing the published Figure 4."
+      ]
+    }
+  },
+  "attribution": "Lyaila Sultanbayeva, Meiramgul Yessengulova, Gulshat Bakhtiyarova, Serkan Düzgün, Sara Mussina, Bagdat Arystanbekova",
+  "source_sha256": "8c9bc6b70696b2ed66ad2e4595d2cd29f5c67efaacf297ccc32c5fc235c53b19",
+  "retrieved": "2026-12-06"
+}

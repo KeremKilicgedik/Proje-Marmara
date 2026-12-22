@@ -1,3 +1,5 @@
+> Önceki sürümün arşiv belgesi. [Güncel 237 araçlık sürüm](README.md)
+
 # Kullanım Atlası’nda kullandığımız veri ve yöntem
 
 Bu çalışma, anket prototipindeki karşılaştırmaların dayanağıdır. Final uygulamasındaki araç önerilerinin tasarımı [ayrı belgede](final-tasarim.md) yer alıyor.

@@ -1,3 +1,5 @@
+> Önceki sürümün arşiv belgesi. [Güncel 237 araçlık sürüm](README.md)
+
 # Kullanım Atlası anketinin tasarımı
 
 Bu belge ilk anket prototipinin nasıl çalıştığını anlatır. Araç kataloğunun diyagramları [final tasarımında](final-tasarim.md) yer alıyor.

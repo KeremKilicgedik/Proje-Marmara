@@ -1,0 +1,246 @@
+{
+  "registry_url": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/db/models.json",
+  "registry_generated": "2026-12-22T00:46:34Z",
+  "registry_sha256": "576380b3372dadb3f9c8cd2585d9d3bb1ac0da06848e1eaa9a065dc422b32fdb",
+  "models": {
+    "en-tr": {
+      "architecture": "tiny",
+      "releaseStatus": "Release",
+      "sourceLanguage": "en",
+      "targetLanguage": "tr",
+      "files": {
+        "lexicalShortlist": {
+          "path": "models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/lex.50.50.entr.s2t.bin.gz"
+        },
+        "model": {
+          "path": "models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/model.entr.intgemm.alphas.bin.gz",
+          "uncompressedSize": 17141051,
+          "uncompressedHash": "ea3cd4ee09de190df265c78d84260e277a9a8a3ddff05eb55d72afe7fc0fdbf4"
+        },
+        "vocab": {
+          "path": "models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/vocab.entr.spm.gz"
+        }
+      },
+      "modelStatistics": {
+        "parameters": 16907062,
+        "encoderParameters": 6314532,
+        "decoderParameters": 2400528
+      },
+      "metrics": {
+        "flores200-plus": {
+          "bleu": 30.2077,
+          "chrf": 62.2023,
+          "chrfpp": 58.6562,
+          "comet22": 0.875,
+          "llm-ref": 4.4,
+          "metricx24-qe": 4.1835,
+          "metricx24": 4.3359,
+          "spbleu": 41.2647
+        }
+      }
+    },
+    "tr-en": {
+      "architecture": "tiny",
+      "releaseStatus": "Release",
+      "sourceLanguage": "tr",
+      "targetLanguage": "en",
+      "files": {
+        "lexicalShortlist": {
+          "path": "models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/lex.50.50.tren.s2t.bin.gz"
+        },
+        "model": {
+          "path": "models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/model.tren.intgemm.alphas.bin.gz",
+          "uncompressedSize": 17140836,
+          "uncompressedHash": "bd18594ac5a7f1d9997e7ea5bd80272082219cf8b1ce604766e4f207eb86abbf"
+        },
+        "vocab": {
+          "path": "models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/vocab.tren.spm.gz"
+        }
+      },
+      "modelStatistics": {
+        "parameters": 16907062,
+        "encoderParameters": 6314532,
+        "decoderParameters": 2400528
+      },
+      "metrics": {
+        "flores200-plus": {
+          "bleu": 33.1955,
+          "chrf": 60.8425,
+          "chrfpp": 58.8503,
+          "comet22": 0.8656,
+          "llm-ref": 4.262,
+          "metricx24-qe": 3.3381,
+          "metricx24": 3.3868,
+          "spbleu": 37.29
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "pair": "en-tr",
+      "kind": "lexicalShortlist",
+      "url": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/lex.50.50.entr.s2t.bin.gz",
+      "compressed_path": "assets/translation/en-tr/lex.50.50.entr.s2t.bin.gz",
+      "compressed_bytes": 1546258,
+      "uncompressed_bytes": 3261300,
+      "sha256_compressed": "cf74d4edec0b51affd30a43e6bd2c2274bf4ce7fd54c24fd293db2c5c4bf043d",
+      "sha256_uncompressed": "3aba0be842bd4c192659c781e6fdce8eb9b2b1fff29a40d22f75da369d59f46f",
+      "expected_uncompressed_sha256": null,
+      "registry_hash_verified": false,
+      "download_seconds": 4.843,
+      "mozilla_remote_settings_verified": true,
+      "mozilla_record_id": "d1d92bcb-5391-4344-9e25-2eb72de67d7b",
+      "mozilla_model_version": "1.0",
+      "uncompressed_filename": "lex.50.50.entr.s2t.bin"
+    },
+    {
+      "pair": "en-tr",
+      "kind": "model",
+      "url": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/model.entr.intgemm.alphas.bin.gz",
+      "compressed_path": "assets/translation/en-tr/model.entr.intgemm.alphas.bin.gz",
+      "compressed_bytes": 13159314,
+      "uncompressed_bytes": 17141051,
+      "sha256_compressed": "52d10136b1a4804879989aa9ee146e83ced75aa0ce2d371b4e582473ed6b9020",
+      "sha256_uncompressed": "ea3cd4ee09de190df265c78d84260e277a9a8a3ddff05eb55d72afe7fc0fdbf4",
+      "expected_uncompressed_sha256": "ea3cd4ee09de190df265c78d84260e277a9a8a3ddff05eb55d72afe7fc0fdbf4",
+      "registry_hash_verified": true,
+      "download_seconds": 5.995,
+      "mozilla_remote_settings_verified": true,
+      "mozilla_record_id": "93457478-c2f7-4ace-ae2d-f0b078b96d40",
+      "mozilla_model_version": "1.0",
+      "uncompressed_filename": "model.entr.intgemm.alphas.bin"
+    },
+    {
+      "pair": "en-tr",
+      "kind": "vocab",
+      "url": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/en-tr/spring-2024_LiFGeNrEQpKdNlziG2qP_A/exported/vocab.entr.spm.gz",
+      "compressed_path": "assets/translation/en-tr/vocab.entr.spm.gz",
+      "compressed_bytes": 395473,
+      "uncompressed_bytes": 798793,
+      "sha256_compressed": "01e55973e65a34c5efbdce3968857d4e53998b4bef131c5125a19f8e44d8f87c",
+      "sha256_uncompressed": "a220363d60391f7ce3df8ec9785424dbc00c24d5786d1a4308cf8ca3ed3385c2",
+      "expected_uncompressed_sha256": null,
+      "registry_hash_verified": false,
+      "download_seconds": 4.65,
+      "mozilla_remote_settings_verified": true,
+      "mozilla_record_id": "c0f83a9d-8522-4e7f-a610-3b8d7799dec2",
+      "mozilla_model_version": "1.0",
+      "uncompressed_filename": "vocab.entr.spm"
+    },
+    {
+      "pair": "tr-en",
+      "kind": "lexicalShortlist",
+      "url": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/lex.50.50.tren.s2t.bin.gz",
+      "compressed_path": "assets/translation/tr-en/lex.50.50.tren.s2t.bin.gz",
+      "compressed_bytes": 2470683,
+      "uncompressed_bytes": 4662492,
+      "sha256_compressed": "e06304247fc4dfd55fcab21bfc9656a28f81fcf8efb2ccb0a5796b296bfeac1b",
+      "sha256_uncompressed": "d3374ab5267a73ee1aa1d926a298bd349426835f40856991ee959bc5cd4f9fce",
+      "expected_uncompressed_sha256": null,
+      "registry_hash_verified": false,
+      "download_seconds": 3.929,
+      "mozilla_remote_settings_verified": true,
+      "mozilla_record_id": "a9684237-67b9-43d1-9be5-2e1c2de7d3e9",
+      "mozilla_model_version": "1.0",
+      "uncompressed_filename": "lex.50.50.tren.s2t.bin"
+    },
+    {
+      "pair": "tr-en",
+      "kind": "model",
+      "url": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/model.tren.intgemm.alphas.bin.gz",
+      "compressed_path": "assets/translation/tr-en/model.tren.intgemm.alphas.bin.gz",
+      "compressed_bytes": 12362908,
+      "uncompressed_bytes": 17140836,
+      "sha256_compressed": "0939c2d12325a2f80a92d3c3ddaf718510837d03ee59303aa963b179368ec68a",
+      "sha256_uncompressed": "bd18594ac5a7f1d9997e7ea5bd80272082219cf8b1ce604766e4f207eb86abbf",
+      "expected_uncompressed_sha256": "bd18594ac5a7f1d9997e7ea5bd80272082219cf8b1ce604766e4f207eb86abbf",
+      "registry_hash_verified": true,
+      "download_seconds": 4.767,
+      "mozilla_remote_settings_verified": true,
+      "mozilla_record_id": "9c403955-b977-4354-9e8c-f843212c8a9f",
+      "mozilla_model_version": "1.0",
+      "uncompressed_filename": "model.tren.intgemm.alphas.bin"
+    },
+    {
+      "pair": "tr-en",
+      "kind": "vocab",
+      "url": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/tr-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported/vocab.tren.spm.gz",
+      "compressed_path": "assets/translation/tr-en/vocab.tren.spm.gz",
+      "compressed_bytes": 409060,
+      "uncompressed_bytes": 811353,
+      "sha256_compressed": "dfa22c3d15a6bdfb7765edc9e42c77daff8597a9ebe088fe886094ff0baeaef1",
+      "sha256_uncompressed": "ed328e589a3ccd70fd3ce7773fc3c01d8b7b18c687464cacf17fd40a8c0daadd",
+      "expected_uncompressed_sha256": null,
+      "registry_hash_verified": false,
+      "download_seconds": 2.253,
+      "mozilla_remote_settings_verified": true,
+      "mozilla_record_id": "1859e7a1-dc43-4748-93a6-de27f23df681",
+      "mozilla_model_version": "1.0",
+      "uncompressed_filename": "vocab.tren.spm"
+    }
+  ],
+  "total_compressed_bytes": 30343696,
+  "total_uncompressed_bytes": 43815825,
+  "remote_settings_url": "https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records",
+  "remote_settings_sha256": "d004e5e1cf8f8bba405c0964e3ebe21396b9523fee5296045cd6249ad3874db4",
+  "all_six_files_verified": true,
+  "license": "MPL-2.0",
+  "license_file": "assets/translation/LICENSE-MPL-2.0.txt",
+  "license_assertion_source": "https://raw.githubusercontent.com/mozilla/translations/main/README.md",
+  "runtime": {
+    "package": "@browsermt/bergamot-translator",
+    "version": "0.4.9",
+    "gitHead": "8cc5d0495479c9ec56eafafd6bcd7fb5b929ca98",
+    "license": "MPL-2.0",
+    "source": "https://github.com/browsermt/bergamot-translator/tree/8cc5d0495479c9ec56eafafd6bcd7fb5b929ca98",
+    "npm_metadata": "https://registry.npmjs.org/@browsermt%2fbergamot-translator/0.4.9",
+    "files": [
+      {
+        "path": "assets/translation/bergamot-wrapper.js",
+        "upstream_filename": "translator-worker.js",
+        "bytes": 16529,
+        "sha256": "2895f5e08bd916da058334ea4e12b4b9f7ec54a138855071ba908975620fe02e",
+        "upstream_sha256": "90257af9ee0758983501bdce77ca7ec168cd7360d4689298c20a81b0251d6b62",
+        "modified": true,
+        "gzip": false
+      },
+      {
+        "path": "assets/translation/bergamot-glue.js",
+        "upstream_filename": "bergamot-translator-worker.js",
+        "bytes": 80474,
+        "sha256": "748b2418418a2ffc6e70721aeb10098d8e6fb589ea156b91f4ae8bc3490d8f7a",
+        "upstream_sha256": "748b2418418a2ffc6e70721aeb10098d8e6fb589ea156b91f4ae8bc3490d8f7a",
+        "modified": false,
+        "gzip": false
+      },
+      {
+        "path": "assets/translation/engine.wasm.gz",
+        "upstream_filename": "bergamot-translator-worker.wasm",
+        "bytes": 1816003,
+        "sha256": "0fdfba376b852a60f8c2e01d257608c7432750e264e2df33e38fbabf1a9633c0",
+        "upstream_sha256": "95a2b58dd6773bf1b3f345d71f9149928b9f75f4ec9c9064c0b3e42c298671b2",
+        "modified": false,
+        "gzip": true
+      }
+    ]
+  },
+  "language_detection": {
+    "package": "tinyld",
+    "version": "1.3.4",
+    "license": "MIT",
+    "license_file": "assets/translation/LICENSE-TINYLD.txt",
+    "source": "https://github.com/komodojp/tinyld",
+    "npm_metadata": "https://registry.npmjs.org/tinyld/1.3.4",
+    "path": "assets/translation/language-detector.js",
+    "sha256": "704bf5a92d6159afcb0c9188dc7a2cb185bc2cf07edbd6a51e70fc728913f730",
+    "modified": true
+  },
+  "local_integration": {
+    "client": "assets/translation/client.js",
+    "worker": "assets/translation/worker.js",
+    "translation_provider": "Bergamot local",
+    "comment_text_sent_to_external_provider": false,
+    "evidence": "tests/evidence/local_engine_results.json"
+  }
+}

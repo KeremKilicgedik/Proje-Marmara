@@ -1,0 +1,45 @@
+catalog.py exit=0
+validated
+comment_policy_api.py exit=0
+PASS: Blocked create/edit requests are rejected before storage without approval queue
+PASS: Benign words, ordinary criticism and empty comments remain accepted without approval queue
+PASS: Historical blocked comments stay stored and owner-editable while hidden publicly without approval queue
+PASS: Blocked create/edit requests are rejected before storage with approval enabled
+PASS: Benign words, ordinary criticism and empty comments remain accepted with approval enabled
+PASS: Historical blocked comments stay stored and owner-editable while hidden publicly with approval enabled
+PASS: 6 groups; direct API only; zero translation-provider requests
+comment_policy_parity.py exit=0
+PASS 1392 actual JS/Python policy cases; no DOM, init, browser or network
+review_persistence.cjs exit=0
+PASS: TR/EN and multiline comment round trips, hidden use-case ratings, edit persistence and non-destructive length validation.
+reviews_api.py exit=0
+PASS ownership, stable IDs, validation, request framing, malformed targets, timeout, origin and private-file protection
+PASS owner/IP/read limits, Retry-After, spoofed forwarding ignored, bounded identity cache
+PASS legacy migration, pending/approved/rejected visibility, local moderation, online backup integrity
+PASS explicitly trusted loopback proxy and fixed public origin
+ALL COMMUNITY API CHECKS PASSED
+translation_api.py exit=0
+PASS Explicit provider configuration and disabled default
+PASS Review-bound access, LF normalization, cache and no database mutation
+PASS Provider failures stay structured and non-destructive
+PASS Independent translation quotas, bounded cache/concurrency and provider timeout
+ALL TRANSLATION API CHECKS PASSED; no external provider calls
+translation_direction_api.py exit=0
+PASS TR→EN and EN→TR use detected source, including a wrong same-language hint
+PASS Direction validation preserves access, content checks and cached-record validation
+PASS Unknown source, identical output and contradictory retry return needs-language without fake success
+PASS A failed or blocked corrective translation never exposes the intermediate result
+PASS Omitted direction keeps fixed-target compatibility for manual language choice
+PASS One direction request keeps existing quota, with at most two provider calls
+ALL TRANSLATION DIRECTION CHECKS PASSED; no external provider calls
+translation_runtime_regression.cjs exit=0
+{
+  "status": "passed",
+  "detectionCases": 19,
+  "lifecycle": {
+    "created": 2,
+    "terminated": 2,
+    "translationRequests": 2
+  },
+  "scope": "Real TinyLD detection and controlled lifecycle only; no translation quality fixture."
+}
