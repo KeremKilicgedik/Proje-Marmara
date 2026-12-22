@@ -28,11 +28,11 @@ def build():
         if asset.startswith(('data:', '#')):
             return match.group(0)
         path=(ROOT/asset).resolve()
-        if not asset.startswith('assets/fonts/') or not path.is_relative_to((ROOT/'assets/fonts').resolve()) or not path.is_file():
+        if not any(asset.startswith(d+'/') and path.is_relative_to((ROOT/d).resolve()) for d in ('assets/fonts','assets/intro')) or not path.is_file():
             raise ValueError(f'Missing or nonlocal CSS asset: {asset}')
-        mime={'.woff':'font/woff','.woff2':'font/woff2'}.get(path.suffix.lower())
+        mime={'.woff':'font/woff','.woff2':'font/woff2','.webp':'image/webp'}.get(path.suffix.lower())
         if not mime:
-            raise ValueError(f'Unsupported font format: {asset}')
+            raise ValueError(f'Unsupported CSS asset format: {asset}')
         return 'url("data:'+mime+';base64,'+base64.b64encode(path.read_bytes()).decode('ascii')+'")'
     css=re.sub(r'''url\(\s*(["']?)([^\s)"']+)\1\s*\)''',css_asset,css,flags=re.I)
     app=re.sub(r'</script',r'<\\/script',(ROOT/'app.js').read_text(encoding='utf-8'),flags=re.I)

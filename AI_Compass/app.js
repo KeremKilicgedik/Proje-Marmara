@@ -1806,9 +1806,10 @@ async function syncReviews(){
 
 async function loadCommunity(){const version=++communityVersion;await syncReviews();if(page==='community'&&version===communityVersion)refreshRanks()}
 
-const preview = Boolean(window.AI_COMPASS_PREVIEW);
+// GitHub Pages serves the JSON files but has no shared review API.
+const preview = Boolean(window.AI_COMPASS_PREVIEW) || window.location?.hostname?.endsWith('.github.io') === true;
 async function api(path) {
-  if (preview) return {'data.json':window.AI_COMPASS_DATA,'statistics.json':window.AI_COMPASS_STATS,'comment_policy.json':window.AI_COMPASS_COMMENT_POLICY}[path];
+  if (window.AI_COMPASS_PREVIEW) return {'data.json':window.AI_COMPASS_DATA,'statistics.json':window.AI_COMPASS_STATS,'comment_policy.json':window.AI_COMPASS_COMMENT_POLICY}[path];
   const response = await fetch(path, {cache:'no-store'});
   if (!response.ok) throw Error('HTTP '+response.status);
   return response.json();

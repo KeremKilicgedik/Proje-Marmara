@@ -142,6 +142,11 @@ if PUBLIC_ORIGIN and not normalized_origin(PUBLIC_ORIGIN):
     raise ValueError("AI_COMPASS_PUBLIC_ORIGIN must be an http(s) origin without a path")
 
 
+class CompassServer(ThreadingHTTPServer):
+    # Allow simultaneous font, image and catalogue requests during startup.
+    request_queue_size = 64
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
@@ -335,7 +340,11 @@ class Handler(SimpleHTTPRequestHandler):
             self.send_header("Vary", "Accept-Encoding")
             self.send_header("Content-Length", str(len(payload)))
             self.end_headers()
-            self.wfile.write(payload)
+            try:
+                for offset in range(0, len(payload), 32768):
+                    self.wfile.write(payload[offset:offset + 32768])
+            except (BrokenPipeError, ConnectionResetError, socket.timeout):
+                self.close_connection = True
             return
         return super().do_GET()
 
@@ -416,7 +425,7 @@ if __name__ == "__main__":
     initialize()
     port = int(os.environ.get("PORT", os.environ.get("AI_COMPASS_PORT", "8000")))
     host = os.environ.get("AI_COMPASS_HOST", "127.0.0.1")
-    with ThreadingHTTPServer((host, port), Handler) as server:
+    with CompassServer((host, port), Handler) as server:
         print(f"AI Compass: http://{host}:{port}", flush=True)
         server.serve_forever()
 
