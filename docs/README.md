@@ -1,8 +1,14 @@
-# AI Compass belgeleri
+# AI Compass’ı nasıl geliştirdik?
 
-- [Çalıştırma ve test komutları](../AI_Compass/README.md)
-- [Kullanım senaryoları, sınıf ve etkinlik modeli](../AI_Compass/docs/UML.md)
-- [Test tablosu, kanıtlar ve açık işler](final-takip.md)
-- [Veri kaynakları ve lisanslar](../AI_Compass/DATA_SOURCES.md)
+Örneğin aynı işi yapan iki araçtan birini seçerken önce hangi özelliklere bakarız? Kullanım anketleri bu kararda bize ne kadar yardımcı olabilir? Bu klasörde tasarımı yaparken aldığımız kararları ve sonuçları nasıl kontrol ettiğimizi anlattık.
 
-Önceki anket prototipi ve öneri sistemi belgeleri tarihsel tasarımı gösterir. 237 araçlık sürümde ayrı akıllı öneri sekmesi bulunmaz. [Önceki belgeler](https://github.com/KeremKilicgedik/Proje-Marmara/tree/79d06a2c6d812289e7e50ed56e4aefe92b1573d5/docs).
+| Merak ettiğiniz konu | İlgili belge |
+| --- | --- |
+| Kullanıcı sitede neler yapabilir? | [Gereksinimler ve kabul ölçütleri](gereksinim-analizi.md) |
+| Arayüz, veriler ve sunucu nasıl çalışıyor? | [Uygulama mimarisi ve UML diyagramları](tasarim.md) |
+| Anket sonuçlarını nasıl yorumladık? | [Veri kaynakları ve yöntem](veri-ve-yontem.md) |
+| Hangi işlemleri denedik? | [Test sonuçları ve ekran görüntüleri](final-takip.md) |
+| Bir değişiklikten sonra neleri kontrol ediyoruz? | [Sürüm hazırlığı](final-tasarim.md) |
+| Sunumda hangi adımları izleyebiliriz? | [Sunum rehberi](sunum-rehberi.md) |
+
+[Uygulamayı açın](https://keremkilicgedik.github.io/Proje-Marmara/AI_Compass/) · [Kurulum adımları](../AI_Compass/README.md) · [Önceki çalışmalar](../arsiv/KAPSAM.md)

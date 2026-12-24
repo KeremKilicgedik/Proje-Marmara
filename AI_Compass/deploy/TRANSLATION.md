@@ -1,18 +1,18 @@
-# Varsayılan yerel yorum çevirisi
+# Yorumları nasıl çeviriyoruz?
 
-AI Compass'ın çeviri düğmesi, projeye eklenmiş **Bergamot WASM motorunu ve gerçek Mozilla Türkçe/İngilizce modellerini** kullanır. Ek çeviri servisi kurulumu, hesap, API anahtarı veya tarayıcının deneysel çeviri özelliği gerekmez. `AI_COMPASS_TRANSLATE_URL` ayarlamak varsayılan arayüz için gerekli değildir.
+Bir yorumun altındaki **Çevir** düğmesine bastığınızda tarayıcı Bergamot WASM motorunu ve Mozilla’nın Türkçe ve İngilizce modellerini kullanır. Bu işlem için hesabınızın, API anahtarınızın veya ayrı bir çeviri servisinizin olması gerekmez. `AI_COMPASS_TRANSLATE_URL` ayarını boş bırakabilirsiniz.
 
-Yorum çeviri için başka bir sağlayıcıya gönderilmez. Çeviri işlemi kullanıcının tarayıcısında, ayrı bir worker içinde yapılır. Web sitesi kullanımında motor/model dosyaları aynı sitedeki `assets/translation/` klasöründen okunur. İlk çeviride ilgili model açılıp yüklenir; sonraki işlemler aynı worker'dan yararlanır. İş kalmadığında worker 120 saniye sonra kapatılır.
+Çeviri sırasında yorum metnini başka bir sağlayıcıya göndermiyoruz. Tarayıcı motoru ve modeli ilk kullanımda aynı sitedeki `assets/translation/` klasöründen yükler. Çeviri ayrı bir işlemde yürür. Bu işlem 120 saniye boyunca yeni bir istek gelmezse kapanır.
 
-## Yön ve kullanım
+## Çeviri yönü nasıl seçiliyor?
 
-“Çevir” düğmesi yorumun kaynak dilini yerel olarak belirler:
+Önce yorumun hangi dilde yazıldığını belirliyoruz.
 
 - Türkçe yorum **İngilizceye** çevrilir.
 - İngilizce yorum **Türkçeye** çevrilir.
 - Kısa veya belirsiz bir metnin dili belirlenemezse kullanıcı kaynak dili seçer.
 
-Arayüz dilinin Türkçe veya İngilizce olması bu yönü değiştirmez. Çeviri tamamlanana kadar özgün metin korunur; kullanıcı “Orijinali göster” ile geri dönebilir. Çeviri yorumun kayıtlı metnini, puanını veya tarihini değiştirmez. Genel yorum ve kullanım alanı yorumları aynı çeviri davranışını kullanır.
+Arayüzün dili çevirinin yönünü belirlemez. **Orijinali göster** düğmesiyle ilk metne dönebilirsiniz. Yorumun kayıtlı metni, puanı ve tarihi değişmez. Aynı kural kullanım alanına göre yazılan yorumlar için de geçerlidir.
 
 ## Dosyadan önizleme
 
@@ -42,9 +42,9 @@ Bergamot ve Mozilla modelleri **MPL 2.0**, TinyLD **MIT** lisanslıdır. `assets
 
 ## Doğrulama ve kalite
 
-Gerçek modeller, kısa yorumlar, ürün adları/sayılar, çok satırlı yorumlar ve 500 karakter sınırına yakın metinlerle iki yönde çalıştırıldı. **20 gerçek model sonucu** [local_engine_results.json](../tests/evidence/local_engine_results.json) içindedir. Bu kanıt gerçek Node/WASM çıkarımına aittir; tarayıcı entegrasyonunun uçtan uca doğrulaması ayrıdır.
+Kısa cümleler, ürün adları, sayılar, birden fazla satıra yayılan yorumlar ve 500 karaktere yaklaşan metinlerle iki yönü de denedik. [20 örnek çevirinin kaydı](../tests/evidence/local_engine_results.json) Node ve WASM ortamındaki çalışmayı gösteriyor. Tarayıcıdaki işlemleri ayrıca kontrol ettik.
 
-Otomatik çeviri anlam veya kelime seçimi hatası yapabilir. Orijinal metin saklanır ve yeniden gösterilebilir. İlk model yükleme süresi ve bellek kullanımı cihaza göre değişir; bütün cihazlarda aynı süre garanti edilmez.
+Model bağlama göre yanlış bir sözcük seçebilir. Bu yüzden özgün metni de saklıyoruz. İlk yükleme süresi ve bellek kullanımı cihazdan cihaza değişebilir.
 
 ## İsteğe bağlı eski sunucu API'si
 

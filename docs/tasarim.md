@@ -1,19 +1,29 @@
-# Uygulama mimarisi
+# AI Compass nasıl çalışıyor?
 
-Kök giriş sayfası [AI Compass](../AI_Compass/index.html) uygulamasını açar. Arayüzü HTML ve CSS, ekranlar arasındaki geçişleri ve katalog işlemlerini [app.js](../AI_Compass/app.js) yönetir.
+Kullanıcı kataloğu açtığında [uygulama kodu](../AI_Compass/app.js) araçları ve anket sonuçlarını okur. Bu iki kaydı araç kimliği üzerinden eşleştiriyoruz. Böylece anket verisi olmayan bir araç da arama sonuçlarında yer alabiliyor ve diğer araçlarla karşılaştırılabiliyor.
 
-| Ortam | Veri okuma | Değerlendirme |
-|---|---|---|
-| GitHub Pages | Aynı sitedeki JSON dosyaları | Tarayıcı depolaması |
-| ONIZLEME.html | HTML içine gömülü veri ve modeller | Tarayıcı depolaması |
-| Python sunucusu | Yerel dosyalar ve servis istekleri | SQLite ve yorum denetimi |
+Arayüzü HTML ve CSS ile hazırladık. Arama, filtreleme ve karşılaştırma işlemlerini JavaScript ile tarayıcıda yürütüyoruz. Puan ve yorumların nerede tutulacağı ise uygulamanın nasıl açıldığına bağlı.
 
-Tarayıcı, kullanıcı çeviri istediğinde dil algılama ve çeviri bileşenlerini yükler. [Çeviri belgeleri](../AI_Compass/deploy/TRANSLATION.md) model yükleme ve kaynak kayıtlarını açıklar.
+| Çalışma biçimi | Katalog nereden okunur? | Değerlendirmeler nerede saklanır? |
+| --- | --- | --- |
+| GitHub Pages | Sitedeki JSON dosyalarından | Kullanılan tarayıcıda |
+| Çevrimdışı önizleme | ONIZLEME.html içine eklediğimiz verilerden | Kullanılan tarayıcıda |
+| Python sunucusu | Yerel proje dosyalarından | Sunucunun SQLite veritabanında |
 
-## UML
+Yorum çevirisini de tarayıcıda gerçekleştiriyoruz. Kullanıcı **Çevir** düğmesine bastığında ilgili dil modeli yükleniyor. İlk çevirinin biraz uzun sürmesinin nedeni bu. [Dil seçimi ve model yükleme](../AI_Compass/deploy/TRANSLATION.md) bölümünde ayrıntıları anlattık.
 
-- [Kullanım senaryoları](uml/kullanim-senaryosu.pdf) ziyaretçinin başlatabildiği işlemleri gösterir. Kart inceleme ve favori ekleme ayrı işlemlerdir.
-- [Sınıf modeli](uml/sinif.pdf) araç, anket, değerlendirme ve karşılaştırma ilişkilerini gösterir. Anketi olmayan bir araç da karşılaştırmaya katılabilir.
-- [Etkinlik akışı](uml/aktivite.pdf) seçimlerin sayısına göre karşılaştırmanın nasıl ilerlediğini gösterir. Beşinci araç için mevcut seçimlerden biri çıkarılmalıdır.
+## Üç diyagramda karşılaştırma işlemi
 
-[Düzenlenebilir diyagramlar](../AI_Compass/docs/UML.md) · [Veri yöntemi](veri-ve-yontem.md)
+### [Kullanım senaryosu](uml/kullanim-senaryosu.pdf)
+
+Kullanıcı kartı inceleyebilir, aracı favorilerine ekleyebilir veya karşılaştırmaya alabilir. Bu işlemleri birbirinden bağımsız tasarladık. Örneğin bir aracı karşılaştırmak için önce favorilere eklemek gerekmiyor.
+
+### [Sınıf diyagramı](uml/sinif.pdf)
+
+Modelin merkezinde araç kaydı bulunuyor. Her araçla birden fazla anket veya değerlendirme ilişkilendirilebiliyor. Karşılaştırma tablosunda ise kullanıcının seçtiği iki ile dört araç yer alıyor.
+
+### [Etkinlik diyagramı](uml/aktivite.pdf)
+
+İlk seçimden sonra kullanıcı ikinci bir araç ekliyor. Ardından tabloyu açabiliyor veya iki araç daha seçebiliyor. Dört seçimden sonra yeni bir araç eklemek isterse önce mevcut seçimlerden birini çıkarması gerekiyor.
+
+[Diyagramların düzenlenebilir hâli](../AI_Compass/docs/UML.md) · [Veri ve yöntem](veri-ve-yontem.md)

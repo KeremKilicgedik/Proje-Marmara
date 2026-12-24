@@ -1,17 +1,21 @@
-# AI Compass gereksinimleri
+# Kullanıcılar AI Compass ile neler yapabilir?
 
-Bir ziyaretçi araçları araştırırken aramayı daraltabilmeli, aynı ölçütlerle karşılaştırabilmeli ve incelediği araçlara geri dönebilmelidir.
+Bir sunum hazırlamak isteyen kişi, kullanacağı aracın adını henüz bilmiyor olabilir. Bu yüzden katalogda hem araç adına hem de yapılacak işe göre arama yapılabilmesini istedik. Kullanıcı seçenekleri daralttıktan sonra ilgisini çeken araçları karşılaştırabilir ve daha sonra incelemek istediklerini kaydedebilir.
 
-| Kod | İşlem | Kabul ölçütü |
-|---|---|---|
-| F1 | Katalogda ara | Chat GPT sorgusu ChatGPT kartını getirir. Sonuç yoksa temizleme seçeneği görünür. |
-| F2 | Listeyi daralt | Kategori, erişim ve anket filtreleri seçili koşulları birlikte uygular. |
-| F3 | Kartı incele | Açıklama ve özellikler seçili dilde görünür. Eşleşmeyen ankete başka bir ürünün sonuçları atanmaz. |
-| F4 | Karşılaştır | İki ile dört seçim yan yana görünür. Beşinci seçim öncekileri korur ve uyarı verir. |
-| F5 | Favorileri yönet | Araç eklenebilir ve çıkarılabilir. Tarayıcı depolaması etkinse seçim yenilemeden sonra korunur. |
-| F6 | Değerlendir | Kullanıcı puan ve yorumunu kaydedebilir, değiştirebilir veya kaldırabilir. |
-| F7 | Dili değiştir | Arayüz Türkçe ve İngilizce arasında geçer. Yorum çevirisinden özgün metne dönülebilir. |
-| F8 | İstatistikleri incele | Anketin kaynağı, sorusu ve katılımcı kapsamı korunur. |
-| F9 | Görünümü değiştir | Açık ve koyu tema ile mobil ekran düzeni desteklenir. |
+Her işlev için gözlemleyebileceğimiz bir sonuç belirledik. Aşağıdaki tablo, uygulamadan ne beklediğimizi gösteriyor. Hangi adımları gerçekten sınadığımızı [test kayıtlarında](final-takip.md) ayrıca belirttik.
 
-GitHub Pages ve çevrimdışı kullanımda değerlendirmeler cihazda saklanır. Ortak yorumlar için Python sunucusu gerekir. [Test tablosu](final-takip.md) hangi işlemlerin sınandığını gösterir.
+| Kod | Kullanıcının yapmak istediği işlem | Beklediğimiz sonuç |
+| --- | --- | --- |
+| F1 | Adını bildiği bir aracı bulmak | “Chat GPT” yazıldığında ChatGPT kartı gelir. Eşleşme yoksa filtreleri temizleme seçeneği görünür. |
+| F2 | Listeyi daraltmak | Kategori, erişim türü ve anket seçenekleri birlikte uygulanır. |
+| F3 | Bir aracı tanımak | Kartta açıklama ve özellikler seçilen dilde görünür. Yalnızca araçla eşleşen anketler gösterilir. |
+| F4 | Araçları karşılaştırmak | İki ile dört araç aynı tabloda görünür. Beşinci seçimde uygulama uyarı verir ve önceki seçimleri korur. |
+| F5 | Bir araca sonra dönmek | Kullanıcı favori ekleyip kaldırabilir. Tarayıcı kayda izin veriyorsa sayfa yenilendiğinde tercihi korunur. |
+| F6 | Deneyimini paylaşmak | Kullanıcı puan ve yorumunu kaydedebilir, düzenleyebilir veya silebilir. |
+| F7 | Dili değiştirmek | Arayüz Türkçe ve İngilizce arasında geçiş yapar. Çevrilen yorumun özgün metnine dönülebilir. |
+| F8 | Bir anketi incelemek | Kullanıcı sonucun hangi kaynaktan ve sorudan geldiğini, hangi katılımcıları kapsadığını görebilir. |
+| F9 | Görünümü ayarlamak | Açık ve koyu tema seçenekleri hem dar hem geniş ekranlarda kullanılabilir. |
+
+## Bir yorum kimlere görünür?
+
+Canlı sitede ve çevrimdışı sürümde yorumlar kullanılan tarayıcıda kalır. Ortak değerlendirmeler için Python sunucusunu kullanıyoruz. Bu ayrım, iki farklı cihazda aynı yorumu ararken önem taşır.

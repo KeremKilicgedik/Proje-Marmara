@@ -1,8 +1,8 @@
 # İsteğe bağlı LibreTranslate API bağlantısı
 
-> Bu belge önceki isteğe bağlı sunucu bağlantısını açıklar. Güncel varsayılan arayüz paketlenmiş yerel Bergamot motorunu kullanır; bu API'yi çağırmaz. Varsayılan kullanım için [TRANSLATION.md](TRANSLATION.md) belgesini okuyun. Aşağıdaki ayarlar çeviri düğmesinin çalışması için gerekli değildir.
+> Sitedeki **Çevir** düğmesi [tarayıcıdaki Bergamot motorunu](TRANSLATION.md) kullanıyor. Bu sayfada, ayrı bir istemciyle çalışmak isteyenler için koruduğumuz LibreTranslate bağlantısını anlatıyoruz.
 
-AI Compass, sunucuya kaydedilmiş yorumları isteğe bağlı bir LibreTranslate servisiyle çevirebilir. Servis adresi ayarlanmadığında sunucudan hiçbir çeviri sağlayıcısına istek gönderilmez; `/api/reviews` yanıtındaki `config.translation_enabled` değeri `false` olur. Tarayıcının yerel çeviri desteği ve kullanıcının açtığı haricî çeviri bağlantısı ayrı arayüz seçenekleridir.
+İsterseniz sunucuda kayıtlı yorumları bir LibreTranslate servisiyle çevirebilirsiniz. Servis adresini tanımlamazsanız sunucu hiçbir çeviri sağlayıcısına istek göndermez. Bu durumda `/api/reviews` yanıtında `config.translation_enabled` değeri `false` olur.
 
 ## Aynı bilgisayarda servis kurma
 

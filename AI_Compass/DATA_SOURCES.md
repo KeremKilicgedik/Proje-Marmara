@@ -1,6 +1,6 @@
 # Veri ve görsel kaynakları
 
-Katalogda açık lisans kaydı bulunan veri dosyalarından seçilen alanlar birleştirildi, Türkçe ve İngilizce düzenlendi. Değişiklikler AI Compass ekibi için hazırlanmıştır. Uyarlanmış katalog CC BY-SA 4.0 koşullarıyla paylaşılır. Her kaynağın kendi lisans bildirimi korunmalıdır. Stack Overflow türevleri ODbL 1.0 ve DbCL 1.0 kapsamındadır. Kaynak kayıtlarını ve türetilen anket tablolarını dağıtımda tutun.
+Katalog için açık lisans kaydı olan veri dosyalarından ilgili alanları seçtik. Bu alanları bir araya getirip Türkçe ve İngilizce düzenledik. Uyarladığımız kataloğu CC BY-SA 4.0 koşullarıyla paylaşıyoruz. Stack Overflow verilerinden türettiğimiz tablolar için ODbL 1.0 ve DbCL 1.0 koşulları geçerlidir. Kataloğu yeniden paylaşırken kaynak bildirimlerini, veri kayıtlarını ve türetilen anket tablolarını birlikte saklayın.
 
 - https://creativecommons.org/licenses/by-sa/4.0/
 - https://creativecommons.org/licenses/by/4.0/
@@ -9,11 +9,15 @@ Katalogda açık lisans kaydı bulunan veri dosyalarından seçilen alanlar birl
 
 ## Yöntem
 
-Anketler araç kimliğiyle eşleştirildi. Kullanım ve niyet, genel iş akışı, grup ve tek ürün soruları farklı ölçümlerdir. Çoklu seçimlerin toplamı yüzde yüzü aşabilir. Mendeley toplulaştırmaları önceki aktarımdan gelmektedir. Stack Overflow 2026 için 30.903 yanıt ve 56 iş akışı grafiği kontrol edildi. Diğer eski anketler saklanan özetlerden aktarıldı. Pi isim benzerliği nedeniyle eski kodlama ajanı kaydı dışlandı. Pazar sıralamaları ve GitHub popülerlik sayaçları çıkartıldı.
+Anket sonuçlarını araç kimliğine göre eşleştirdik. Bir aracı bugün kullanmakla ileride kullanmak istemek farklı sorulara verilen yanıtlardır. Genel iş akışlarını, ürün gruplarını ve tek bir ürünü ele alan soruları da ayrı değerlendirdik. Birden fazla seçeneğin işaretlenebildiği sorularda yüzdelerin toplamı 100’ü aşabilir.
+
+Stack Overflow 2026 için 30.903 yanıtı ve 56 iş akışı grafiğini kontrol ettik. Mendeley sonuçlarını önceki çalışmadan, diğer eski araştırmaları ise kayıtlı özetlerden aktardık. Ad benzerliği nedeniyle Pi ile eşleşen eski kodlama ajanı kaydını dışarıda bıraktık. Pazar sıralamalarını ve GitHub popülerlik sayaçlarını kaldırdık.
 
 ## Görseller
 
-AI_Compass_87_10.zip paketindeki 237 görsel geri yüklendi. Kaynak kaydına göre 141 site simgesi, 88 ürün logosu ve 8 sağlayıcı logosu kullanılıyor. 174 görselin açık lisansı belgelenmemiştir. Kaynak belirtmek tek başına yeniden dağıtım izni sağlamaz. Dosya bazında kaynak ve lisans LOGO_KAYNAKLARI.json içinde, koleksiyon bildirimleri assets/lisanslar ve veri_kaynaklari/logo_lisanslari içindedir. Koleksiyon lisansları üçüncü taraf marka haklarını devretmez. Manrope yazı tipinin OFL metni assets/fonts klasöründedir. AI_Compass_87_10.zip içindeki beş giriş efektinin özgün WebP içeriği assets/intro klasörüne ayrıldı. Çevrimdışı sürüm bu görselleri HTML içine gömer. Bunlar için ayrı lisans belgesi bulunamadı. Yayın öncesi ekipten köken teyidi gerekir.
+AI_Compass_87_10.zip paketindeki 237 özgün görseli geri yükledik. Kayıtlarda 141 site simgesi, 88 ürün logosu ve 8 sağlayıcı logosu bulunuyor. [Görsel kayıtlarında](LOGO_KAYNAKLARI.json) 174 görselin açık lisans belgesi eksik. Kaynak göstermek tek başına yeniden dağıtım izni sağlamaz. Koleksiyon lisansları da marka haklarını devretmez. Bildirimleri `assets/lisanslar` ve `veri_kaynaklari/logo_lisanslari` klasörlerinde, Manrope yazı tipinin OFL metnini `assets/fonts` içinde saklıyoruz.
+
+Aynı paketteki beş giriş efektini özgün WebP biçiminde `assets/intro` klasörüne aldık. Önizleme oluşturulurken bu görseller HTML dosyasına ekleniyor. Beş efekt için ayrı bir izin belgesi bulamadık. Kaynaklarını ve kullanım koşullarını ekiple doğrulamamız gerekiyor.
 
 ## Kaynak listesi
 

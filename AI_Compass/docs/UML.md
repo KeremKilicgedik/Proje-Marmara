@@ -4,7 +4,7 @@
 
 ## Kullanım senaryoları
 
-Ziyaretçi araç arayabilir, filtreleyebilir ve bir kartı inceleyebilir. Katalogdan en fazla dört araç seçebilir. Ortak değerlendirmelerde kendi yorumunu düzenleyebilir.
+Kullanıcının katalogda bir aracı bulduktan sonra neler yapabileceğini bu diyagramda gösterdik. Örneğin kullanıcı bir kartı favorilerine ekleyebilir, daha sonra başka bir araçla karşılaştırabilir veya kendi yorumunu düzenleyebilir.
 
 ```plantuml
 @startuml
@@ -23,7 +23,7 @@ rectangle "AI Compass" {
 
 ## Sınıflar
 
-Araç kimliği, anket kayıtları ve değerlendirmeleri birbirine bağlar. Karşılaştırma tablosu seçilen araçların özelliklerini yan yana gösterir.
+Anketleri ve kullanıcı değerlendirmelerini araç kimliği üzerinden ilişkilendirdik. Her araç için aynı sayıda anket bulunmadığından bir araçla sıfır, bir veya birden fazla anket eşleşebilir.
 
 ```mermaid
 classDiagram
@@ -54,7 +54,7 @@ classDiagram
 
 ## Karşılaştırma etkinliği
 
-Kullanıcı katalogda en fazla dört araç seçer. En az iki araç seçildiğinde özellikleri yan yana inceleyebilir.
+İkinci aracı seçtiğimizde tabloyu açabilir veya seçime devam edebiliriz. Beşinci bir araç eklemeyi denediğimizde uygulama bizi uyarır ve ilk dört seçimi korur.
 
 ```mermaid
 flowchart TD

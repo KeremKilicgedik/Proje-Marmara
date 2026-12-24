@@ -1,28 +1,18 @@
-# Ortak değerlendirmeler: HTTPS, moderasyon ve yedekleme
+# Ortak yorumları nasıl yönetiyoruz?
 
-Bu dosyalar bir kurulum örneğidir; proje otomatik olarak internette yayımlanmaz.
-Yerel kullanım için `python server.py` yeterlidir. Sunucu varsayılan olarak yalnızca
-`127.0.0.1:8000` adresini dinler. Çevrimdışı önizleme kendi tarayıcı verisini kullanır.
-Python 3.9 veya üzeri gerekir. Bu standart kütüphane sunucusu yerel/pilot kullanım
-içindir; Python belgeleri `http.server` modülünü üretim için önermez. Caddy örneği
-HTTPS ve ters vekil kurulumunu gösterir; uygulamayı tek başına üretime hazır bir
-barındırma hizmetine dönüştürmez. Kaynak:
-[Python http.server](https://docs.python.org/3/library/http.server.html).
+Aynı sunucuya bağlanan kullanıcıların birbirlerinin yorumlarını görebilmesi için Python ve SQLite kullanıyoruz. Tek bilgisayarda denemek için Python 3.10 veya üzeriyle `AI_Compass` klasöründe `python server.py` çalıştırın. Varsayılan adres `127.0.0.1:8000`. Çevrimdışı sürüm ve GitHub Pages kendi tarayıcı kayıtlarını kullanır.
+
+Bu klasördeki ayarlar örnektir. Caddy ile HTTPS ve ters vekil kurulumu yapabilirsiniz. Bu adımlar uygulamayı kendiliğinden yayımlamaz. İnternete açık bir hizmet planlıyorsanız [Python’un http.server uyarılarını](https://docs.python.org/3/library/http.server.html) inceleyin.
 
 ## Otomatik yorum kontrolü
 
-`comment_policy.json`, açık Türkçe/İngilizce küfür ve hakaretler için ortak listedir.
-Tarayıcı ve sunucu aynı normalleştirme ve tam sözcük kurallarını uygular. Bu
-kontrol varsayılan olarak etkindir; aşağıdaki ön onay ayarına bağlı değildir.
-İçerik reddedilirse API `422` ve `code: "comment_blocked"` döndürür. Yeni satır
-eklenmez ve önceki kayıt değiştirilmez. Arayüz taslağı korur.
+Türkçe ve İngilizce ifadeleri `comment_policy.json` dosyasında tutuyoruz. Tarayıcı ve sunucu metni aynı kurallarla düzenler ve tam sözcükleri kontrol eder. Ön onay kapalıyken de bu kontrol çalışır.
 
-Eski uygunsuz kayıtlar silinmez veya SQLite içinde sessizce değiştirilmez. API
-onları kamuya kapatır; yazara düzenleyebilmesi için `comment_blocked: true`
-işaretiyle döndürür. İçerik düzeltildiğinde mevcut ön onay ayarı geçerlidir.
-Sözcük listesi bütün bağlamsal hakaretleri tanımaz; yönetici incelemesi ayrıca
-kullanılabilir. Kurallar değişince önizlemeyi `python onizleme_olustur.py` ile
-yeniden üretin ve sunucuyu yeniden başlatın.
+Bir yorum engellendiğinde API `422` ve `code: "comment_blocked"` döndürür. Yeni kayıt eklenmez, eski kayıt değişmez. Kullanıcı taslağını ekranda düzeltip yeniden gönderebilir.
+
+Eski bir yorum yeni kurallara takılırsa veritabanındaki özgün metni koruruz. API yorumu diğer kullanıcılardan gizler. Yazar kendi kaydını `comment_blocked: true` işaretiyle görür. Düzenlediğinde o sırada geçerli olan ön onay kuralı uygulanır.
+
+Sözcük listesi her ifadenin bağlamını anlayamaz. Gerektiğinde yönetici incelemesini açabilirsiniz. Kuralları değiştirdiğinizde `python onizleme_olustur.py` komutuyla önizlemeyi yenileyin ve sunucuyu yeniden başlatın.
 
 ## İsteğe bağlı ön onay
 
@@ -39,14 +29,11 @@ Linux/macOS:
 AI_COMPASS_MODERATION=1 python server.py
 ```
 
-Bu modda yeni değerlendirmeler ve düzenlemeler `pending` olarak kaydedilir.
-Yalnızca onaylı değerlendirmeler kamuya açıktır. Yazar, aynı tarayıcı anahtarıyla
-kendi bekleyen veya reddedilen kaydını ve varsa moderatör notunu görebilir.
-Eski veritabanındaki değerlendirmeler şema geçişinde `approved` olarak korunur;
-moderatör bunları da listeleyebilir. Yönetici ön onayı varsayılan olarak kapalıdır; otomatik küfür/hakaret kontrolü açıktır.
-Modu sonradan kapatmak bekleyen kayıtları kendiliğinden onaylamaz.
+Ön onayı açtığınızda yeni yorumlar ve düzenlemeler `pending` durumunda bekler. Diğer kullanıcılar yalnızca onaylanmış kayıtları görebilir. Yazar aynı tarayıcı anahtarıyla kendi bekleyen veya reddedilen yorumunu ve varsa yönetici notunu görebilir.
 
-Yönetim yalnızca sunucu bilgisayarındaki komut satırından yapılır:
+Eski veritabanını yeni düzene aktarırken önceki kayıtları `approved` olarak koruyoruz. Yönetici bu kayıtları da listeleyebilir. Ön onay başlangıçta kapalıdır. Daha sonra bu ayarı kapatmak, bekleyen yorumları kendiliğinden onaylamaz.
+
+Yorumları yönetmek için aşağıdaki komutları sunucunun çalıştığı bilgisayarda kullanın.
 
 ```bash
 python scripts/moderate_reviews.py list
@@ -61,10 +48,7 @@ Farklı veritabanı için komutun başında `--db /tam/yol/community.sqlite3` ku
 
 ## Yorum çevirisi
 
-Tarayıcılardan bağımsız satır içi TR/EN çeviri için sunucuya isteğe bağlı
-LibreTranslate servisi bağlanabilir. Kurulum, anahtar yönetimi, ağ ve kota
-sınırları [TRANSLATION.md](TRANSLATION.md) içindedir. Servis ayarlanmadıkça
-sunucu yorum metnini bir dış sağlayıcıya göndermez.
+Yorumları varsayılan olarak [tarayıcıda çeviriyoruz](TRANSLATION.md). Ek bir servis kurmanız gerekmez. Ayrı bir istemci için sunucudaki eski çeviri yolunu kullanacaksanız [LibreTranslate bağlantısı ve sınırları](TRANSLATION_API.md) bölümüne bakın.
 
 ## Varsayılan sınırlar
 
@@ -119,7 +103,7 @@ reddeder. Başlıksız yerel komut satırı istemcileri desteklenir; bu kontrol 
 kimlik doğrulaması yerine geçmez. Tarayıcıdaki anonim anahtarını kaybeden kullanıcı
 eski yorumunu düzenleyemez.
 
-## Tutarlı yedek
+## Veritabanını yedekleme ve geri yükleme
 
 Veritabanı proje dışında tutulabilir: `AI_COMPASS_DB=/tam/yol/community.sqlite3`.
 Sunucu çalışırken SQLite Online Backup API ile tutarlı bir kopya oluşturun:

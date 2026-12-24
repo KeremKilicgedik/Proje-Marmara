@@ -1,5 +1,5 @@
-# Karşılaştırma yazı tipi
+# Karşılaştırma ekranındaki yazı tipi
 
-Manrope, yalnız karşılaştırma bölümünde kullanılır. Regular (400) ve Bold (700) yerel WOFF dosyaları pakete dahildir; dış font servisi çağrılmaz. Türkçe karakterler korunur.
+Karşılaştırma tablosunda Manrope’un normal (400) ve kalın (700) biçimlerini kullandık. WOFF dosyalarını uygulamaya eklediğimiz için tarayıcı harici bir yazı tipi servisine bağlanmıyor.
 
-Kaynak: çalışma ortamındaki Manrope Project font dosyaları; proje adresi: https://github.com/googlefonts/manrope. WOFF dönüşümü fontTools ile yapıldı; karakter kapsamı ve glif eşlemesi korundu. Telif ve dağıtım koşulları Manrope-OFL.txt içindedir.
+Çalışma ortamındaki [Manrope Project](https://github.com/googlefonts/manrope) dosyalarını fontTools ile WOFF biçimine dönüştürdük. Türkçe karakterleri ve karakterlerin karşılık geldiği şekilleri koruduk. Telif ve dağıtım koşullarını [Manrope-OFL.txt](Manrope-OFL.txt) dosyasında bulabilirsiniz.

@@ -1,11 +1,13 @@
-# AI Compass sunum akışı
+# Sunumda AI Compass’ı nasıl anlatabiliriz?
 
-[Canlı siteyi açın](https://keremkilicgedik.github.io/Proje-Marmara/AI_Compass/). İnternet yoksa çıkarılmış klasörde AI_Compass/ONIZLEME.html dosyasını kullanın.
+Sunuma “Kod yazarken yardım alabileceğimiz iki araç arasında nasıl seçim yaparız?” sorusuyla başlayabiliriz. Böylece arama, filtreleme ve karşılaştırmayı aynı örnek üzerinden gösterebiliriz.
 
-1. Katalogda Chat GPT arayın. Kartı favoriye ekleyin ve sayfayı yenileyin.
-2. Aramayı temizleyin, bir kategori seçin ve iki aracı karşılaştırın. Seçimler dörde ulaştığında beşinci araç için çıkan uyarıyı gösterin.
-3. Anket verisi olan bir kartı açın. Sorunun kapsamını, katılımcı sayısını ve oranları açıklayın.
-4. Dili değiştirin. Bir yorumu çevirip özgün metne dönün. İlk çeviride modelin yüklenmesi zaman alabilir.
-5. [Test tablosundan](final-takip.md) beklenen ve gözlenen sonuçları gösterin.
+**Başlamadan önce** [canlı siteyi](https://keremkilicgedik.github.io/Proje-Marmara/AI_Compass/) açalım. Bağlantı kesilirse bilgisayara indirdiğimiz `AI_Compass/ONIZLEME.html` dosyasından devam edebiliriz.
 
-Canlı sayfada yorumlar tarayıcıya kaydedilir. Ortak yorumları göstermek için AI_Compass klasöründe Python sunucusunu çalıştırın.
+1. **Aradığımız aracı bulalım.** Kataloğa “Chat GPT” yazalım. Çıkan kartı favorilere ekleyip sayfayı yenilediğimizde seçimin korunduğunu gösterelim.
+2. **Seçenekleri karşılaştıralım.** Aramayı temizleyip yazılım kategorisinden iki araç seçelim. Tabloda ortak özellikleri ve farklılıkları inceleyelim. Dört araç seçtikten sonra beşincisini eklemeyi deneyelim.
+3. **Bir anketi okuyalım.** Önce araştırmanın adını ve soruyu gösterelim. Ardından yüzdeyi hangi katılımcılar üzerinden hesapladığımızı anlatalım.
+4. **Dil seçeneklerini deneyelim.** Arayüz dilini değiştirelim. Bir yorumu çevirip “Orijinali göster” düğmesiyle ilk metne dönelim. İlk çeviride modelin yüklenmesi biraz sürebilir.
+5. **Sonucu test kaydıyla karşılaştıralım.** [Dördüncü senaryonun ekran görüntüsünü](../AI_Compass/rapor/T4.png) açıp beşinci seçimde çıkan uyarıyı [test tablosuyla](final-takip.md) karşılaştıralım.
+
+Canlı sitede yorumlar aynı tarayıcıda kalır. Ortak değerlendirmeleri göstermek istersek [Python sunucusunu](../AI_Compass/README.md) önceden başlatalım.

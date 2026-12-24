@@ -1,35 +1,36 @@
-# Test sonuçları ve teslim takibi
+# AI Compass’ı nasıl test ettik?
 
-22 Aralık 2026 · Windows · Playwright 1.62.1 · Chromium 151.0.7922.34 · Yerel önizleme
+Kullanıcının katalogda bir araç aramasıyla başladık. Ardından favori kaydının korunmasını, seçilen araçların tabloya gelmesini ve mobil görünümde dil değişimini kontrol ettik. İşlemleri Playwright ile Chromium’da tekrarladık.
 
-| Senaryo | Beklenen | Gerçekleşen | Kanıt |
-|---|---|---|---|
-| Chat GPT araması | ChatGPT | ChatGPT | [Geçti](../AI_Compass/rapor/T1.png) |
-| Geçersiz arama | 0 kart ve temizleme | 0 kart ve temizleme | [Geçti](../AI_Compass/rapor/T2.png) |
-| Yenileme sonrası ChatGPT | Favoride | Favoride | [Geçti](../AI_Compass/rapor/T3.png) |
-| Beşinci aracı ekleme | 4 seçim ve uyarı | 4 seçim ve uyarı | [Geçti](../AI_Compass/rapor/T4.png) |
-| Karşılaştırma tablosu | 4 ad eşleşti | 4 ad eşleşti | [Geçti](../AI_Compass/rapor/T5.png) |
-| Mobil dil değişimi | en ve Search | en ve Search | [Geçti](../AI_Compass/rapor/T6.png) |
-| Mobil Claude araması | Claude | Claude | [Geçti](../AI_Compass/rapor/T7.png) |
+## Yedi tarayıcı senaryosu
 
-[Ek testlerin sekizi de geçti](../AI_Compass/rapor/checks.txt). Mobil testler 390 × 844 pikselde yapıldı. Dil düğmesi ve arama kontrol edildi. Yorum çevirisinin anlam doğruluğu ve gerçek mobil cihaz davranışı ayrıca incelenmeli.
+İlk çalışmayı 22 Aralık 2026’da Windows üzerinde Playwright 1.62.1 ve Chromium 151.0.7922.34 ile yaptık. Tablodaki bağlantılar bu çalışmadan aldığımız ekran görüntülerini açar.
 
-## Yayın ve ek kontroller
+| İşlem | Beklediğimiz sonuç | Gözlemimiz | Görsel |
+| --- | --- | --- | --- |
+| “Chat GPT” aradık. | Tek bir ChatGPT kartı gelmeli. | Yalnızca ChatGPT listelendi. | [T1](../AI_Compass/rapor/T1.png) |
+| “zzzz987654xyz” aradık. | Liste boş kalmalı ve filtreler temizlenebilmeli. | Kart görünmedi. Filtreleri temizleme düğmesi ekrandaydı. | [T2](../AI_Compass/rapor/T2.png) |
+| ChatGPT’yi favorilere ekleyip sayfayı yeniledik. | Seçim korunmalı. | ChatGPT favorilerde kaldı. | [T3](../AI_Compass/rapor/T3.png) |
+| Beşinci aracı seçtik. | Uyarı çıkmalı ve ilk dört seçim korunmalı. | Uyarı çıktı. Seçili araç sayısı dörtte kaldı. | [T4](../AI_Compass/rapor/T4.png) |
+| Karşılaştırma tablosunu açtık. | Seçtiğimiz dört araç görünmeli. | Dört ad da eşleşti. | [T5](../AI_Compass/rapor/T5.png) |
+| Mobil görünümde İngilizceye geçtik. | Arama kutusunun dili değişmeli. | Dil kodu “en” oldu ve kutuda “Search” göründü. | [T6](../AI_Compass/rapor/T6.png) |
+| Aynı görünümde “Claude” aradık. | İlk sonuç Claude olmalı. | Claude ilk sırada göründü. | [T7](../AI_Compass/rapor/T7.png) |
 
-[GitHub Pages](https://keremkilicgedik.github.io/Proje-Marmara/) ve yerel sunucu b39167c sürümünde Chromium ile 1366 ve 390 piksel genişlikte kontrol edildi. İki ortamda da 237 araç yüklendi, ChatGPT araması ve iki araç karşılaştırması geçti.
+## Yayından sonra neyi kontrol ettik?
 
-Canlı sürümde Pixel 5 benzetimiyle Türkçe ve İngilizce arasında iki yönde birer örnek yorum çevrildi ve özgün metne geri dönüldü. Bu iki örnek çeviri kalitesini ölçmez. Klavye provasında tablo açıldığında odak sayfa gövdesinde kaldı.
+[b39167c sürümünde](https://github.com/KeremKilicgedik/Proje-Marmara/tree/b39167c) canlı siteyi ve yerel sunucuyu 1366 ve 390 piksel genişlikte açtık. Her iki ortamda 237 araç yüklendi. ChatGPT aramasını ve iki araçla karşılaştırmayı tamamladık.
 
-Kök dizindeki giriş testi ve arşivdeki prototip testleri tarayıcı senaryolarından ayrı değerlendirilir. [Tekrar çalıştırma adımları](final-tasarim.md).
+Pixel 5 benzetiminde bir Türkçe ve bir İngilizce yorumu çevirdik. İki örnekte de özgün metne geri dönebildik. Bu deneme, çevirinin farklı metinlerde ne kadar doğru olduğunu ölçmek için yeterli değil.
 
-## Açık işler
+## 24 Aralık 2026’da tekrarladığımız kontroller
 
-- Gerçek Android ve iPhone cihazlarda yorum çevirisini sınamak.
-- 174 görselin ve giriş efektlerinin izin belgelerini kontrol etmek.
-- Colab defterlerini giriş dosyalarıyla temiz oturumda yeniden çalıştırmak.
+Giriş sayfası ve veri tutarlılığı için üç JavaScript testi, yedi tarayıcı senaryosu ve [sekiz ek test dosyası](../AI_Compass/rapor/checks.txt) geçti. Arşivdeki prototip için de 21 JavaScript ve üç istatistik testi geçti. Bu grupları ayrı tutuyoruz çünkü her dosyada birden fazla kontrol bulunabiliyor.
 
-119 kartta anket eşleşmesi bulunmaması veri kapsamı sınırlamasıdır. Bu kartlara başka ürünlerin sonuçları atanmadı.
+## Henüz tamamlamadığımız işler
 
-## 24 Aralık 2026 depo kontrolü
+- Fiziksel Android ve iPhone cihazlarda yorumları iki yönde çevirmek ve sonuçları kaydetmek.
+- Klavye ile karşılaştırmayı açtıktan sonra odağı tekrar incelemek. İlk provada odak sayfa gövdesinde kaldı.
+- Colab defterlerini gerekli giriş dosyalarıyla yeni bir oturumda baştan çalıştırmak.
+- 174 görselin ve beş giriş efektinin izin belgelerini ekiple kontrol etmek.
 
-Giriş yönlendirmesi, katalog özetleri ve çevrimdışı veri eşitliği için üç kontrol geçti. Arşive taşınan prototipin 21 JavaScript ve 3 istatistik testi de geçti. Bunlar yukarıdaki yedi tarayıcı senaryosundan ayrı tutulur. Yedi senaryo ve sekiz ek uygulama testi temiz kopyada tekrar çalıştırıldı. Tablodaki ekran görüntüleri ilk çalıştırmanın kayıtlarıdır.
+[Kontrolleri tekrarlama adımları](final-tasarim.md) · [Test kodları](../AI_Compass/tests/)

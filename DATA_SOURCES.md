@@ -1,12 +1,15 @@
-# AI Compass veri kaynakları
+# Katalogdaki bilgiler nereden geliyor?
 
-Uygulama [araç kataloğunu](AI_Compass/data.json) ve [anket sonuçlarını](AI_Compass/statistics.json) araç kimliğiyle eşleştirir. 237 araçtan 118’inde 182 anket kaydı bulunur. Diğer 119 kart için anket oranı üretilmez.
+Araçların özelliklerini ve anket sonuçlarını ayrı dosyalarda tutuyoruz. Örneğin bir aracın hangi işlerde kullanılabildiğini katalogdan, bir ankette kaç kişinin o aracı seçtiğini ise ilgili araştırmanın sonuçlarından öğreniyoruz.
 
-| Kayıt | Kullanımı |
-|---|---|
-| [Veri kaynakları ve lisanslar](AI_Compass/DATA_SOURCES.md) | Kaynak adları, bağlantılar, kullanım koşulları ve yapılan uyarlamalar |
-| [Kaynak satırları](AI_Compass/KAYNAK_SATIRLARI.json) | Araç bilgilerinin dayandığı kayıtlar |
-| [Görsel kayıtları](AI_Compass/LOGO_KAYNAKLARI.json) | Logo ve simgelerin kaynağı |
-| [Kaynak dosyaları](AI_Compass/veri_kaynaklari/) | Veri kesitleri ve lisans metinleri |
+237 araçtan 118’iyle 182 anket kaydını eşleştirdik. Diğer 119 kartta doğrudan eşleşme bulamadığımız için o araçlara anket sonucu eklemedik.
 
-Colab defterlerindeki ara çıktılar ile [önceki teslimler](arsiv/KAPSAM.md) tarihsel analizlerdir. Son sürümün sayıları uygulama verilerinden hesaplanır.
+| Neyi kontrol etmek istiyorsunuz? | İlgili dosya |
+| --- | --- |
+| Bir aracın açıklaması ve özellikleri | [Katalog](AI_Compass/data.json) |
+| Bir oranı hesaplarken kullandığımız soru ve yanıt sayısı | [Anket sonuçları](AI_Compass/statistics.json) |
+| Bir kartın hangi kayıtlara dayandığı | [Kaynak satırları](AI_Compass/KAYNAK_SATIRLARI.json) |
+| Simge ve logoların nereden alındığı | [Görsel kayıtları](AI_Compass/LOGO_KAYNAKLARI.json) |
+| Kaynakların kullanım koşulları | [Lisanslar ve atıflar](AI_Compass/DATA_SOURCES.md) |
+
+[Kaynak dosyalarını](AI_Compass/veri_kaynaklari/) inceleyebilir, eşleştirme kararlarımızı [yöntem belgesinde](docs/veri-ve-yontem.md) okuyabilirsiniz. Colab defterleri ve [önceki teslimler](arsiv/KAPSAM.md) geliştirme sürecinin farklı aşamalarını gösteriyor.

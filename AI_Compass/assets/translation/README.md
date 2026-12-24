@@ -1,8 +1,8 @@
-# Paketlenmiş yerel çeviri motoru
+# Yorum çevirisi tarayıcıda nasıl çalışıyor?
 
-AI Compass, Türkçe ve İngilizce yorumları bu klasördeki gerçek sinir ağı modelleriyle tarayıcı içinde çevirir. Yorum metni çeviri için haricî bir sağlayıcıya gönderilmez. HTTP kullanımında gerekli varlıklar aynı siteden okunur; bağımsız `ONIZLEME.html` sürümünde aynı varlıklar HTML içine gömülür. Hesap, API anahtarı, LibreTranslate kurulumu veya tarayıcının deneysel yerleşik çeviri API'si gerekmez.
+Türkçe ve İngilizce yorumları çevirmek için gereken modelleri bu klasörde tutuyoruz. Tarayıcı çeviriyi cihazda yapıyor. Yorum metnini çeviri amacıyla harici bir sağlayıcıya göndermiyoruz. Çevrimdışı önizlemede modeller HTML dosyasının içinde, web sürümünde aynı sitede bulunuyor.
 
-Çeviri ve dil tespiti ayrı bir worker içinde çalışır. İstemci yalnızca gerektiğinde motoru/modeli yükler; mevcut entegrasyon iş kalmadıktan 120 saniye sonra veya sayfa kapatılırken worker'ı sonlandırır. Türkçe kaynak İngilizceye, İngilizce kaynak Türkçeye çevrilir. Kaynak dil belirsizse kullanıcıdan dil seçmesi istenir. Sitenin arayüz dili kaynak dil kabul edilmez.
+Dil algılama ve çeviri için ayrı bir Web Worker kullanıyoruz. Kullanıcı ilk kez çeviri istediğinde motor ve model yükleniyor. Sayfa kapandığında veya 120 saniye işlem yapılmadığında bu çalışma sona eriyor. Yorum Türkçeyse İngilizceye, İngilizceyse Türkçeye çevriliyor. Dili belirleyemediğimizde kullanıcıdan seçim yapmasını istiyoruz.
 
 ## Kaynaklar, sürümler ve lisanslar
 

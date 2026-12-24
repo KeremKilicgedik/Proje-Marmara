@@ -1,19 +1,19 @@
 name: Proje görevi
-description: Yapacağımız işi ve bitirme ölçütünü yazalım.
+description: Hangi sorunu çözmek istediğimizi ve sonucu nasıl kontrol edeceğimizi anlatalım.
 title: "[Görev] "
 body:
   - type: textarea
     id: yapilacak
     attributes:
       label: Ne yapacağız?
-      description: İşi ve neden gerekli olduğunu kısaca yazın.
+      description: Karşılaştığımız sorunu kısa bir örnekle anlatabiliriz.
     validations:
       required: true
   - type: textarea
     id: kontrol
     attributes:
-      label: Bittiğini nasıl anlayacağız?
-      description: Deneyeceğimiz adımları veya beklenen çıktıyı yazın.
+      label: Hangi sonucu bekliyoruz?
+      description: İş tamamlandığında hangi adımları deneyeceğimizi ve ne görmeyi beklediğimizi yazalım.
     validations:
       required: true
   - type: input
@@ -24,7 +24,7 @@ body:
     id: sonuc
     attributes:
       label: Sonuç ve kalan işler
-      description: İş ilerledikçe kontrol sonucunu ve ilgili commit bağlantısını ekleyin.
+      description: Denediğimiz adımları, sonuçları ve ilgili değişikliğin bağlantısını ekleyelim.
 
   - type: dropdown
     id: kapsam
@@ -40,5 +40,5 @@ body:
   - type: textarea
     id: ortam
     attributes:
-      label: Tekrar deneme bilgileri
-      description: Cihaz, tarayıcı, sürüm, çalıştırma biçimi ve varsa anonim ekran görüntüsü.
+      label: Aynı durumu nasıl tekrarlayabiliriz?
+      description: Cihazı, tarayıcı sürümünü ve uygulamayı nasıl açtığımızı belirtelim. Ekran görüntüsü eklersek kişisel bilgileri gizleyelim.

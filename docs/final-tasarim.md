@@ -1,9 +1,30 @@
-# Sürüm ve bakım
+# Bir değişiklikten sonra neleri kontrol ediyoruz?
 
-Güncel mimari [tasarım belgesinde](tasarim.md), kullanıcı işlemleri [gereksinimlerde](gereksinim-analizi.md) açıklanır.
+Örneğin bir kartın açıklamasını düzelttiğimizde, aynı bilgiyi hem canlı sitede hem de internet olmadan açılan dosyada görmek istiyoruz. Bu yüzden değişikliği [AI_Compass](../AI_Compass/) klasöründe yapıyor ve önizlemeyi buradaki dosyalardan yeniden oluşturuyoruz.
 
-1. Katalog veya arayüz değişikliklerini AI_Compass içinde yapın. Kök dizinde ikinci bir katalog üretmeyin.
-2. Depo kökünde `python -X utf8 scripts/build_standalone.py` çalıştırın. Bu işlem yalnızca uygulamanın çevrimdışı önizlemesini yeniler.
-3. Node.js bağımlılıkları ve Chromium kurulduktan sonra `npm test` ve `npm run test:additional` çalıştırın. Tarayıcı testi ekran görüntülerini ve JSON sonuçlarını yeniler.
-4. Yeni kanıtların tarihini ve kullanılan ortamı [test kaydına](final-takip.md) ekleyin. Statik HTML raporunun tarihini ayrı kontrol edin.
-5. Canlı sürümde katalog, arama, karşılaştırma ve dil değişimini kontrol edin. Sunucudaki kişisel veritabanını depoya eklemeyin.
+## 1. Önizlemeyi yenileme
+
+Ana proje klasöründe aşağıdaki komutu çalıştırıyoruz.
+
+```sh
+python -X utf8 scripts/build_standalone.py
+```
+
+Bu komut yalnızca `AI_Compass/ONIZLEME.html` dosyasını yeniler. [Eski prototipleri](../arsiv/KAPSAM.md) ayrı tutuyoruz.
+
+## 2. Test sonuçlarını karşılaştırma
+
+[Kurulum adımlarından](../README.md) sonra aynı klasörde iki komut çalıştırıyoruz.
+
+```sh
+npm test
+npm run test:additional
+```
+
+İlk komut giriş sayfasını, katalog tutarlılığını, arşivdeki prototipi ve tarayıcı senaryolarını sınar. İkincisi sekiz ek test dosyasını çalıştırır.
+
+Tarayıcı senaryoları PNG ve JSON dosyalarını yeniler. Bu nedenle eski sonuçları koruyacaksak ayrı bir kopya kullanıyoruz. HTML raporunu ve [test tablosunu](final-takip.md) ayrıca gözden geçiriyoruz.
+
+## 3. Yayından sonra
+
+Canlı sitede bir araç arıyor, iki kartı karşılaştırıyor ve arayüz dilini değiştiriyoruz. Yorumları da test edeceksek önce hangi sürümü açtığımızı kontrol ediyoruz. Yerel veritabanını ve kişisel kayıtları depoya eklemiyoruz.
