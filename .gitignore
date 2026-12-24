@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AI Compass runtime data and local test tools
+node_modules/
+.community.sqlite3*
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+playwright-report/
+test-results/

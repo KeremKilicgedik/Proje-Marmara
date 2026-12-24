@@ -14,6 +14,14 @@
 
 [Ek testlerin sekizi de geçti](../AI_Compass/rapor/checks.txt). Mobil testler 390 × 844 pikselde yapıldı. Dil düğmesi ve arama kontrol edildi. Yorum çevirisinin anlam doğruluğu ve gerçek mobil cihaz davranışı ayrıca incelenmeli.
 
+## Yayın ve ek kontroller
+
+[GitHub Pages](https://keremkilicgedik.github.io/Proje-Marmara/) ve yerel sunucu b39167c sürümünde Chromium ile 1366 ve 390 piksel genişlikte kontrol edildi. İki ortamda da 237 araç yüklendi, ChatGPT araması ve iki araç karşılaştırması geçti.
+
+Canlı sürümde Pixel 5 benzetimiyle Türkçe ve İngilizce arasında iki yönde birer örnek yorum çevrildi ve özgün metne geri dönüldü. Bu iki örnek çeviri kalitesini ölçmez. Klavye provasında tablo açıldığında odak sayfa gövdesinde kaldı.
+
+Kök dizindeki giriş testi ve arşivdeki prototip testleri tarayıcı senaryolarından ayrı değerlendirilir. [Tekrar çalıştırma adımları](final-tasarim.md).
+
 ## Açık işler
 
 - Gerçek Android ve iPhone cihazlarda yorum çevirisini sınamak.
@@ -21,3 +29,7 @@
 - Colab defterlerini giriş dosyalarıyla temiz oturumda yeniden çalıştırmak.
 
 119 kartta anket eşleşmesi bulunmaması veri kapsamı sınırlamasıdır. Bu kartlara başka ürünlerin sonuçları atanmadı.
+
+## 24 Aralık 2026 depo kontrolü
+
+Giriş yönlendirmesi, katalog özetleri ve çevrimdışı veri eşitliği için üç kontrol geçti. Arşive taşınan prototipin 21 JavaScript ve 3 istatistik testi de geçti. Bunlar yukarıdaki yedi tarayıcı senaryosundan ayrı tutulur. Yedi senaryo ve sekiz ek uygulama testi temiz kopyada tekrar çalıştırıldı. Tablodaki ekran görüntüleri ilk çalıştırmanın kayıtlarıdır.

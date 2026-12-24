@@ -49,3 +49,6 @@ Otomatik çeviri anlam veya kelime seçimi hatası yapabilir. Orijinal metin sak
 ## İsteğe bağlı eski sunucu API'si
 
 Projede bulunan `/api/translate` LibreTranslate bağlantısı korunur, ancak **güncel varsayılan istemci bu bağlantıyı kullanmaz**. O API'yi ayrı bir entegrasyonda kullanmak isteyenler için önceki ortam değişkenleri ve sözleşme [TRANSLATION_API.md](TRANSLATION_API.md) dosyasındadır. Bu ayarlar varsayılan çeviri düğmesinin çalışmasının ön koşulu değildir.
+
+
+Bu kayıt önceki paketten korunan Linux ve Node denemesidir. Kayıttaki sıkıştırılmış model dosyalarının SHA-256 değerleri depodaki dosyalarla karşılaştırıldı. Sonuçlar fiziksel telefon ölçümü olarak kullanılmamalıdır.

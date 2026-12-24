@@ -25,3 +25,20 @@ body:
     attributes:
       label: Sonuç ve kalan işler
       description: İş ilerledikçe kontrol sonucunu ve ilgili commit bağlantısını ekleyin.
+
+  - type: dropdown
+    id: kapsam
+    attributes:
+      label: Etkilenen bölüm
+      options:
+        - Katalog ve karşılaştırma
+        - Favoriler, puanlar ve yorumlar
+        - Dil ve çeviri
+        - Veri, istatistik ve kaynaklar
+        - GitHub Pages ve yerel sunucu
+        - Test ve belgeler
+  - type: textarea
+    id: ortam
+    attributes:
+      label: Tekrar deneme bilgileri
+      description: Cihaz, tarayıcı, sürüm, çalıştırma biçimi ve varsa anonim ekran görüntüsü.

@@ -1,5 +1,7 @@
 # AI Compass tasarımı
 
+[PDF şekilleri ve açıklamalar](../../docs/tasarim.md)
+
 ## Kullanım senaryoları
 
 Ziyaretçi araç arayabilir, filtreleyebilir ve bir kartı inceleyebilir. Katalogdan en fazla dört araç seçebilir. Ortak değerlendirmelerde kendi yorumunu düzenleyebilir.
@@ -61,7 +63,10 @@ flowchart TD
  C --> D{Seçim sayısı}
  D -->|1| C
  D -->|2–3| E[Karşılaştırmayı aç]
+ D -->|2–3 ve seçim sürüyor| C
  D -->|4| E
+ D -->|Beşinci seçim| H[Uyarı göster ve dört seçimi koru]
+ H --> E
  E --> F[Özellikleri incele]
  F --> G([Bitir])
 ```

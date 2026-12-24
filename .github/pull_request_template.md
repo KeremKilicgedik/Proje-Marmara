@@ -1,12 +1,16 @@
-## Ne değiştirdik?
+## Değişiklik ve ilgili görev
 
-Değişikliği ve nedenini kısaca yazın.
+Hangi kullanıcı işlemi veya veri kaydı değişti?
 
-## Nasıl kontrol ettik?
+## Doğrulama
 
-Denediğiniz adımları ve sonucu yazın. Henüz denemediğiniz kısmı belirtin.
+Denenen ortamı, adımları, beklenen ve gerçekleşen sonucu yazın. Test kaydı veya ekran görüntüsü ekleyin.
 
-İlgili görev:
-Kalan iş:
+- [ ] Etkilenen ekranları Türkçe ve İngilizce kontrol ettim.
+- [ ] Uygulama değiştiyse çevrimdışı önizlemeyi yeniden oluşturdum.
+- [ ] Veri veya görsel değiştiyse kaynak satırını, lisansı ve atfı kontrol ettim.
+- [ ] Yerel yorum veritabanı ve kişisel bilgiler değişikliklere dahil değil.
 
-Hesaplamayı veya gizliliği etkiliyorsa sayıların doğruluğunu ve yanıtların kaydedilmemesini ayrıca kontrol edin.
+## Açık kalanlar
+
+Denenmeyen cihazları ve bilinen sınırlamaları belirtin.

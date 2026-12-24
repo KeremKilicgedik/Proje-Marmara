@@ -1,0 +1,328 @@
+{
+  "success": true,
+  "real_model": true,
+  "synthetic_inputs_only": true,
+  "network_requests_during_inference": 0,
+  "runtime": "@browsermt/bergamot-translator 0.4.9",
+  "worker_count": 1,
+  "options": {
+    "cacheSize": 0,
+    "useNativeIntGemm": false
+  },
+  "samples": [
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "Bu araç çok kullanışlı ve hızlı.",
+      "output": "This tool is very convenient and fast.",
+      "input_chars": 32,
+      "output_chars": 38,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 591.34
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "Arayüzü sade, ancak ücretsiz planın sınırları çok düşük.",
+      "output": "The interface is simple, but the limits of the free plan are very low.",
+      "input_chars": 56,
+      "output_chars": 70,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 20.06
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "Yazdığım metni özetledi ve işimi kolaylaştırdı.",
+      "output": "He summarized the text I wrote and made it easier for me.",
+      "input_chars": 47,
+      "output_chars": 57,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 21.39
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "Kullanımı kolay ama bazen yanlış cevaplar veriyor.",
+      "output": "It's easy to use, but sometimes it gives the wrong answers.",
+      "input_chars": 50,
+      "output_chars": 59,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 15.47
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "Bu aracı tavsiye etmiyorum. Sonuçlar beklentimi karşılamadı.",
+      "output": "I don't recommend this tool. The results did not meet my expectations.",
+      "input_chars": 60,
+      "output_chars": 70,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 16.58
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "Fiyatı yüksek olsa da görsel kalitesi gerçekten iyi.",
+      "output": "Although the price is high, the visual quality is really good.",
+      "input_chars": 52,
+      "output_chars": 62,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 15.02
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "Harika",
+      "output": "Great",
+      "input_chars": 6,
+      "output_chars": 5,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 3.34
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "çok güzel",
+      "output": "adorable",
+      "input_chars": 9,
+      "output_chars": 8,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 3.75
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "cok guzel",
+      "output": "very nice",
+      "input_chars": 9,
+      "output_chars": 9,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 4.72
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "Arayüzü çok beğendim.\nİkinci denemede sonuçlar daha iyiydi.",
+      "output": "I love the interface.\nThe results were better on the second try.",
+      "input_chars": 59,
+      "output_chars": 64,
+      "input_lines": 2,
+      "output_lines": 2,
+      "ms": 15.87
+    },
+    {
+      "from": "tr",
+      "to": "en",
+      "input": "ChatGPT ve Canva ile 3 görsel hazırladım; işlem 12 dakika sürdü ve sonuçları 4/5 olarak puanladım. Arayüzü sade olduğu için ilk denememde rahatça kullanabildim. Ancak ücretsiz plandaki sınırları öğrenmek için birkaç sayfayı okumam gerekti.\n\nDışa aktarma seçeneği işimi kolaylaştırdı, fakat küçük yazılarda bazen hata yaptı. Genel olarak günlük işlerim için yararlı buldum. Ekip arkadaşlarımla paylaşmadan önce sonuçları kontrol ettim ve bazı cümleleri yeniden düzenledim. Yeniden kullanmayı isterim.",
+      "output": "I prepared 3 images with ChatGPT and Canva; the process lasted 12 minutes and I rated the results as 4/5. Since the interface was plain, I was able to use it comfortably on my first try. But I had to read a few pages to find out the boundaries in the free plan.\n\nThe option of exporting made my job easier, but sometimes he made a mistake in small writings. In general, I find it useful for my daily work. Before I shared it with my teammates, I checked the results and rearranged some sentences. I'd like to reuse it.",
+      "input_chars": 499,
+      "output_chars": 518,
+      "input_lines": 3,
+      "output_lines": 3,
+      "ms": 140.91
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "This tool is very useful and fast.",
+      "output": "Bu araç çok kullanışlı ve hızlıdır.",
+      "input_chars": 34,
+      "output_chars": 35,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 267.72
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "The interface is simple, but the free plan is too limited.",
+      "output": "Arayüz basit ama ücretsiz plan çok sınırlı.",
+      "input_chars": 58,
+      "output_chars": 43,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 12.01
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "It summarized my document and saved me time.",
+      "output": "Belgemi özetliyor ve bana zaman kazandırdı.",
+      "input_chars": 44,
+      "output_chars": 43,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 10
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "It is easy to use, but sometimes gives incorrect answers.",
+      "output": "Kullanımı kolaydır, ancak bazen yanlış cevaplar verir.",
+      "input_chars": 57,
+      "output_chars": 54,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 11.2
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "I do not recommend this tool. The results did not meet my expectations.",
+      "output": "Bu aracı tavsiye etmiyorum. Sonuçlar beklentilerimi karşılamadı.",
+      "input_chars": 71,
+      "output_chars": 64,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 13.87
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "The price is high, but the image quality is very good.",
+      "output": "Fiyatı yüksek ama görüntü kalitesi çok iyi.",
+      "input_chars": 54,
+      "output_chars": 43,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 15.78
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "Great",
+      "output": "Harika",
+      "input_chars": 5,
+      "output_chars": 6,
+      "input_lines": 1,
+      "output_lines": 1,
+      "ms": 4.53
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "I liked the interface.\nThe results were better on the second try.",
+      "output": "Arayüze de çok beğendim.\nİkinci denemede sonuçlar daha iyiydi.",
+      "input_chars": 65,
+      "output_chars": 62,
+      "input_lines": 2,
+      "output_lines": 2,
+      "ms": 31.7
+    },
+    {
+      "from": "en",
+      "to": "tr",
+      "input": "I created 3 images with ChatGPT and Canva in 12 minutes and rated the results 4/5. The simple interface made my first attempt easy. However, I had to read several pages to understand the free plan limits.\n\nThe export option saved me time, but the tool sometimes made mistakes in small text. I found it useful for everyday work. Before sharing the results with my teammates, I checked the details and rewrote a few sentences. I would use it again for short tasks. It was worth trying overall.",
+      "output": "ChatGPT ve Canva ile 12 dakika içinde 3 resim oluşturdum ve sonuçları 4/5 olarak değerlendirdim. Basit arayüz ilk denememi kolaylaştırdı. Ancak, ücretsiz plan sınırlarını anlamak için birkaç sayfa okumak zorunda kaldım.\n\nİhracat seçeneği bana zaman kazandırdı ama araç bazen küçük metinde hatalar yaptı. Günlük iş için faydalı buldum. Sonuçları takım arkadaşlarımla paylaşmadan önce detayları kontrol ettim ve birkaç cümleyi yeniden yazdım. Kısa görevlerle tekrar kullanırdım. Genel olarak denemeye değerdi.",
+      "input_chars": 491,
+      "output_chars": 507,
+      "input_lines": 3,
+      "output_lines": 3,
+      "ms": 105.18
+    }
+  ],
+  "model_loads": [
+    {
+      "pair": "tr-en",
+      "ms": 182.22
+    },
+    {
+      "pair": "en-tr",
+      "ms": 34.69
+    }
+  ],
+  "initialization_ms": 188.54,
+  "rss_bytes_before_termination": 507629568,
+  "total_ms": 1997.28,
+  "source_hashes": {
+    "package/worker/translator-worker.js": "90257af9ee0758983501bdce77ca7ec168cd7360d4689298c20a81b0251d6b62",
+    "package/worker/bergamot-translator-worker.js": "748b2418418a2ffc6e70721aeb10098d8e6fb589ea156b91f4ae8bc3490d8f7a",
+    "package/worker/bergamot-translator-worker.wasm": "95a2b58dd6773bf1b3f345d71f9149928b9f75f4ec9c9064c0b3e42c298671b2",
+    "models/manifest.json": "1c170bcb61c9c6ec1ae2ce388a2a92abe0fad4aaace5e0492e86ae05497cf942",
+    "real_inference.cjs": "037fe6d6cf0bb00582b20ac9653ca65e72a1b18292b5189faf0c895597c8bfec"
+  },
+  "scope": "Actual upstream Bergamot WASM/model inference in Node; browser integration is validated separately.",
+  "environment": {
+    "os": "Linux",
+    "worker_count": 1,
+    "inputs": "synthetic comments only",
+    "host_timing_guarantee": false
+  },
+  "model_assets": [
+    {
+      "compressed_path": "assets/translation/en-tr/lex.50.50.entr.s2t.bin.gz",
+      "compressed_bytes": 1546258,
+      "uncompressed_bytes": 3261300,
+      "sha256_compressed": "cf74d4edec0b51affd30a43e6bd2c2274bf4ce7fd54c24fd293db2c5c4bf043d",
+      "sha256_uncompressed": "3aba0be842bd4c192659c781e6fdce8eb9b2b1fff29a40d22f75da369d59f46f",
+      "mozilla_remote_settings_verified": true
+    },
+    {
+      "compressed_path": "assets/translation/en-tr/model.entr.intgemm.alphas.bin.gz",
+      "compressed_bytes": 13159314,
+      "uncompressed_bytes": 17141051,
+      "sha256_compressed": "52d10136b1a4804879989aa9ee146e83ced75aa0ce2d371b4e582473ed6b9020",
+      "sha256_uncompressed": "ea3cd4ee09de190df265c78d84260e277a9a8a3ddff05eb55d72afe7fc0fdbf4",
+      "mozilla_remote_settings_verified": true
+    },
+    {
+      "compressed_path": "assets/translation/en-tr/vocab.entr.spm.gz",
+      "compressed_bytes": 395473,
+      "uncompressed_bytes": 798793,
+      "sha256_compressed": "01e55973e65a34c5efbdce3968857d4e53998b4bef131c5125a19f8e44d8f87c",
+      "sha256_uncompressed": "a220363d60391f7ce3df8ec9785424dbc00c24d5786d1a4308cf8ca3ed3385c2",
+      "mozilla_remote_settings_verified": true
+    },
+    {
+      "compressed_path": "assets/translation/tr-en/lex.50.50.tren.s2t.bin.gz",
+      "compressed_bytes": 2470683,
+      "uncompressed_bytes": 4662492,
+      "sha256_compressed": "e06304247fc4dfd55fcab21bfc9656a28f81fcf8efb2ccb0a5796b296bfeac1b",
+      "sha256_uncompressed": "d3374ab5267a73ee1aa1d926a298bd349426835f40856991ee959bc5cd4f9fce",
+      "mozilla_remote_settings_verified": true
+    },
+    {
+      "compressed_path": "assets/translation/tr-en/model.tren.intgemm.alphas.bin.gz",
+      "compressed_bytes": 12362908,
+      "uncompressed_bytes": 17140836,
+      "sha256_compressed": "0939c2d12325a2f80a92d3c3ddaf718510837d03ee59303aa963b179368ec68a",
+      "sha256_uncompressed": "bd18594ac5a7f1d9997e7ea5bd80272082219cf8b1ce604766e4f207eb86abbf",
+      "mozilla_remote_settings_verified": true
+    },
+    {
+      "compressed_path": "assets/translation/tr-en/vocab.tren.spm.gz",
+      "compressed_bytes": 409060,
+      "uncompressed_bytes": 811353,
+      "sha256_compressed": "dfa22c3d15a6bdfb7765edc9e42c77daff8597a9ebe088fe886094ff0baeaef1",
+      "sha256_uncompressed": "ed328e589a3ccd70fd3ce7773fc3c01d8b7b18c687464cacf17fd40a8c0daadd",
+      "mozilla_remote_settings_verified": true
+    }
+  ],
+  "quality_notes": [
+    "Occasional pronoun drift: a tool was translated using He.",
+    "In one long English sample, export became İhracat in Turkish.",
+    "Outputs are unedited automatic translations; keeping the original visible on request is necessary."
+  ],
+  "multiline_and_numbers": {
+    "long_tr_characters": 499,
+    "long_en_characters": 491,
+    "tested_linebreaks_preserved": true,
+    "tested_names_and_numbers_preserved": [
+      "ChatGPT",
+      "Canva",
+      "3",
+      "12",
+      "4/5"
+    ]
+  }
+}

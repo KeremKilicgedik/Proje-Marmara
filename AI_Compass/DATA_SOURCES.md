@@ -13,7 +13,7 @@ Anketler araç kimliğiyle eşleştirildi. Kullanım ve niyet, genel iş akış�
 
 ## Görseller
 
-AI_Compass_87_10.zip paketindeki 237 görsel geri yüklendi. Kaynak kaydına göre 141 site simgesi, 88 ürün logosu ve 8 sağlayıcı logosu kullanılıyor. 174 görselin açık lisansı belgelenmemiştir. Kaynak belirtmek tek başına yeniden dağıtım izni sağlamaz. Dosya bazında kaynak ve lisans LOGO_KAYNAKLARI.json içinde, koleksiyon bildirimleri assets/lisanslar ve veri_kaynaklari/logo_lisanslari içindedir. Koleksiyon lisansları üçüncü taraf marka haklarını devretmez. Manrope yazı tipinin OFL metni assets/fonts klasöründedir. Kullanıcının gönderdiği AI_Compass_87_10.zip içindeki beş gömülü giriş efekti aynen korundu. Bunlar için ayrı lisans belgesi bulunamadı. Yayın öncesi ekipten köken teyidi gerekir.
+AI_Compass_87_10.zip paketindeki 237 görsel geri yüklendi. Kaynak kaydına göre 141 site simgesi, 88 ürün logosu ve 8 sağlayıcı logosu kullanılıyor. 174 görselin açık lisansı belgelenmemiştir. Kaynak belirtmek tek başına yeniden dağıtım izni sağlamaz. Dosya bazında kaynak ve lisans LOGO_KAYNAKLARI.json içinde, koleksiyon bildirimleri assets/lisanslar ve veri_kaynaklari/logo_lisanslari içindedir. Koleksiyon lisansları üçüncü taraf marka haklarını devretmez. Manrope yazı tipinin OFL metni assets/fonts klasöründedir. AI_Compass_87_10.zip içindeki beş giriş efektinin özgün WebP içeriği assets/intro klasörüne ayrıldı. Çevrimdışı sürüm bu görselleri HTML içine gömer. Bunlar için ayrı lisans belgesi bulunamadı. Yayın öncesi ekipten köken teyidi gerekir.
 
 ## Kaynak listesi
 

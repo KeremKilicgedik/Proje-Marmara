@@ -1,29 +1,9 @@
-> Önceki sürümün arşiv belgesi. [Güncel 237 araçlık sürüm](README.md)
+# Sürüm ve bakım
 
-# AI Compass’ın UML diyagramları
+Güncel mimari [tasarım belgesinde](tasarim.md), kullanıcı işlemleri [gereksinimlerde](gereksinim-analizi.md) açıklanır.
 
-[Final gereksinimleri](gereksinim-analizi.md) · [Uygulama kodu](../AI_Compass/app.js) · [Şekilleri içeren rapor](final-rapor-taslagi.pdf)
-
-## Şekil 1. Kullanım senaryoları
-
-![Kullanım senaryoları](final-use-case.svg)
-
-Kullanım senaryosu diyagramında kullanıcı F1–F9 ile gösterilen dokuz işlemi başlatabilir. Kullanıcı bir aracın ücretsiz alternatifini inceleyebilir veya seçtiği iki ya da daha fazla aracı aynı ölçütlerle karşılaştırabilir.
-
-[Baskı için vektörel PDF](uml/kullanim-senaryosu.pdf)
-
-## Şekil 2. Öneri isteğinin işlenmesi
-
-![Öneri isteğinin işlenmesi](uml/aktivite.svg)
-
-Aktivite diyagramı tek bir öneri isteğini izler. Uygulama mevcut aracı, geçmiş kayıtları ve etkin olmayan araçları eler, ardından kullanım alanı ve ücret koşulunu uygular. Eşleşme yoksa kullanıcı tercihlerini değiştirebilir.
-
-[Baskı için vektörel PDF](uml/aktivite.pdf)
-
-## Şekil 3. Katalog ve kişisel kayıtların kavramsal sınıf modeli
-
-![Katalog ve kişisel kayıtların kavramsal sınıf modeli](uml/sinif.svg)
-
-Sınıf diyagramında katalog araç kayıtlarını içerir, öneri motoru ise kataloğu ve kullanıcı tercihlerini okur. Karşılaştırma seçilen araçların kimliklerini kullanır. Favoriler, puanlar ve notlar aynı kimliklerle tarayıcıda saklanır.
-
-[Baskı için vektörel PDF](uml/sinif.pdf)
+1. Katalog veya arayüz değişikliklerini AI_Compass içinde yapın. Kök dizinde ikinci bir katalog üretmeyin.
+2. Depo kökünde `python -X utf8 scripts/build_standalone.py` çalıştırın. Bu işlem yalnızca uygulamanın çevrimdışı önizlemesini yeniler.
+3. Node.js bağımlılıkları ve Chromium kurulduktan sonra `npm test` ve `npm run test:additional` çalıştırın. Tarayıcı testi ekran görüntülerini ve JSON sonuçlarını yeniler.
+4. Yeni kanıtların tarihini ve kullanılan ortamı [test kaydına](final-takip.md) ekleyin. Statik HTML raporunun tarihini ayrı kontrol edin.
+5. Canlı sürümde katalog, arama, karşılaştırma ve dil değişimini kontrol edin. Sunucudaki kişisel veritabanını depoya eklemeyin.

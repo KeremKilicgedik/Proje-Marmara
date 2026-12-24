@@ -1,5 +1,5 @@
-# Teslim takibi
+# Yayın ve test takibi
 
-[Sonuçlar ve açık işler](../../docs/final-takip.md) · [Ekip panosu](https://github.com/users/KeremKilicgedik/projects/1)
+[Canlı site](https://keremkilicgedik.github.io/Proje-Marmara/) · [Ekip panosu](https://github.com/users/KeremKilicgedik/projects/1) · [Test kayıtları](../../docs/final-takip.md)
 
-Katalog, çevrimdışı önizleme ve otomatik testler teslim paketindedir. Gerçek cihaz kontrolleri ile görsel kaynak izinleri ekip tarafından takip edilmelidir.
+GitHub Pages ve yerel sunucu kontrolleri tamamlandı. Fiziksel telefon provası, görsel izinleri ve Colab defterlerinin temiz oturumda çalıştırılması ayrıca takip ediliyor. Anket eşleşmesi bulunmayan 119 kart veri kapsamı sınırlamasıdır.

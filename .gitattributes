@@ -8,3 +8,7 @@
 *.svg text eol=lf
 # Preserve the exact bytes used for dataset checksums on every platform.
 AI_Compass/veri_kaynaklari/** -text
+
+AI_Compass/assets/logos/** -text
+AI_Compass/assets/intro/** -text
+AI_Compass/assets/translation/** -text

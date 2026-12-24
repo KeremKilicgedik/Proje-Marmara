@@ -4,9 +4,12 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "test": "npm run test:prototype && npm run test:catalog",
-    "test:prototype": "node --test tests/*.test.js",
-    "test:catalog": "node AI_Compass/tests/browser.cjs"
+    "test": "npm run test:entry && npm run test:prototype && npm run test:catalog",
+    "test:entry": "node --test tests/*.test.js",
+    "test:prototype": "node --test arsiv/anket/tests/*.test.js",
+    "test:catalog": "node AI_Compass/tests/browser.cjs",
+    "test:additional": "python -X utf8 scripts/check_application.py",
+    "build:preview": "python -X utf8 scripts/build_standalone.py"
   },
   "devDependencies": {
     "playwright": "1.62.1"
