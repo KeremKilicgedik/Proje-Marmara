@@ -96,6 +96,15 @@ Her iki veri analizi çalışması Google Colab ortamında yeniden çalıştır�
 
 Veri kaynakları ve ayrıntılı açıklamalar [DATA_SOURCES.md](DATA_SOURCES.md) dosyasında bulunmaktadır.
 
+## Kod ve belgeler
+
+Arayüzü HTML, CSS ve JavaScript ile geliştirdik. Ortak yorumlar için Python'un standart kütüphanesini ve SQLite'ı kullandık. Türkçe ve İngilizce arasındaki çeviriler tarayıcıda çalışmaktadır. Çeviri bileşenleri arasında Bergamot, TinyLD ve Pako bulunmaktadır.
+
+- [AI Compass](AI_Compass/) — Güncel uygulama, veri dosyaları ve testler
+- [Gereksinimler](docs/gereksinim-analizi.md)
+- [Uygulama mimarisi ve UML diyagramları](docs/tasarim.md)
+- [Veri toplama yöntemi](docs/veri-ve-yontem.md)
+- [Arşiv](arsiv/KAPSAM.md)
 
 ## Proje ekibi
 
