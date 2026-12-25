@@ -42,7 +42,25 @@ fs.mkdirSync(dir,{recursive:true});
   await p.locator('#nav [data-page="compare"]').click();
   const table=await p.locator('table:visible').first().innerText();
   await record(p,'Karşılaştırma tablosu','4 ad eşleşti',names.slice(0,4).filter(name=>table.includes(name)).length+' ad eşleşti');
+  // T5: check both entry points and the first keyboard action after navigation.
+  const assert=require('node:assert/strict');
+  const checkFocus=async(view)=>{
+   assert.equal(await view.locator('#content h1:focus').count(),1,'Comparison heading must receive focus');
+   await view.keyboard.press('Tab');
+   assert.equal(await view.locator('#compareAddTool:focus').count(),1,'Tab should reach Add tools');
+  };
+  await checkFocus(p);
   await p.close();
+  const k=await open(1440,900);
+  for(const name of ['ChatGPT','Claude']){
+   await k.locator('#catalogSearch').fill(name);
+   await k.locator('#results .tool-card .compare-button').first().press('Enter');
+  }
+  await k.locator('button.primary[data-page="compare"]:visible').first().press('Enter');
+  await k.locator('table:visible').first().waitFor();
+  await checkFocus(k);
+  console.log('T5 keyboard focus passed');
+  await k.close();
   const m=await open(390,844);
   await m.locator('#lang').click();
   const hint=await m.locator('#catalogSearch').getAttribute('placeholder');

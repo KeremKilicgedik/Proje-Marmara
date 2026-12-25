@@ -33,10 +33,16 @@ Giriş sayfası ve veri tutarlılığı için üç JavaScript testi, yedi taray�
 - Grafikler, tablolar ve analiz sonuçları GitHub'a kaydedildi.
 - Her iki Colab bağlantısının görüntüleme erişimi doğrulandı.
 
+## 25 Aralık 2026 – Klavyeyle karşılaştırma
+
+Katalogda ChatGPT ve Claude’u seçip “Yan yana karşılaştır” düğmesine Enter ile bastığımızda tablo açılıyor, ancak klavye odağı sayfa gövdesinde kalıyordu. Odağı karşılaştırma başlığına taşıdık. Artık Tab tuşuna bir kez bastığımızda “Araç ekle” düğmesine ulaşıyoruz.
+
+Bu kontrolü [T5 senaryosuna](../AI_Compass/tests/browser.cjs) ekledik. Windows ve Chromium’da hem menüden hem katalogdan karşılaştırmaya geçişi denedik. İki yolda da odak beklediğimiz sırayı izledi. Çevrimdışı önizlemede yedi tarayıcı senaryosu, üç giriş ve veri testi ile sekiz ek test dosyasındaki kontroller geçti. Yukarıdaki ekran görüntüleri ilk çalışmaya ait.
+
 ## Henüz tamamlamadığımız işler
 
 - Fiziksel Android ve iPhone cihazlarda yorumları iki yönde çevirmek ve sonuçları kaydetmek.
-- Klavye ile karşılaştırmayı açtıktan sonra odağı tekrar incelemek. İlk provada odak sayfa gövdesinde kaldı.
+- Gerçek telefonda araç arayıp iki aracı karşılaştırmak. Cihaz, tarayıcı, tarih ve sonucu kaydetmek.
 - 174 görselin ve beş giriş efektinin izin belgelerini ekiple kontrol etmek.
 
 [Kontrolleri tekrarlama adımları](final-tasarim.md) · [Test kodları](../AI_Compass/tests/)

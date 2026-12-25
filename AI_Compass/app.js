@@ -168,6 +168,13 @@ function go(p,fromPop=false){
   try{if(history.state?.page!==next)history.pushState({page:next},'',next==='home'?'#':'#'+next);}catch{}
  }
  updateShell();render(homeEntry);
+ if(next==='compare'){
+  const title=$('content').querySelector('h1');
+  if(title){
+   title.tabIndex=-1;
+   title.focus({preventScroll:true});
+  }
+ }
  if(next!=='home')window.scrollTo({top:0,left:0,behavior:'instant'});
 }
 

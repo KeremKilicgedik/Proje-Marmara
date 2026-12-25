@@ -16,6 +16,6 @@ Mendeley’deki **AI Tools and Technology Trends** araştırmasında da benzer b
 
 Her seçeneğin sayısını o soruda esas aldığımız toplam yanıt sayısına bölüp 100 ile çarpıyoruz. Bir kişi birden fazla seçenek işaretleyebildiğinde yüzdelerin toplamı 100’ü aşabiliyor. Kullanıcıların AI Compass’ta verdiği puanları bu hesaba katmıyoruz.
 
-[Katalog testinde](../AI_Compass/tests/catalog.py) araç kimliklerini, görsel dosyalarını, iki dildeki metinleri ve yüzdeleri kontrol ediyoruz. [İlk anket analizi](../Yapay_Zeka_Kullanim_Aliskanliklari_Analizi.ipynb) ile [ara katalog çalışması](../Yapay_Zeka_Araclari_Veri_Analizi.ipynb) sürecin önceki aşamalarını gösteriyor.
+[Katalog testinde](../AI_Compass/tests/catalog.py) araç kimliklerini, görsel dosyalarını, iki dildeki metinleri ve yüzdeleri kontrol ediyoruz. [İlk anket analizi](../Yapay_Zeka_Kullanim_Aliskanliklari_Analizi.ipynb) ile [ara katalog çalışmasının son sürümü](../Yapay_Zeka_Araclari_Veri_Analizi_son.ipynb) sürecin önceki aşamalarını gösteriyor.
 
 [Kaynaklar ve kullanım koşulları](../DATA_SOURCES.md)
