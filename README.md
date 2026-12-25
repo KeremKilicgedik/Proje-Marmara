@@ -49,7 +49,9 @@ Bir kullanıcının sitede izleyebileceği adımları Playwright ile Chromium’
 | Ana sayfa yönlendirmesi, katalog sayıları ve çevrimdışı veriler | 3 test geçti | [Test kodları](tests/) |
 | Katalog, yorumlar, içerik denetimi ve çeviri | 8 test dosyası başarıyla çalıştı | [Test çıktıları](AI_Compass/rapor/checks.txt) |
 
-Mobil görünümde dil değiştirmeyi ve aramayı 390 × 844 pikselde denedik. Ayrıca telefon benzetiminde iki örnek yorumu Türkçeden İngilizceye ve İngilizceden Türkçeye çevirdik. 25 Aralık 2026’da OPPO A6 Pro üzerinde Chrome ile arama, karşılaştırma, favoriler, dil ve tema değişimi, yorum düzenleme, iki yönde yorum çevirisi ve özgün metne dönüşü denedik. [Telefon denemesinin sonuçlarını](docs/final-takip.md) ayrı kaydettik. Noktalı büyük İ ile başlayan kısa yorum İngilizce kaldı. İlk harfin dil algılamasına etkisini yerel Chromium denemesinde ayrıca kontrol ettik. iPhone denemesi henüz yapılmadı.
+Mobil görünümde dil değiştirmeyi ve aramayı 390 × 844 pikselde denedik. Ayrıca telefon benzetiminde iki örnek yorumu Türkçeden İngilizceye ve İngilizceden Türkçeye çevirdik. 25 Aralık 2026’da OPPO A6 Pro üzerinde Chrome ile arama, karşılaştırma, favoriler, dil ve tema değişimi, yorum düzenleme, iki yönde yorum çevirisi ve özgün metne dönüşü denedik. [Telefon denemesinin sonuçlarını](docs/final-takip.md) ayrı kaydettik. Noktalı büyük İ ile başlayan kısa yorum İngilizce kaldı. İlk harfin dil algılamasına etkisini yerel Chromium denemesinde ayrıca kontrol ettik.
+
+**Gelecek çalışmalar.** iPhone’da Safari ile iki yönde yorum çevirisini ve özgün metne dönüşü sınamayı planlıyoruz. Bu cihazda henüz test yapmadık.
 
 <details>
 <summary><strong>Testleri kendi bilgisayarınızda çalıştırın</strong></summary>

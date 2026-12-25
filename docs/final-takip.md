@@ -61,7 +61,10 @@ Canlı siteyi Android üzerinde Chrome ile açtık. Aşağıdaki süreler 3 daki
 
 ## Henüz tamamlamadığımız işler
 
-- iPhone’da iki yönde yorum çevirisini ve özgün metne dönüşü denemek.
 - 174 görselin ve beş giriş efektinin izin belgelerini ekiple kontrol etmek.
+
+## Gelecek çalışmalar
+
+Android’deki denemeyi ileride iPhone’da Safari ile tekrarlamayı planlıyoruz. Her iki çeviri yönünü ve özgün metne dönüşü kontrol edip cihaz modelini, iOS ve Safari sürümlerini, tarihi ve sonuçları kaydedeceğiz. Henüz iPhone’da test yapmadık.
 
 [Kontrolleri tekrarlama adımları](final-tasarim.md) · [Test kodları](../AI_Compass/tests/)
