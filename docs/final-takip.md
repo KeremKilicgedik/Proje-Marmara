@@ -26,11 +26,17 @@ Pixel 5 benzetiminde bir Türkçe ve bir İngilizce yorumu çevirdik. İki örne
 
 Giriş sayfası ve veri tutarlılığı için üç JavaScript testi, yedi tarayıcı senaryosu ve [sekiz ek test dosyası](../AI_Compass/rapor/checks.txt) geçti. Arşivdeki prototip için de 21 JavaScript ve üç istatistik testi geçti. Bu grupları ayrı tutuyoruz çünkü her dosyada birden fazla kontrol bulunabiliyor.
 
+## 25 Aralık 2026'da tamamlanan Colab çalışmaları
+
+- Kullanım alışkanlıkları analizinin 7 kod hücresi başarıyla çalıştırıldı.
+- Araç kataloğu analizinin 16 kod hücresi başarıyla çalıştırıldı.
+- Grafikler, tablolar ve analiz sonuçları GitHub'a kaydedildi.
+- Her iki Colab bağlantısının görüntüleme erişimi doğrulandı.
+
 ## Henüz tamamlamadığımız işler
 
 - Fiziksel Android ve iPhone cihazlarda yorumları iki yönde çevirmek ve sonuçları kaydetmek.
 - Klavye ile karşılaştırmayı açtıktan sonra odağı tekrar incelemek. İlk provada odak sayfa gövdesinde kaldı.
-- Colab defterlerini gerekli giriş dosyalarıyla yeni bir oturumda baştan çalıştırmak.
 - 174 görselin ve beş giriş efektinin izin belgelerini ekiple kontrol etmek.
 
 [Kontrolleri tekrarlama adımları](final-tasarim.md) · [Test kodları](../AI_Compass/tests/)
