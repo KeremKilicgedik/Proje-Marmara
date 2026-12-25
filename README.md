@@ -73,21 +73,29 @@ Test ortamında Windows, Python 3.12.14, Node.js 24.22.1, Playwright 1.62.1 ve C
 
 ## Google Colab çalışmaları
 
-İlk çalışmada katılımcıların yapay zekâyı hangi amaçlarla ve ne sıklıkla kullandığını inceledik. İkinci çalışmada farklı kaynaklardaki araç adlarını bir araya getirip anket kayıtlarıyla eşleştirdik. Defterlerde projenin o aşamasına ait çıktılar yer aldığı için araç sayıları güncel katalogdan farklı olabilir.
+Her iki veri analizi çalışması Google Colab ortamında yeniden çalıştırılmış, tablolar, grafikler ve analiz sonuçları kaydedilmiştir.
 
-| Çalışma | Kayıtlı çıktılar | Google Colab |
+| Çalışma | GitHub | Google Colab |
 | --- | --- | --- |
-| Yapay zekâ kullanım alışkanlıkları | [Defteri incele](Yapay_Zeka_Kullanim_Aliskanliklari_Analizi.ipynb) | [Colab’da aç](https://colab.research.google.com/github/KeremKilicgedik/Proje-Marmara/blob/main/Yapay_Zeka_Kullanim_Aliskanliklari_Analizi.ipynb) |
-| Araç kataloğu ve anket eşleştirmeleri | [Defteri incele](Yapay_Zeka_Araclari_Veri_Analizi.ipynb) | [Colab’da aç](https://colab.research.google.com/github/KeremKilicgedik/Proje-Marmara/blob/main/Yapay_Zeka_Araclari_Veri_Analizi.ipynb) |
+| Yapay zekâ kullanım alışkanlıkları analizi | [Defteri incele](Yapay_Zeka_Kullanim_Aliskanliklari_Analizi.ipynb) | [Colab'da görüntüle](https://colab.research.google.com/drive/1uQm7sM9Fuft8RYByWR30XgXi0PcIWp6q?usp=sharing) |
+| Yapay zekâ araçları veri analizi | [Defteri incele](Yapay_Zeka_Araclari_Veri_Analizi_son.ipynb) | [Colab'da görüntüle](https://colab.research.google.com/drive/1T39WoNigl5IxJAE1xIczvzGzoLTkRrUb?usp=sharing) |
 
-## Kod ve belgeler
+### Analiz sonuçları
 
-Arayüzü HTML, CSS ve JavaScript ile geliştirdik. Ortak yorumlar için Python’un standart kütüphanesini ve SQLite’ı kullandık. Türkçe ve İngilizce arasındaki çeviriler tarayıcıda çalışıyor. [Çeviri bileşenleri ve dil modelleri](AI_Compass/assets/translation/README.md) arasında Bergamot, TinyLD ve Pako bulunuyor.
+- Kullanım alışkanlıkları analizinde 1.481 anket yanıtı incelenmiş ve 7 kod hücresi başarıyla çalıştırılmıştır.
+- Araç kataloğu analizinde 16 kod hücresi başarıyla çalıştırılmış ve 26 grafik oluşturulmuştur.
+- İkinci analiz, geliştirme sürecindeki 200 araçlık ara kataloğa aittir. Güncel uygulama 237 araç içermektedir.
+- Önceki katalog analizi defteri geliştirme geçmişini korumak amacıyla depoda tutulmaktadır.
+- Her iki Google Colab bağlantısının görüntüleme erişimi doğrulanmıştır.
 
-- [AI_Compass](AI_Compass/) — Güncel uygulama, veri dosyaları ve testler
-- [Gereksinimler](docs/gereksinim-analizi.md) — Kullanıcı işlemleri ve kabul ölçütleri
-- [Uygulama mimarisi ve UML diyagramları](docs/tasarim.md) — Kullanım senaryoları, sınıf modeli ve karşılaştırma akışı
-- [Arşiv](arsiv/KAPSAM.md) — Önceki prototipler ve veri çalışmaları
+### Analizleri yeniden çalıştırma
+
+İlk çalışma için AI TOOLS AND TECHNOLOGY TRENDS anket CSV dosyası gereklidir.
+
+İkinci çalışma için anket CSV dosyasına ek olarak ai-tools.csv, tools.csv, survey_results_public.txt ve survey_results_schema.txt dosyaları Colab oturumuna yüklenmelidir.
+
+Veri kaynakları ve ayrıntılı açıklamalar [DATA_SOURCES.md](DATA_SOURCES.md) dosyasında bulunmaktadır.
+
 
 ## Proje ekibi
 
