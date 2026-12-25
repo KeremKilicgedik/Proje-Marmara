@@ -55,11 +55,12 @@ Canlı siteyi Android üzerinde Chrome ile açtık. Aşağıdaki süreler 3 daki
 
 **İkinci telefon kaydı, 01:52–01:55.** “İ think i like it” yorumunda otomatik çeviri etiketi belirdi ancak çıktı İngilizce kaldı. Girişteki ilk harf noktalı büyük İ idi.
 
-**Yerel Chromium kontrolü.** Aynı uygulamanın çevrimdışı sürümünde yalnızca ilk harfi değiştirdik. “İ think i like it” Türkçe algılandı ve İngilizce çıktı verdi. “I think i like it” İngilizce algılandı ve Türkçeye çevrildi. Kaynak dili İngilizce olarak belirttiğimizde noktalı İ ile başlayan örnek de Türkçe çıktı verdi. Bu deneme çeviri kalitesini ölçmüyor. Standart I ile telefonda ters yön henüz doğrulanmadı. Android ve Chrome sürüm numaraları kaydedilmedi.
+**Yerel Chromium kontrolü.** Aynı uygulamanın çevrimdışı sürümünde yalnızca ilk harfi değiştirdik. “İ think i like it” Türkçe algılandı ve İngilizce çıktı verdi. “I think i like it” İngilizce algılandı ve Türkçeye çevrildi. Kaynak dili İngilizce olarak belirttiğimizde noktalı İ ile başlayan örnek de Türkçe çıktı verdi. Bu deneme çeviri kalitesini ölçmüyor. Android ve Chrome sürüm numaraları kaydedilmedi.
+
+**Android’de İngilizceden Türkçeye çeviri ve özgün metne dönüş.** Uzun belgeleri özetlemek ve ekip için rapor hazırlamakla ilgili İngilizce yorumun Türkçe çevirisini Claude kartında gördük (23.35). Özgün İngilizce metne dönünce düğme “Çeviriyi göster” olarak değişti (23.36). Bu telefonda her iki yönde de en az bir örnekte çeviriyi ve özgün metne dönüşü doğruladık. Bu sonuç çeviri kalitesini veya tüm girdilerin doğru algılandığını göstermiyor.
 
 ## Henüz tamamlamadığımız işler
 
-- Android’de İngilizce büyük I ile başlayan yorumun Türkçeye çevrildiğini ve özgün metne dönülebildiğini doğrulamak.
 - iPhone’da iki yönde yorum çevirisini ve özgün metne dönüşü denemek.
 - 174 görselin ve beş giriş efektinin izin belgelerini ekiple kontrol etmek.
 
