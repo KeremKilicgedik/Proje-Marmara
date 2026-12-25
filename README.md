@@ -49,7 +49,7 @@ Bir kullanıcının sitede izleyebileceği adımları Playwright ile Chromium’
 | Ana sayfa yönlendirmesi, katalog sayıları ve çevrimdışı veriler | 3 test geçti | [Test kodları](tests/) |
 | Katalog, yorumlar, içerik denetimi ve çeviri | 8 test dosyası başarıyla çalıştı | [Test çıktıları](AI_Compass/rapor/checks.txt) |
 
-Mobil görünümde dil değiştirmeyi ve aramayı 390 × 844 pikselde denedik. Ayrıca telefon benzetiminde iki örnek yorumu Türkçeden İngilizceye ve İngilizceden Türkçeye çevirdik. Fiziksel Android ve iPhone testleri henüz yapılmadı.
+Mobil görünümde dil değiştirmeyi ve aramayı 390 × 844 pikselde denedik. Ayrıca telefon benzetiminde iki örnek yorumu Türkçeden İngilizceye ve İngilizceden Türkçeye çevirdik. 25 Aralık 2026’da OPPO A6 Pro üzerinde Chrome ile arama, karşılaştırma, favoriler, dil ve tema değişimi, yorum düzenleme ve Türkçeden İngilizceye çeviriyi de denedik. [Telefon denemesinin sonuçlarını](docs/final-takip.md) ayrı kaydettik. Noktalı büyük İ ile başlayan kısa yorum İngilizce kaldı. İlk harfin dil algılamasına etkisini yerel Chromium denemesinde ayrıca kontrol ettik. iPhone denemesi henüz yapılmadı.
 
 <details>
 <summary><strong>Testleri kendi bilgisayarınızda çalıştırın</strong></summary>

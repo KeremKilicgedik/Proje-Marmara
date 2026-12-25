@@ -39,10 +39,28 @@ Katalogda ChatGPT ve Claude’u seçip “Yan yana karşılaştır” düğmesin
 
 Bu kontrolü [T5 senaryosuna](../AI_Compass/tests/browser.cjs) ekledik. Windows ve Chromium’da hem menüden hem katalogdan karşılaştırmaya geçişi denedik. İki yolda da odak beklediğimiz sırayı izledi. Çevrimdışı önizlemede yedi tarayıcı senaryosu, üç giriş ve veri testi ile sekiz ek test dosyasındaki kontroller geçti. Yukarıdaki ekran görüntüleri ilk çalışmaya ait.
 
+## 25 Aralık 2026 – OPPO A6 Pro ile telefon denemesi
+
+Canlı siteyi Android üzerinde Chrome ile açtık. Aşağıdaki süreler 3 dakika 33 saniyelik ekran kaydına ait. Bunlar elle yapılan kontroller. Yedi otomatik tarayıcı senaryosunun sayısı değişmedi.
+
+| Kontrol | Beklenen | Kayıtta gördüğümüz | Süre |
+| --- | --- | --- | --- |
+| Açılış ve arama | Ana sayfa ve aranan kartlar açılmalı. | Ana sayfa yüklendi. ChatGPT ve Claude ayrı ayrı bulundu. | 00:00–01:14 |
+| Karşılaştırma | Seçilen iki aracın bilgilerine ulaşılmalı. | Tablo açıldı. Yatay kaydırarak ChatGPT ve Claude sütunlarını inceledik. | 01:14–01:28 |
+| Favoriler | Yenilemeden sonra seçim korunmalı. | Claude favorilerde kaldı. | 01:35–01:42 |
+| Arayüz dili ve tema | Dil ve tema değiştirilebilmeli. | Türkçe ve İngilizce görünümler ile açık ve koyu temalar arasında geçiş yapıldı. | 01:16–01:28, 01:45–01:52 |
+| Değerlendirme | Puan ve yorum kaydedilebilmeli. | Claude için genel puan 4/5, araştırma puanı 5/5 olarak göründü. Düzenlenen yorum listede güncellendi. | 02:19–02:25, 03:12–03:16 |
+| Türkçeden İngilizceye çeviri | Çeviri ve özgün yorum sırayla gösterilebilmeli. | İngilizce çıktı görüntülendi. Özgün Türkçe metne dönüldü. | 03:17–03:20 |
+| Ekran yönü | Görünüm yön değişimine uyum sağlamalı. | Değerlendirmeler ekranı yatay konuma geçti ve yeniden dikey açıldı. | 03:28–03:32 |
+
+**İkinci telefon kaydı, 01:52–01:55.** “İ think i like it” yorumunda otomatik çeviri etiketi belirdi ancak çıktı İngilizce kaldı. Girişteki ilk harf noktalı büyük İ idi.
+
+**Yerel Chromium kontrolü.** Aynı uygulamanın çevrimdışı sürümünde yalnızca ilk harfi değiştirdik. “İ think i like it” Türkçe algılandı ve İngilizce çıktı verdi. “I think i like it” İngilizce algılandı ve Türkçeye çevrildi. Kaynak dili İngilizce olarak belirttiğimizde noktalı İ ile başlayan örnek de Türkçe çıktı verdi. Bu deneme çeviri kalitesini ölçmüyor. Standart I ile telefonda ters yön henüz doğrulanmadı. Android ve Chrome sürüm numaraları kaydedilmedi.
+
 ## Henüz tamamlamadığımız işler
 
-- Fiziksel Android ve iPhone cihazlarda yorumları iki yönde çevirmek ve sonuçları kaydetmek.
-- Gerçek telefonda araç arayıp iki aracı karşılaştırmak. Cihaz, tarayıcı, tarih ve sonucu kaydetmek.
+- Android’de İngilizce büyük I ile başlayan yorumun Türkçeye çevrildiğini ve özgün metne dönülebildiğini doğrulamak.
+- iPhone’da iki yönde yorum çevirisini ve özgün metne dönüşü denemek.
 - 174 görselin ve beş giriş efektinin izin belgelerini ekiple kontrol etmek.
 
 [Kontrolleri tekrarlama adımları](final-tasarim.md) · [Test kodları](../AI_Compass/tests/)
